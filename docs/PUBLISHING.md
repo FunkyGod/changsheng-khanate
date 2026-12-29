@@ -145,3 +145,8 @@
 - 预检与提审：`precheck-review` → `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`、warnings 仅 `QUALIFICATION_FACTS_UNCONFIRMED`；`submit-review --yes`（idempotency-key `cs-submit-review-ad-20261229`）于 2026-12-29 22:02:04 成功 → `audit_id=1630259`、`status=reviewing`、`version_id=1630259`；`list-versions` 回读 `last_event=review_submitted`、`status=reviewing`「审核中」。当前版本已不在 draft；**尚未上线，广告线上未生效/无收益**。
 - 本地验证：`node tests/platform/test_taptap_ads.mjs` 20 PASS/0 FAIL；`node tests/audit/audit_current_smoke.mjs` 48 PASS/0 FAIL；`node tests/platform/audit_taptap.mjs --zip dist/taptap/changsheng_khanate_taptap.zip` PASS=11 FAIL=0 WARN=0；`node tools/publish/build-taptap-play.mjs` 输出 `monetization wording left: []`，包内无 `TapRewardAd`/`激励视频`/`广告`/`观看` 字符串。
 - 回执文件：`publish/taptap-platform/{upload-h5-ad-out.json,select-main-ad-out.json,module-package-before-ad.json,module-package-after-ad.json,changes-ad-enable.json,save-ad-dry.json,save-ad-out.json,precheck-ad.json,submit-review-ad-out.json,versions-after-submit.json,ad-config-after.json}`。
+
+
+### 2026-12-30 07:35（北京时间）回查
+
+- 《长生天之弓》TapTap 开发者平台 V-20261229（audit/version 1630259，含激励视频广告）已审核通过并上线；线上广告版本生效待平台报表验证；小红书最新 appId 6b33af798eb436001658c9c1 再次被驳回（status=3「名称、简介或图标审核不通过」），已另建排查任务继续重提；抖音仍已投稿；TapTap Play/Cloudflare/GitHub 正常。

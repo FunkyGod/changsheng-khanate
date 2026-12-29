@@ -12,7 +12,8 @@ const target = process.argv.find(a => a.startsWith('--target='));
 const TARGET = target ? target.split('=')[1] : 'web';
 const skipAssets = process.argv.includes('--skip-assets');
 const isXhs = TARGET === 'xhs';
-const OUT = isXhs ? path.join(__dirname, 'dist', 'xhs-build') : DIST_GAME;
+const isTapTapPlay = TARGET === 'taptap-play';
+const OUT = isXhs ? path.join(__dirname, 'dist', 'xhs-build') : isTapTapPlay ? path.join(__dirname, 'dist', 'taptap-play-build') : DIST_GAME;
 
 function copyDir(src, dst, filter) {
   fs.mkdirSync(dst, { recursive: true });
@@ -98,6 +99,11 @@ const plugins = isXhs ? [{
   setup(b) {
     b.onResolve({ filter: /GLTFLoader\.js$/ }, () => ({ path: path.join(__dirname, 'src', 'gltf-stub.js') }));
   },
+}] : isTapTapPlay ? [{
+  name: 'taptap-play-no-ads',
+  setup(b) {
+    b.onResolve({ filter: /taptap-ads\.js$/ }, () => ({ path: path.join(__dirname, 'src', 'taptap-ads-stub.js') }));
+  },
 }] : [];
 
 console.log('[build] bundling ES2017 bundle for', TARGET, '...');
@@ -111,7 +117,7 @@ await build({
   outfile: path.join(OUT, 'assets', 'game.js'),
   loader: { '.css': 'css', '.json': 'json' },
   legalComments: 'none',
-  define: isXhs ? { __NO_MODELS__: 'true', fetch: '__offlineRequest' } : { __NO_MODELS__: 'false' },
+  define: isXhs ? { __NO_MODELS__: 'true', fetch: '__offlineRequest', __TAPTAP_ADS__: 'false' } : { __NO_MODELS__: 'false', __TAPTAP_ADS__: isTapTapPlay ? 'false' : 'true' },
   plugins: (plugins || []).concat([sanitizePlugin]),
   logLevel: 'warning',
 });
@@ -134,9 +140,11 @@ if (!isXhs) {
   if (fs.existsSync(path.join(__dirname, 'public', 'models'))) copyDir(path.join(__dirname, 'public', 'models'), path.join(OUT, 'models'));
 }
 
-if (!isXhs) {
-  fs.rmSync(DIST_ROOT, { recursive: true, force: true });
-  fs.mkdirSync(path.dirname(DIST_ROOT), { recursive: true });
+if (!isXhs && !isTapTapPlay) {
+  fs.mkdirSync(DIST_ROOT, { recursive: true });
+  for (const entry of fs.readdirSync(DIST_ROOT)) {
+    fs.rmSync(path.join(DIST_ROOT, entry), { recursive: true, force: true });
+  }
   copyDir(DIST_GAME, DIST_ROOT);
 }
 console.log('[build] done. size: %.2f MB (%s)', (dirSize(OUT) / 1024 / 1024).toFixed(2), OUT);

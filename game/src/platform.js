@@ -1,17 +1,23 @@
-// 平台适配层：Web / 抖音小站 / 小红书小工具 / TapTap H5
+// 平台适配层：Web / 抖音小站 / 小红书小工具 / TapTap 开发者平台 H5 / TapTap Play
+import { TapRewardAd } from './taptap-ads.js';
+
 export const Platform = {
   name: 'web',
   dy: null,
+  isTapPlay: false,
   ready: false,
   rewardReady: false,
   xhsRewardChecked: false,
   detect() {
+    this.isTapPlay = false;
     try {
       if (typeof window !== 'undefined') {
-        if (window.dy && (window.dy.canIUse || window.dy.safeArea || window.dy.share)) { this.name = 'douyin'; this.dy = window.dy; }
-        else if (window.tt) { this.name = 'douyin'; }
+        if (window.__TAP_PLAY__) { this.name = 'web'; this.isTapPlay = true; }
+        else if (window.dy && (window.dy.canIUse || window.dy.safeArea || window.dy.share)) { this.name = 'douyin'; this.dy = window.dy; }
         else if ((window.xhs && window.xhs.miniTool) || window.__XHS_MINIAPP__ || (/mini/i.test(navigator.userAgent || '') && window.__isMiniTool)) { this.name = 'xiaohongshu'; }
+        else if (__TAPTAP_ADS__ && window.tap && (TapRewardAd.available() || typeof window.tap.login === 'function' || typeof window.tap.showToast === 'function')) { this.name = 'taptap'; }
         else if (window.__TAPTAP_MINI_GAME__ || (window.tt && window.tt.miniGame)) { this.name = 'taptap'; }
+        else if (window.tt) { this.name = 'douyin'; }
       }
     } catch (e) {}
     try {
@@ -70,10 +76,22 @@ export const Platform = {
       return { ok: false, errMsg: (err && err.errMsg) || '当前暂不支持赞赏' };
     }
   },
-  // 激励视频：平台不支持时由 UI 以本地模拟计时替代，确保无强制广告与离线可玩
+  // 激励视频：仅玩家主动点击免费奖励入口时调用；平台不支持时由 UI 以本地模拟计时替代，确保无强制广告与离线可玩
   requestRewardAd(slot, onDone, onCancel) {
     let handled = false;
     try {
+      // TapTap 开发者平台 H5/Instant：官方 tap.createRewardedVideoAd，onClose.isEnded===true 才发奖
+      if (__TAPTAP_ADS__ && this.name === 'taptap' && !this.isTapPlay && TapRewardAd.available()) {
+        TapRewardAd.show().then((res) => {
+          if (handled) return; handled = true;
+          if (res && res.isEnded) onDone && onDone();
+          else onCancel && onCancel({ reason: 'cancel' });
+        }).catch((err) => {
+          if (handled) return; handled = true;
+          onCancel && onCancel({ reason: 'error', code: err && err.code, errMsg: err && err.errMsg });
+        });
+        return true;
+      }
       if (this.dy && typeof this.dy.createRewardedVideoAd === 'function') {
         const ad = this.dy.createRewardedVideoAd({ adUnitId: slot });
         const close = (res) => {

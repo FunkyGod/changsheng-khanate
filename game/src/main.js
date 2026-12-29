@@ -362,9 +362,10 @@ function modalRecruit() {
       <button class="btn" data-action="recruit-one">单抽 · ${rc.singleCostSilver} 银</button>
       <button class="btn gold" data-action="recruit-ten">十连 · ${rc.tenPullCostSilver} 银</button>
       ${s.items.tenPullTickets > 0 ? `<button class="btn gold" data-action="recruit-ticket">十连券 ×${s.items.tenPullTickets}</button>` : ''}
-      <button class="btn ${freeUsed ? 'disabled' : 'teal'}" data-action="recruit-free" ${freeUsed ? 'disabled' : ''}>免费十连 ${freeUsed ? '(今日已领)' : '(观看激励)'}</button>
+      <button class="btn ${freeUsed ? 'disabled' : 'teal'}" data-action="recruit-free" ${freeUsed ? 'disabled' : ''}>免费十连 ${freeUsed ? '(今日已领)' : '(自愿观看激励)'}</button>
     </div>
     <div class="odds-link" data-action="open-odds">查看概率公示 ›</div>
+    <div class="panel-note">每日免费奖励：可自愿观看激励视频领取 1 次免费十连；不看也能正常游玩，中途取消或加载失败不发放奖励。</div>
     ${resHtml || ('<div class="recruit-empty">十连必出至少 1 名' + esc(rarityName('SR')) + '或以上名将。首次分封汗国必得苍狼可汗·铁木。</div>')}
   `, { wide: true });
 }
@@ -513,13 +514,14 @@ function modalIdle() {
     </div>
     <div class="idle-actions">
       <button class="btn primary ${off.total > 0 ? '' : 'disabled'}" data-action="idle-claim" ${off.total > 0 ? '' : 'disabled'}>一键领取</button>
-      <button class="btn gold ${off.total > 0 && adCount(s, 'double_offline') < adLimit('double_offline') ? '' : 'disabled'}" data-action="idle-double" ${off.total > 0 ? '' : 'disabled'}>双倍领取(激励 ${adCount(s, 'double_offline')}/${adLimit('double_offline')})</button>
+      <button class="btn gold ${off.total > 0 && adCount(s, 'double_offline') < adLimit('double_offline') ? '' : 'disabled'}" data-action="idle-double" ${off.total > 0 ? '' : 'disabled'}>双倍领取(自愿观看激励 ${adCount(s, 'double_offline')}/${adLimit('double_offline')})</button>
     </div>
     <div class="idle-quick">
       <div class="iq-title">快速纳贡 · 120 分钟等值贡品</div>
       <button class="btn sm teal ${quickUsed < quickMax ? '' : 'disabled'}" data-action="quick-tribute" ${quickUsed < quickMax ? '' : 'disabled'}>立即纳贡 (${quickUsed}/${quickMax})</button>
     </div>
     <div class="panel-note">离线贡品 = 已占领版图贡品速率之和 × 离线时长(上限${off.cappedHours}小时) × 效率${pct(off.eff)}，按牛45% / 丝30% / 银20% / 石5%拆分；名将挂机锚点与版图 Buff 可提高各资源倍率。离开游戏也会继续纳贡。</div>
+    <div class="panel-note">每日免费奖励：双倍领取与快速纳贡可自愿观看激励视频；不看也能正常游玩，中途取消或加载失败不发放奖励。</div>
   `);
 }
 
@@ -566,6 +568,7 @@ function modalSettings() {
       <button class="btn sm" data-action="cycle-default-speed">${st.speed}×</button></div>
     <div class="set-row"><div><b>概率公示</b><small>招募概率与保底规则</small></div><button class="btn sm" data-action="open-odds">查看</button></div>
     ${Platform.name === 'xiaohongshu' && Platform.rewardReady ? `<div class="set-row"><div><b>赞赏支持</b><small>喜欢这款小工具？可自愿赞赏，不影响任何玩法与奖励</small></div><button class="btn sm gold" data-action="reward-author">赞赏</button></div>` : ''}
+    <div class="set-row"><div><b>激励视频说明</b><small>仅用于每日免费奖励，玩家自愿观看；不看也能正常游玩，中途取消或加载失败不影响游戏与存档</small></div></div>
     <div class="set-row"><div><b>重置本地存档</b><small>清空全部进度，谨慎操作</small></div><button class="btn sm red" data-action="reset-save-ask">重置</button></div>
     <div class="about-box">《长生天之弓：汗国纪元》v1.0.0 · 单核心包三平台兼容 · 所有资源本地化，可离线游玩。<br/>平台：${Platform.name} · 分辨率 ${window.innerWidth}×${window.innerHeight}</div>
   `, { wide: true });
@@ -702,18 +705,29 @@ function modalCodexDetail(d) {
 
 function modalAd(d) {
   return `<div class="modal-backdrop ad-backdrop"><div class="modal-card ad-card">
-    <div class="ad-tag">激励视频 · 本地模拟</div>
+    <div class="ad-tag">激励视频 · 自愿观看</div>
     <h3>${esc(d.title || '观看激励视频')}</h3>
     <div class="ad-count" id="ad-count">${d.remain != null ? d.remain : 3}</div>
-    <div class="ad-desc">${esc(d.desc || '完整观看后发放奖励；中途取消不发放奖励。')}</div>
+    <div class="ad-desc">${esc(d.desc || '免费自愿观看，完整观看后发放奖励；中途取消或加载失败不发放，不影响正常游玩。')}</div>
     <div class="ad-bar"><i id="ad-bar-fill" style="width:0%"></i></div>
     <button class="btn sm" data-action="ad-cancel">放弃奖励</button>
   </div></div>`;
 }
 function startSimAd(slot, title, desc, onDone) {
-  if (Platform.requestRewardAd(slot, () => { bumpAd(state(), slot); onDone && onDone(); }, () => { closeModal(); toast('已取消激励视频'); })) return;
+  let realAdRequested = false;
+  const onCancel = (info) => {
+    const isErr = info && info.reason === 'error';
+    const code = info && info.code;
+    if (!realAdRequested) closeModal();
+    if (isErr) {
+      if (code === 1004) toast('暂无广告，请稍后再试，不影响正常游玩');
+      else toast('激励视频暂不可用，可继续正常游玩');
+    } else toast('已取消观看，未发放奖励');
+  };
+  realAdRequested = Platform.requestRewardAd(slot, () => { bumpAd(state(), slot); onDone && onDone(); }, onCancel);
+  if (realAdRequested) return;
   let remain = 3.0;
-  App.modal = { type: 'ad', data: { slot, title, desc } };
+  App.modal = { type: 'ad', data: { slot, title, desc: desc || '免费自愿观看，完整观看后发放奖励；中途取消或加载失败不发放，不影响正常游玩。' } };
   renderModal();
   clearInterval(App._adTimer);
   App._adTimer = setInterval(() => {

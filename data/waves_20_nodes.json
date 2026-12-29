@@ -1,0 +1,7044 @@
+{
+  "version": "1.0.0",
+  "generatedBy": "tools/generate_waves.py",
+  "nodeCount": 20,
+  "totalWaveCount": 262,
+  "nodes": [
+    {
+      "nodeId": 1,
+      "name": "斡难河源",
+      "map": "map_steppe",
+      "difficulty": 1.0,
+      "startGold": 260,
+      "totalWaves": 10,
+      "goldBeforeFinalWave": 1476,
+      "totalStageGold": 1730,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.42,
+          "groups": [
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 350,
+          "killGold": 15,
+          "waveBonus": 36,
+          "cumGoldBeforeWave": 260,
+          "cumGoldAfterWave": 311
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.435,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 962,
+          "killGold": 34,
+          "waveBonus": 44,
+          "cumGoldBeforeWave": 311,
+          "cumGoldAfterWave": 389
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.45,
+          "groups": [
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 671,
+          "killGold": 30,
+          "waveBonus": 52,
+          "cumGoldBeforeWave": 389,
+          "cumGoldAfterWave": 471
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.465,
+          "groups": [
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1205,
+          "killGold": 45,
+          "waveBonus": 60,
+          "cumGoldBeforeWave": 471,
+          "cumGoldAfterWave": 576
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.48,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1462,
+          "killGold": 70,
+          "waveBonus": 68,
+          "cumGoldBeforeWave": 576,
+          "cumGoldAfterWave": 714
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.495,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1699,
+          "killGold": 58,
+          "waveBonus": 76,
+          "cumGoldBeforeWave": 714,
+          "cumGoldAfterWave": 848
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.51,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4560,
+          "killGold": 142,
+          "waveBonus": 84,
+          "cumGoldBeforeWave": 848,
+          "cumGoldAfterWave": 1074
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.525,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3798,
+          "killGold": 99,
+          "waveBonus": 92,
+          "cumGoldBeforeWave": 1074,
+          "cumGoldAfterWave": 1265
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.54,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4435,
+          "killGold": 111,
+          "waveBonus": 100,
+          "cumGoldBeforeWave": 1265,
+          "cumGoldAfterWave": 1476
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.555,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5419,
+          "killGold": 146,
+          "waveBonus": 108,
+          "cumGoldBeforeWave": 1476,
+          "cumGoldAfterWave": 1730
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "name": "和林大帐",
+      "map": "map_steppe",
+      "difficulty": 1.25,
+      "startGold": 310,
+      "totalWaves": 10,
+      "goldBeforeFinalWave": 1565,
+      "totalStageGold": 1826,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.435,
+          "groups": [
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 438,
+          "killGold": 15,
+          "waveBonus": 37,
+          "cumGoldBeforeWave": 310,
+          "cumGoldAfterWave": 362
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.451,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1202,
+          "killGold": 43,
+          "waveBonus": 45,
+          "cumGoldBeforeWave": 362,
+          "cumGoldAfterWave": 450
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.466,
+          "groups": [
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 838,
+          "killGold": 32,
+          "waveBonus": 53,
+          "cumGoldBeforeWave": 450,
+          "cumGoldAfterWave": 535
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.482,
+          "groups": [
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1507,
+          "killGold": 45,
+          "waveBonus": 61,
+          "cumGoldBeforeWave": 535,
+          "cumGoldAfterWave": 641
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.497,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1827,
+          "killGold": 70,
+          "waveBonus": 69,
+          "cumGoldBeforeWave": 641,
+          "cumGoldAfterWave": 780
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.513,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2124,
+          "killGold": 58,
+          "waveBonus": 77,
+          "cumGoldBeforeWave": 780,
+          "cumGoldAfterWave": 915
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.529,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5699,
+          "killGold": 150,
+          "waveBonus": 85,
+          "cumGoldBeforeWave": 915,
+          "cumGoldAfterWave": 1150
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.544,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_steppe_scout",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4748,
+          "killGold": 99,
+          "waveBonus": 93,
+          "cumGoldBeforeWave": 1150,
+          "cumGoldAfterWave": 1342
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.56,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5544,
+          "killGold": 122,
+          "waveBonus": 101,
+          "cumGoldBeforeWave": 1342,
+          "cumGoldAfterWave": 1565
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.575,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 6774,
+          "killGold": 152,
+          "waveBonus": 109,
+          "cumGoldBeforeWave": 1565,
+          "cumGoldAfterWave": 1826
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "name": "七河流域",
+      "map": "map_central_asia",
+      "difficulty": 1.6,
+      "startGold": 400,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 2573,
+      "totalStageGold": 2867,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.453,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 800,
+          "killGold": 25,
+          "waveBonus": 39,
+          "cumGoldBeforeWave": 400,
+          "cumGoldAfterWave": 464
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.469,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2125,
+          "killGold": 63,
+          "waveBonus": 47,
+          "cumGoldBeforeWave": 464,
+          "cumGoldAfterWave": 574
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.485,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1641,
+          "killGold": 47,
+          "waveBonus": 55,
+          "cumGoldBeforeWave": 574,
+          "cumGoldAfterWave": 676
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.501,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2480,
+          "killGold": 54,
+          "waveBonus": 63,
+          "cumGoldBeforeWave": 676,
+          "cumGoldAfterWave": 793
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.517,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3034,
+          "killGold": 90,
+          "waveBonus": 71,
+          "cumGoldBeforeWave": 793,
+          "cumGoldAfterWave": 954
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.534,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2719,
+          "killGold": 60,
+          "waveBonus": 79,
+          "cumGoldBeforeWave": 954,
+          "cumGoldAfterWave": 1093
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.55,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 8201,
+          "killGold": 180,
+          "waveBonus": 87,
+          "cumGoldBeforeWave": 1093,
+          "cumGoldAfterWave": 1360
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.566,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 10151,
+          "killGold": 184,
+          "waveBonus": 95,
+          "cumGoldBeforeWave": 1360,
+          "cumGoldAfterWave": 1639
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.582,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 13486,
+          "killGold": 248,
+          "waveBonus": 103,
+          "cumGoldBeforeWave": 1639,
+          "cumGoldAfterWave": 1990
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.598,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 11451,
+          "killGold": 185,
+          "waveBonus": 111,
+          "cumGoldBeforeWave": 1990,
+          "cumGoldAfterWave": 2286
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.615,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 13085,
+          "killGold": 168,
+          "waveBonus": 119,
+          "cumGoldBeforeWave": 2286,
+          "cumGoldAfterWave": 2573
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.631,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 13387,
+          "killGold": 167,
+          "waveBonus": 127,
+          "cumGoldBeforeWave": 2573,
+          "cumGoldAfterWave": 2867
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "name": "撒马尔罕·帕尔万谷",
+      "map": "map_central_asia",
+      "difficulty": 2.15,
+      "startGold": 500,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 2774,
+      "totalStageGold": 3094,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.475,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1075,
+          "killGold": 25,
+          "waveBonus": 41,
+          "cumGoldBeforeWave": 500,
+          "cumGoldAfterWave": 566
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.492,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2856,
+          "killGold": 63,
+          "waveBonus": 49,
+          "cumGoldBeforeWave": 566,
+          "cumGoldAfterWave": 678
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.509,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2205,
+          "killGold": 52,
+          "waveBonus": 57,
+          "cumGoldBeforeWave": 678,
+          "cumGoldAfterWave": 787
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.526,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3332,
+          "killGold": 55,
+          "waveBonus": 65,
+          "cumGoldBeforeWave": 787,
+          "cumGoldAfterWave": 907
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.543,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4076,
+          "killGold": 95,
+          "waveBonus": 73,
+          "cumGoldBeforeWave": 907,
+          "cumGoldAfterWave": 1075
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.559,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3653,
+          "killGold": 67,
+          "waveBonus": 81,
+          "cumGoldBeforeWave": 1075,
+          "cumGoldAfterWave": 1223
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.576,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 11021,
+          "killGold": 188,
+          "waveBonus": 89,
+          "cumGoldBeforeWave": 1223,
+          "cumGoldAfterWave": 1500
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.593,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 13641,
+          "killGold": 195,
+          "waveBonus": 97,
+          "cumGoldBeforeWave": 1500,
+          "cumGoldAfterWave": 1792
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.61,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 18122,
+          "killGold": 266,
+          "waveBonus": 105,
+          "cumGoldBeforeWave": 1792,
+          "cumGoldAfterWave": 2163
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.627,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 15387,
+          "killGold": 197,
+          "waveBonus": 113,
+          "cumGoldBeforeWave": 2163,
+          "cumGoldAfterWave": 2473
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.644,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 17583,
+          "killGold": 180,
+          "waveBonus": 121,
+          "cumGoldBeforeWave": 2473,
+          "cumGoldAfterWave": 2774
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.661,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 6,
+              "interval": 3.2
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 4,
+              "interval": 4.0
+            }
+          ],
+          "bossId": "boss_jalal",
+          "totalWaveHp": 25895,
+          "killGold": 191,
+          "waveBonus": 129,
+          "cumGoldBeforeWave": 2774,
+          "cumGoldAfterWave": 3094
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "name": "呼罗珊荒漠",
+      "map": "map_central_asia",
+      "difficulty": 2.7,
+      "startGold": 570,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 2889,
+      "totalStageGold": 3195,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.492,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1350,
+          "killGold": 25,
+          "waveBonus": 43,
+          "cumGoldBeforeWave": 570,
+          "cumGoldAfterWave": 638
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.51,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3586,
+          "killGold": 65,
+          "waveBonus": 51,
+          "cumGoldBeforeWave": 638,
+          "cumGoldAfterWave": 754
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.528,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2769,
+          "killGold": 52,
+          "waveBonus": 59,
+          "cumGoldBeforeWave": 754,
+          "cumGoldAfterWave": 865
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.545,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4184,
+          "killGold": 55,
+          "waveBonus": 67,
+          "cumGoldBeforeWave": 865,
+          "cumGoldAfterWave": 987
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.563,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5119,
+          "killGold": 95,
+          "waveBonus": 75,
+          "cumGoldBeforeWave": 987,
+          "cumGoldAfterWave": 1157
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.58,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4588,
+          "killGold": 67,
+          "waveBonus": 83,
+          "cumGoldBeforeWave": 1157,
+          "cumGoldAfterWave": 1307
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.598,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 13840,
+          "killGold": 191,
+          "waveBonus": 91,
+          "cumGoldBeforeWave": 1307,
+          "cumGoldAfterWave": 1589
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.615,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 17130,
+          "killGold": 195,
+          "waveBonus": 99,
+          "cumGoldBeforeWave": 1589,
+          "cumGoldAfterWave": 1883
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.633,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 22758,
+          "killGold": 276,
+          "waveBonus": 107,
+          "cumGoldBeforeWave": 1883,
+          "cumGoldAfterWave": 2266
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.651,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 19323,
+          "killGold": 199,
+          "waveBonus": 115,
+          "cumGoldBeforeWave": 2266,
+          "cumGoldAfterWave": 2580
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.668,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 22081,
+          "killGold": 186,
+          "waveBonus": 123,
+          "cumGoldBeforeWave": 2580,
+          "cumGoldAfterWave": 2889
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.686,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 22591,
+          "killGold": 175,
+          "waveBonus": 131,
+          "cumGoldBeforeWave": 2889,
+          "cumGoldAfterWave": 3195
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "name": "兴都库什山口",
+      "map": "map_central_asia",
+      "difficulty": 3.35,
+      "startGold": 660,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 3053,
+      "totalStageGold": 3373,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.51,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1675,
+          "killGold": 25,
+          "waveBonus": 45,
+          "cumGoldBeforeWave": 660,
+          "cumGoldAfterWave": 730
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.528,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4449,
+          "killGold": 65,
+          "waveBonus": 53,
+          "cumGoldBeforeWave": 730,
+          "cumGoldAfterWave": 848
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.546,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3436,
+          "killGold": 54,
+          "waveBonus": 61,
+          "cumGoldBeforeWave": 848,
+          "cumGoldAfterWave": 963
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.564,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5192,
+          "killGold": 64,
+          "waveBonus": 69,
+          "cumGoldBeforeWave": 963,
+          "cumGoldAfterWave": 1096
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.582,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 6352,
+          "killGold": 105,
+          "waveBonus": 77,
+          "cumGoldBeforeWave": 1096,
+          "cumGoldAfterWave": 1278
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.601,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5692,
+          "killGold": 69,
+          "waveBonus": 85,
+          "cumGoldBeforeWave": 1278,
+          "cumGoldAfterWave": 1432
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.619,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 17172,
+          "killGold": 201,
+          "waveBonus": 93,
+          "cumGoldBeforeWave": 1432,
+          "cumGoldAfterWave": 1726
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.637,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 21254,
+          "killGold": 206,
+          "waveBonus": 101,
+          "cumGoldBeforeWave": 1726,
+          "cumGoldAfterWave": 2033
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.655,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 28237,
+          "killGold": 276,
+          "waveBonus": 109,
+          "cumGoldBeforeWave": 2033,
+          "cumGoldAfterWave": 2418
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.673,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 23975,
+          "killGold": 205,
+          "waveBonus": 117,
+          "cumGoldBeforeWave": 2418,
+          "cumGoldAfterWave": 2740
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.692,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 27396,
+          "killGold": 188,
+          "waveBonus": 125,
+          "cumGoldBeforeWave": 2740,
+          "cumGoldAfterWave": 3053
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.71,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 28029,
+          "killGold": 187,
+          "waveBonus": 133,
+          "cumGoldBeforeWave": 3053,
+          "cumGoldAfterWave": 3373
+        }
+      ]
+    },
+    {
+      "nodeId": 7,
+      "name": "印度河边境",
+      "map": "map_central_asia",
+      "difficulty": 4.2,
+      "startGold": 760,
+      "totalWaves": 14,
+      "goldBeforeFinalWave": 4189,
+      "totalStageGold": 4622,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.528,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 2100,
+          "killGold": 25,
+          "waveBonus": 46,
+          "cumGoldBeforeWave": 760,
+          "cumGoldAfterWave": 831
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.547,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5578,
+          "killGold": 72,
+          "waveBonus": 54,
+          "cumGoldBeforeWave": 831,
+          "cumGoldAfterWave": 957
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.566,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4307,
+          "killGold": 54,
+          "waveBonus": 62,
+          "cumGoldBeforeWave": 957,
+          "cumGoldAfterWave": 1073
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.585,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 6509,
+          "killGold": 64,
+          "waveBonus": 70,
+          "cumGoldBeforeWave": 1073,
+          "cumGoldAfterWave": 1207
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.604,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 7963,
+          "killGold": 105,
+          "waveBonus": 78,
+          "cumGoldBeforeWave": 1207,
+          "cumGoldAfterWave": 1390
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.623,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 7136,
+          "killGold": 69,
+          "waveBonus": 86,
+          "cumGoldBeforeWave": 1390,
+          "cumGoldAfterWave": 1545
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.642,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 21529,
+          "killGold": 209,
+          "waveBonus": 94,
+          "cumGoldBeforeWave": 1545,
+          "cumGoldAfterWave": 1848
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.661,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 26647,
+          "killGold": 218,
+          "waveBonus": 102,
+          "cumGoldBeforeWave": 1848,
+          "cumGoldAfterWave": 2168
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.679,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 35401,
+          "killGold": 300,
+          "waveBonus": 110,
+          "cumGoldBeforeWave": 2168,
+          "cumGoldAfterWave": 2578
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.698,
+          "groups": [
+            {
+              "enemyId": "enemy_xiliao_foot",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_khwarazm_raider",
+              "count": 9,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 41874,
+          "killGold": 282,
+          "waveBonus": 118,
+          "cumGoldBeforeWave": 2578,
+          "cumGoldAfterWave": 2978
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.717,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 53957,
+          "killGold": 364,
+          "waveBonus": 126,
+          "cumGoldBeforeWave": 2978,
+          "cumGoldAfterWave": 3468
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.736,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_xiliao_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 35141,
+          "killGold": 193,
+          "waveBonus": 134,
+          "cumGoldBeforeWave": 3468,
+          "cumGoldAfterWave": 3795
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 0.755,
+          "groups": [
+            {
+              "enemyId": "enemy_khwarazm_heavy",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 46246,
+          "killGold": 252,
+          "waveBonus": 142,
+          "cumGoldBeforeWave": 3795,
+          "cumGoldAfterWave": 4189
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 0.774,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_elephant",
+              "count": 1,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 12,
+              "interval": 1.2
+            }
+          ],
+          "bossId": "boss_bahadur",
+          "totalWaveHp": 89128,
+          "killGold": 283,
+          "waveBonus": 150,
+          "cumGoldBeforeWave": 4189,
+          "cumGoldAfterWave": 4622
+        }
+      ]
+    },
+    {
+      "nodeId": 8,
+      "name": "伊朗高原",
+      "map": "map_west_asia",
+      "difficulty": 5.1,
+      "startGold": 870,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 3771,
+      "totalStageGold": 4288,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.545,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3060,
+          "killGold": 35,
+          "waveBonus": 48,
+          "cumGoldBeforeWave": 870,
+          "cumGoldAfterWave": 953
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.565,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 6657,
+          "killGold": 69,
+          "waveBonus": 56,
+          "cumGoldBeforeWave": 953,
+          "cumGoldAfterWave": 1078
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.584,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 15987,
+          "killGold": 107,
+          "waveBonus": 64,
+          "cumGoldBeforeWave": 1078,
+          "cumGoldAfterWave": 1249
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.603,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 9514,
+          "killGold": 86,
+          "waveBonus": 72,
+          "cumGoldBeforeWave": 1249,
+          "cumGoldAfterWave": 1407
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.623,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 10677,
+          "killGold": 115,
+          "waveBonus": 80,
+          "cumGoldBeforeWave": 1407,
+          "cumGoldAfterWave": 1602
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.642,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 42932,
+          "killGold": 186,
+          "waveBonus": 88,
+          "cumGoldBeforeWave": 1602,
+          "cumGoldAfterWave": 1876
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.662,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 33614,
+          "killGold": 215,
+          "waveBonus": 96,
+          "cumGoldBeforeWave": 1876,
+          "cumGoldAfterWave": 2187
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.681,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 8,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 41298,
+          "killGold": 302,
+          "waveBonus": 104,
+          "cumGoldBeforeWave": 2187,
+          "cumGoldAfterWave": 2593
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.701,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 57766,
+          "killGold": 318,
+          "waveBonus": 112,
+          "cumGoldBeforeWave": 2593,
+          "cumGoldAfterWave": 3023
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.72,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 52765,
+          "killGold": 242,
+          "waveBonus": 120,
+          "cumGoldBeforeWave": 3023,
+          "cumGoldAfterWave": 3385
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.74,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 48393,
+          "killGold": 258,
+          "waveBonus": 128,
+          "cumGoldBeforeWave": 3385,
+          "cumGoldAfterWave": 3771
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.759,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 122589,
+          "killGold": 381,
+          "waveBonus": 136,
+          "cumGoldBeforeWave": 3771,
+          "cumGoldAfterWave": 4288
+        }
+      ]
+    },
+    {
+      "nodeId": 9,
+      "name": "伊斯法罕绿洲",
+      "map": "map_west_asia",
+      "difficulty": 6.15,
+      "startGold": 980,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 3963,
+      "totalStageGold": 4494,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.562,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 3690,
+          "killGold": 35,
+          "waveBonus": 50,
+          "cumGoldBeforeWave": 980,
+          "cumGoldAfterWave": 1065
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.582,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 8028,
+          "killGold": 76,
+          "waveBonus": 58,
+          "cumGoldBeforeWave": 1065,
+          "cumGoldAfterWave": 1199
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.602,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 19278,
+          "killGold": 107,
+          "waveBonus": 66,
+          "cumGoldBeforeWave": 1199,
+          "cumGoldAfterWave": 1372
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.622,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 11473,
+          "killGold": 86,
+          "waveBonus": 74,
+          "cumGoldBeforeWave": 1372,
+          "cumGoldAfterWave": 1532
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.642,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 12875,
+          "killGold": 125,
+          "waveBonus": 82,
+          "cumGoldBeforeWave": 1532,
+          "cumGoldAfterWave": 1739
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.662,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 51771,
+          "killGold": 193,
+          "waveBonus": 90,
+          "cumGoldBeforeWave": 1739,
+          "cumGoldAfterWave": 2022
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.682,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 40535,
+          "killGold": 220,
+          "waveBonus": 98,
+          "cumGoldBeforeWave": 2022,
+          "cumGoldAfterWave": 2340
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.702,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 8,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 49800,
+          "killGold": 311,
+          "waveBonus": 106,
+          "cumGoldBeforeWave": 2340,
+          "cumGoldAfterWave": 2757
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.722,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 69659,
+          "killGold": 323,
+          "waveBonus": 114,
+          "cumGoldBeforeWave": 2757,
+          "cumGoldAfterWave": 3194
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.742,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 63628,
+          "killGold": 250,
+          "waveBonus": 122,
+          "cumGoldBeforeWave": 3194,
+          "cumGoldAfterWave": 3566
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.762,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 58356,
+          "killGold": 267,
+          "waveBonus": 130,
+          "cumGoldBeforeWave": 3566,
+          "cumGoldAfterWave": 3963
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.782,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 147828,
+          "killGold": 393,
+          "waveBonus": 138,
+          "cumGoldBeforeWave": 3963,
+          "cumGoldAfterWave": 4494
+        }
+      ]
+    },
+    {
+      "nodeId": 10,
+      "name": "巴格达围城",
+      "map": "map_west_asia",
+      "difficulty": 7.6,
+      "startGold": 1140,
+      "totalWaves": 14,
+      "goldBeforeFinalWave": 5554,
+      "totalStageGold": 6048,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.581,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 4560,
+          "killGold": 40,
+          "waveBonus": 52,
+          "cumGoldBeforeWave": 1140,
+          "cumGoldAfterWave": 1232
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.602,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 9920,
+          "killGold": 78,
+          "waveBonus": 60,
+          "cumGoldBeforeWave": 1232,
+          "cumGoldAfterWave": 1370
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.623,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 23824,
+          "killGold": 109,
+          "waveBonus": 68,
+          "cumGoldBeforeWave": 1370,
+          "cumGoldAfterWave": 1547
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.643,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 14178,
+          "killGold": 87,
+          "waveBonus": 76,
+          "cumGoldBeforeWave": 1547,
+          "cumGoldAfterWave": 1710
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.664,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 15911,
+          "killGold": 125,
+          "waveBonus": 84,
+          "cumGoldBeforeWave": 1710,
+          "cumGoldAfterWave": 1919
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.685,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 63977,
+          "killGold": 200,
+          "waveBonus": 92,
+          "cumGoldBeforeWave": 1919,
+          "cumGoldAfterWave": 2211
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.706,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 50092,
+          "killGold": 223,
+          "waveBonus": 100,
+          "cumGoldBeforeWave": 2211,
+          "cumGoldAfterWave": 2534
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.726,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 8,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 61541,
+          "killGold": 315,
+          "waveBonus": 108,
+          "cumGoldBeforeWave": 2534,
+          "cumGoldAfterWave": 2957
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.747,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 86083,
+          "killGold": 343,
+          "waveBonus": 116,
+          "cumGoldBeforeWave": 2957,
+          "cumGoldAfterWave": 3416
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.768,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 9,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 95578,
+          "killGold": 424,
+          "waveBonus": 124,
+          "cumGoldBeforeWave": 3416,
+          "cumGoldAfterWave": 3964
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.789,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 135546,
+          "killGold": 450,
+          "waveBonus": 132,
+          "cumGoldBeforeWave": 3964,
+          "cumGoldAfterWave": 4546
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.809,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 182682,
+          "killGold": 412,
+          "waveBonus": 140,
+          "cumGoldBeforeWave": 4546,
+          "cumGoldAfterWave": 5098
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 0.83,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 125579,
+          "killGold": 308,
+          "waveBonus": 148,
+          "cumGoldBeforeWave": 5098,
+          "cumGoldAfterWave": 5554
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 0.851,
+          "groups": [
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 2,
+              "interval": 5.0
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 3.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": "boss_baghdad",
+          "totalWaveHp": 253620,
+          "killGold": 338,
+          "waveBonus": 156,
+          "cumGoldBeforeWave": 5554,
+          "cumGoldAfterWave": 6048
+        }
+      ]
+    },
+    {
+      "nodeId": 11,
+      "name": "安纳托利亚",
+      "map": "map_west_asia",
+      "difficulty": 8.8,
+      "startGold": 1240,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 4381,
+      "totalStageGold": 4939,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.595,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 5280,
+          "killGold": 40,
+          "waveBonus": 53,
+          "cumGoldBeforeWave": 1240,
+          "cumGoldAfterWave": 1333
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.616,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 11487,
+          "killGold": 78,
+          "waveBonus": 61,
+          "cumGoldBeforeWave": 1333,
+          "cumGoldAfterWave": 1472
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.637,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 27585,
+          "killGold": 111,
+          "waveBonus": 69,
+          "cumGoldBeforeWave": 1472,
+          "cumGoldAfterWave": 1652
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.659,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 16416,
+          "killGold": 96,
+          "waveBonus": 77,
+          "cumGoldBeforeWave": 1652,
+          "cumGoldAfterWave": 1825
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.68,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 18423,
+          "killGold": 130,
+          "waveBonus": 85,
+          "cumGoldBeforeWave": 1825,
+          "cumGoldAfterWave": 2040
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.701,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 74078,
+          "killGold": 205,
+          "waveBonus": 93,
+          "cumGoldBeforeWave": 2040,
+          "cumGoldAfterWave": 2338
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.722,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 58001,
+          "killGold": 226,
+          "waveBonus": 101,
+          "cumGoldBeforeWave": 2338,
+          "cumGoldAfterWave": 2665
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.743,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 8,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 71259,
+          "killGold": 330,
+          "waveBonus": 109,
+          "cumGoldBeforeWave": 2665,
+          "cumGoldAfterWave": 3104
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.765,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 99675,
+          "killGold": 348,
+          "waveBonus": 117,
+          "cumGoldBeforeWave": 3104,
+          "cumGoldAfterWave": 3569
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.786,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 91045,
+          "killGold": 270,
+          "waveBonus": 125,
+          "cumGoldBeforeWave": 3569,
+          "cumGoldAfterWave": 3964
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.807,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 83501,
+          "killGold": 284,
+          "waveBonus": 133,
+          "cumGoldBeforeWave": 3964,
+          "cumGoldAfterWave": 4381
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.828,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 211527,
+          "killGold": 417,
+          "waveBonus": 141,
+          "cumGoldBeforeWave": 4381,
+          "cumGoldAfterWave": 4939
+        }
+      ]
+    },
+    {
+      "nodeId": 12,
+      "name": "大马士革·阿勒颇",
+      "map": "map_west_asia",
+      "difficulty": 10.2,
+      "startGold": 1350,
+      "totalWaves": 14,
+      "goldBeforeFinalWave": 5960,
+      "totalStageGold": 6462,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.609,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 6120,
+          "killGold": 40,
+          "waveBonus": 55,
+          "cumGoldBeforeWave": 1350,
+          "cumGoldAfterWave": 1445
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.631,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 13314,
+          "killGold": 78,
+          "waveBonus": 63,
+          "cumGoldBeforeWave": 1445,
+          "cumGoldAfterWave": 1586
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.653,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 31974,
+          "killGold": 118,
+          "waveBonus": 71,
+          "cumGoldBeforeWave": 1586,
+          "cumGoldAfterWave": 1775
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.674,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 19028,
+          "killGold": 96,
+          "waveBonus": 79,
+          "cumGoldBeforeWave": 1775,
+          "cumGoldAfterWave": 1950
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.696,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 21354,
+          "killGold": 135,
+          "waveBonus": 87,
+          "cumGoldBeforeWave": 1950,
+          "cumGoldAfterWave": 2172
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.718,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 85864,
+          "killGold": 212,
+          "waveBonus": 95,
+          "cumGoldBeforeWave": 2172,
+          "cumGoldAfterWave": 2479
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.74,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 67228,
+          "killGold": 241,
+          "waveBonus": 103,
+          "cumGoldBeforeWave": 2479,
+          "cumGoldAfterWave": 2823
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.761,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 8,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 82595,
+          "killGold": 339,
+          "waveBonus": 111,
+          "cumGoldBeforeWave": 2823,
+          "cumGoldAfterWave": 3273
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.783,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 115533,
+          "killGold": 355,
+          "waveBonus": 119,
+          "cumGoldBeforeWave": 3273,
+          "cumGoldAfterWave": 3747
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.805,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 9,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 128276,
+          "killGold": 429,
+          "waveBonus": 127,
+          "cumGoldBeforeWave": 3747,
+          "cumGoldAfterWave": 4303
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.827,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 181917,
+          "killGold": 481,
+          "waveBonus": 135,
+          "cumGoldBeforeWave": 4303,
+          "cumGoldAfterWave": 4919
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.848,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wall_catapult",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 245179,
+          "killGold": 429,
+          "waveBonus": 143,
+          "cumGoldBeforeWave": 4919,
+          "cumGoldAfterWave": 5491
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 0.87,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 168540,
+          "killGold": 318,
+          "waveBonus": 151,
+          "cumGoldBeforeWave": 5491,
+          "cumGoldAfterWave": 5960
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 0.892,
+          "groups": [
+            {
+              "enemyId": "enemy_crusader_knight",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 148733,
+          "killGold": 343,
+          "waveBonus": 159,
+          "cumGoldBeforeWave": 5960,
+          "cumGoldAfterWave": 6462
+        }
+      ]
+    },
+    {
+      "nodeId": 13,
+      "name": "伏尔加保加尔",
+      "map": "map_east_europe",
+      "difficulty": 12.0,
+      "startGold": 1480,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 5161,
+      "totalStageGold": 5671,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.625,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 9300,
+          "killGold": 45,
+          "waveBonus": 56,
+          "cumGoldBeforeWave": 1480,
+          "cumGoldAfterWave": 1581
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.647,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 22877,
+          "killGold": 116,
+          "waveBonus": 64,
+          "cumGoldBeforeWave": 1581,
+          "cumGoldAfterWave": 1761
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.67,
+          "groups": [
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 28019,
+          "killGold": 145,
+          "waveBonus": 72,
+          "cumGoldBeforeWave": 1761,
+          "cumGoldAfterWave": 1978
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.692,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 26863,
+          "killGold": 102,
+          "waveBonus": 80,
+          "cumGoldBeforeWave": 1978,
+          "cumGoldAfterWave": 2160
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.714,
+          "groups": [
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 47400,
+          "killGold": 225,
+          "waveBonus": 88,
+          "cumGoldBeforeWave": 2160,
+          "cumGoldAfterWave": 2473
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.737,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 31878,
+          "killGold": 128,
+          "waveBonus": 96,
+          "cumGoldBeforeWave": 2473,
+          "cumGoldAfterWave": 2697
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.759,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 80655,
+          "killGold": 287,
+          "waveBonus": 104,
+          "cumGoldBeforeWave": 2697,
+          "cumGoldAfterWave": 3088
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.781,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 128726,
+          "killGold": 435,
+          "waveBonus": 112,
+          "cumGoldBeforeWave": 3088,
+          "cumGoldAfterWave": 3635
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.804,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 131239,
+          "killGold": 410,
+          "waveBonus": 120,
+          "cumGoldBeforeWave": 3635,
+          "cumGoldAfterWave": 4165
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.826,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 116374,
+          "killGold": 308,
+          "waveBonus": 128,
+          "cumGoldBeforeWave": 4165,
+          "cumGoldAfterWave": 4601
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.848,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 188616,
+          "killGold": 424,
+          "waveBonus": 136,
+          "cumGoldBeforeWave": 4601,
+          "cumGoldAfterWave": 5161
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.871,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 185240,
+          "killGold": 366,
+          "waveBonus": 144,
+          "cumGoldBeforeWave": 5161,
+          "cumGoldAfterWave": 5671
+        }
+      ]
+    },
+    {
+      "nodeId": 14,
+      "name": "基辅罗斯平原",
+      "map": "map_east_europe",
+      "difficulty": 14.1,
+      "startGold": 1620,
+      "totalWaves": 12,
+      "goldBeforeFinalWave": 5406,
+      "totalStageGold": 5930,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.641,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 10928,
+          "killGold": 50,
+          "waveBonus": 58,
+          "cumGoldBeforeWave": 1620,
+          "cumGoldAfterWave": 1728
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.664,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 26881,
+          "killGold": 116,
+          "waveBonus": 66,
+          "cumGoldBeforeWave": 1728,
+          "cumGoldAfterWave": 1910
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.687,
+          "groups": [
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 32922,
+          "killGold": 150,
+          "waveBonus": 74,
+          "cumGoldBeforeWave": 1910,
+          "cumGoldAfterWave": 2134
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.71,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 31564,
+          "killGold": 111,
+          "waveBonus": 82,
+          "cumGoldBeforeWave": 2134,
+          "cumGoldAfterWave": 2327
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.733,
+          "groups": [
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 55695,
+          "killGold": 235,
+          "waveBonus": 90,
+          "cumGoldBeforeWave": 2327,
+          "cumGoldAfterWave": 2652
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.756,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 37457,
+          "killGold": 133,
+          "waveBonus": 98,
+          "cumGoldBeforeWave": 2652,
+          "cumGoldAfterWave": 2883
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.779,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 94770,
+          "killGold": 305,
+          "waveBonus": 106,
+          "cumGoldBeforeWave": 2883,
+          "cumGoldAfterWave": 3294
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.802,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 151253,
+          "killGold": 446,
+          "waveBonus": 114,
+          "cumGoldBeforeWave": 3294,
+          "cumGoldAfterWave": 3854
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.825,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 154206,
+          "killGold": 410,
+          "waveBonus": 122,
+          "cumGoldBeforeWave": 3854,
+          "cumGoldAfterWave": 4386
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.848,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 136739,
+          "killGold": 320,
+          "waveBonus": 130,
+          "cumGoldBeforeWave": 4386,
+          "cumGoldAfterWave": 4836
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.87,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 221624,
+          "killGold": 432,
+          "waveBonus": 138,
+          "cumGoldBeforeWave": 4836,
+          "cumGoldAfterWave": 5406
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.893,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 217657,
+          "killGold": 378,
+          "waveBonus": 146,
+          "cumGoldBeforeWave": 5406,
+          "cumGoldAfterWave": 5930
+        }
+      ]
+    },
+    {
+      "nodeId": 15,
+      "name": "列格尼察原野",
+      "map": "map_east_europe",
+      "difficulty": 16.6,
+      "startGold": 1790,
+      "totalWaves": 14,
+      "goldBeforeFinalWave": 7080,
+      "totalStageGold": 7757,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.658,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 12865,
+          "killGold": 50,
+          "waveBonus": 60,
+          "cumGoldBeforeWave": 1790,
+          "cumGoldAfterWave": 1900
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.682,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 31647,
+          "killGold": 118,
+          "waveBonus": 68,
+          "cumGoldBeforeWave": 1900,
+          "cumGoldAfterWave": 2086
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.705,
+          "groups": [
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 38759,
+          "killGold": 157,
+          "waveBonus": 76,
+          "cumGoldBeforeWave": 2086,
+          "cumGoldAfterWave": 2319
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.729,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 37161,
+          "killGold": 111,
+          "waveBonus": 84,
+          "cumGoldBeforeWave": 2319,
+          "cumGoldAfterWave": 2514
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.752,
+          "groups": [
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 65570,
+          "killGold": 235,
+          "waveBonus": 92,
+          "cumGoldBeforeWave": 2514,
+          "cumGoldAfterWave": 2841
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.776,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 44098,
+          "killGold": 135,
+          "waveBonus": 100,
+          "cumGoldBeforeWave": 2841,
+          "cumGoldAfterWave": 3076
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.799,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 111573,
+          "killGold": 308,
+          "waveBonus": 108,
+          "cumGoldBeforeWave": 3076,
+          "cumGoldAfterWave": 3492
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.823,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 178071,
+          "killGold": 454,
+          "waveBonus": 116,
+          "cumGoldBeforeWave": 3492,
+          "cumGoldAfterWave": 4062
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.846,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 181548,
+          "killGold": 434,
+          "waveBonus": 124,
+          "cumGoldBeforeWave": 4062,
+          "cumGoldAfterWave": 4620
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.87,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 9,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 274189,
+          "killGold": 590,
+          "waveBonus": 132,
+          "cumGoldBeforeWave": 4620,
+          "cumGoldAfterWave": 5342
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.893,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 271991,
+          "killGold": 529,
+          "waveBonus": 140,
+          "cumGoldBeforeWave": 5342,
+          "cumGoldAfterWave": 6011
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.917,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 191648,
+          "killGold": 309,
+          "waveBonus": 148,
+          "cumGoldBeforeWave": 6011,
+          "cumGoldAfterWave": 6468
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 0.941,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 316259,
+          "killGold": 456,
+          "waveBonus": 156,
+          "cumGoldBeforeWave": 6468,
+          "cumGoldAfterWave": 7080
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 0.964,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 384662,
+          "killGold": 513,
+          "waveBonus": 164,
+          "cumGoldBeforeWave": 7080,
+          "cumGoldAfterWave": 7757
+        }
+      ]
+    },
+    {
+      "nodeId": 16,
+      "name": "蒂萨河冰河",
+      "map": "map_east_europe",
+      "difficulty": 20.0,
+      "startGold": 2000,
+      "totalWaves": 15,
+      "goldBeforeFinalWave": 8496,
+      "totalStageGold": 9170,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.678,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 15500,
+          "killGold": 50,
+          "waveBonus": 62,
+          "cumGoldBeforeWave": 2000,
+          "cumGoldAfterWave": 2112
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.703,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 38128,
+          "killGold": 127,
+          "waveBonus": 70,
+          "cumGoldBeforeWave": 2112,
+          "cumGoldAfterWave": 2309
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.727,
+          "groups": [
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 46698,
+          "killGold": 157,
+          "waveBonus": 78,
+          "cumGoldBeforeWave": 2309,
+          "cumGoldAfterWave": 2544
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.751,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 44772,
+          "killGold": 112,
+          "waveBonus": 86,
+          "cumGoldBeforeWave": 2544,
+          "cumGoldAfterWave": 2742
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.775,
+          "groups": [
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 79000,
+          "killGold": 245,
+          "waveBonus": 94,
+          "cumGoldBeforeWave": 2742,
+          "cumGoldAfterWave": 3081
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.799,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 53130,
+          "killGold": 142,
+          "waveBonus": 102,
+          "cumGoldBeforeWave": 3081,
+          "cumGoldAfterWave": 3325
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.824,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 134426,
+          "killGold": 313,
+          "waveBonus": 110,
+          "cumGoldBeforeWave": 3325,
+          "cumGoldAfterWave": 3748
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.848,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 214544,
+          "killGold": 477,
+          "waveBonus": 118,
+          "cumGoldBeforeWave": 3748,
+          "cumGoldAfterWave": 4343
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.872,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 218732,
+          "killGold": 438,
+          "waveBonus": 126,
+          "cumGoldBeforeWave": 4343,
+          "cumGoldAfterWave": 4907
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.896,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 9,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 330348,
+          "killGold": 603,
+          "waveBonus": 134,
+          "cumGoldBeforeWave": 4907,
+          "cumGoldAfterWave": 5644
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.921,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 327700,
+          "killGold": 553,
+          "waveBonus": 142,
+          "cumGoldBeforeWave": 5644,
+          "cumGoldAfterWave": 6339
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.945,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 20,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 10,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 492936,
+          "killGold": 760,
+          "waveBonus": 150,
+          "cumGoldBeforeWave": 6339,
+          "cumGoldAfterWave": 7249
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 0.969,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 294106,
+          "killGold": 395,
+          "waveBonus": 158,
+          "cumGoldBeforeWave": 7249,
+          "cumGoldAfterWave": 7802
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 0.993,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 463448,
+          "killGold": 528,
+          "waveBonus": 166,
+          "cumGoldBeforeWave": 7802,
+          "cumGoldAfterWave": 8496
+        },
+        {
+          "wave": 15,
+          "hpScale": 4.488,
+          "goldScale": 1.017,
+          "groups": [
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 6,
+              "interval": 2.2
+            }
+          ],
+          "bossId": "boss_bela",
+          "totalWaveHp": 629206,
+          "killGold": 500,
+          "waveBonus": 174,
+          "cumGoldBeforeWave": 8496,
+          "cumGoldAfterWave": 9170
+        }
+      ]
+    },
+    {
+      "nodeId": 17,
+      "name": "亚得里亚海滨",
+      "map": "map_east_europe",
+      "difficulty": 23.5,
+      "startGold": 2230,
+      "totalWaves": 15,
+      "goldBeforeFinalWave": 8899,
+      "totalStageGold": 9546,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.696,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 18212,
+          "killGold": 50,
+          "waveBonus": 64,
+          "cumGoldBeforeWave": 2230,
+          "cumGoldAfterWave": 2344
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.721,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 44801,
+          "killGold": 127,
+          "waveBonus": 72,
+          "cumGoldBeforeWave": 2344,
+          "cumGoldAfterWave": 2543
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.746,
+          "groups": [
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 54870,
+          "killGold": 162,
+          "waveBonus": 80,
+          "cumGoldBeforeWave": 2543,
+          "cumGoldAfterWave": 2785
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.771,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 52607,
+          "killGold": 121,
+          "waveBonus": 88,
+          "cumGoldBeforeWave": 2785,
+          "cumGoldAfterWave": 2994
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.795,
+          "groups": [
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 92825,
+          "killGold": 250,
+          "waveBonus": 96,
+          "cumGoldBeforeWave": 2994,
+          "cumGoldAfterWave": 3340
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.82,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 62428,
+          "killGold": 142,
+          "waveBonus": 104,
+          "cumGoldBeforeWave": 3340,
+          "cumGoldAfterWave": 3586
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.845,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 157950,
+          "killGold": 331,
+          "waveBonus": 112,
+          "cumGoldBeforeWave": 3586,
+          "cumGoldAfterWave": 4029
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.87,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 252089,
+          "killGold": 480,
+          "waveBonus": 120,
+          "cumGoldBeforeWave": 4029,
+          "cumGoldAfterWave": 4629
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.895,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 257011,
+          "killGold": 448,
+          "waveBonus": 128,
+          "cumGoldBeforeWave": 4629,
+          "cumGoldAfterWave": 5205
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.92,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 9,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 388159,
+          "killGold": 628,
+          "waveBonus": 136,
+          "cumGoldBeforeWave": 5205,
+          "cumGoldAfterWave": 5969
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.945,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 385048,
+          "killGold": 558,
+          "waveBonus": 144,
+          "cumGoldBeforeWave": 5969,
+          "cumGoldAfterWave": 6671
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 0.969,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_axeman",
+              "count": 20,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 10,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 579200,
+          "killGold": 795,
+          "waveBonus": 152,
+          "cumGoldBeforeWave": 6671,
+          "cumGoldAfterWave": 7618
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 0.994,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_lithuanian_wolf",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 345575,
+          "killGold": 408,
+          "waveBonus": 160,
+          "cumGoldBeforeWave": 7618,
+          "cumGoldAfterWave": 8186
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 1.019,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_polish_lancer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 544551,
+          "killGold": 545,
+          "waveBonus": 168,
+          "cumGoldBeforeWave": 8186,
+          "cumGoldAfterWave": 8899
+        },
+        {
+          "wave": 15,
+          "hpScale": 4.488,
+          "goldScale": 1.044,
+          "groups": [
+            {
+              "enemyId": "enemy_rus_druzhina",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_teutonic_warden",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 535777,
+          "killGold": 471,
+          "waveBonus": 176,
+          "cumGoldBeforeWave": 8899,
+          "cumGoldAfterWave": 9546
+        }
+      ]
+    },
+    {
+      "nodeId": 18,
+      "name": "博多湾·神风试炼",
+      "map": "map_kamikaze",
+      "difficulty": 29.0,
+      "startGold": 2530,
+      "totalWaves": 15,
+      "goldBeforeFinalWave": 10672,
+      "totalStageGold": 11607,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.72,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 43500,
+          "killGold": 120,
+          "waveBonus": 67,
+          "cumGoldBeforeWave": 2530,
+          "cumGoldAfterWave": 2717
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.746,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 85669,
+          "killGold": 219,
+          "waveBonus": 75,
+          "cumGoldBeforeWave": 2717,
+          "cumGoldAfterWave": 3011
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.771,
+          "groups": [
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 58360,
+          "killGold": 149,
+          "waveBonus": 83,
+          "cumGoldBeforeWave": 3011,
+          "cumGoldAfterWave": 3243
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.797,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 123680,
+          "killGold": 240,
+          "waveBonus": 91,
+          "cumGoldBeforeWave": 3243,
+          "cumGoldAfterWave": 3574
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.823,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 81330,
+          "killGold": 205,
+          "waveBonus": 99,
+          "cumGoldBeforeWave": 3574,
+          "cumGoldAfterWave": 3878
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.848,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_hungarian_xbow",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 102251,
+          "killGold": 145,
+          "waveBonus": 107,
+          "cumGoldBeforeWave": 3878,
+          "cumGoldAfterWave": 4130
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.874,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 289693,
+          "killGold": 463,
+          "waveBonus": 115,
+          "cumGoldBeforeWave": 4130,
+          "cumGoldAfterWave": 4708
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.9,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 437944,
+          "killGold": 669,
+          "waveBonus": 123,
+          "cumGoldBeforeWave": 4708,
+          "cumGoldAfterWave": 5500
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.926,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 483352,
+          "killGold": 660,
+          "waveBonus": 131,
+          "cumGoldBeforeWave": 5500,
+          "cumGoldAfterWave": 6291
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.951,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 9,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 695422,
+          "killGold": 889,
+          "waveBonus": 139,
+          "cumGoldBeforeWave": 6291,
+          "cumGoldAfterWave": 7319
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 0.977,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 752695,
+          "killGold": 859,
+          "waveBonus": 147,
+          "cumGoldBeforeWave": 7319,
+          "cumGoldAfterWave": 8325
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 1.003,
+          "groups": [
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 20,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 10,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1058969,
+          "killGold": 1130,
+          "waveBonus": 155,
+          "cumGoldBeforeWave": 8325,
+          "cumGoldAfterWave": 9610
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 1.028,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 398094,
+          "killGold": 312,
+          "waveBonus": 163,
+          "cumGoldBeforeWave": 9610,
+          "cumGoldAfterWave": 10085
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 1.054,
+          "groups": [
+            {
+              "enemyId": "enemy_abbasid_shield",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 559609,
+          "killGold": 416,
+          "waveBonus": 171,
+          "cumGoldBeforeWave": 10085,
+          "cumGoldAfterWave": 10672
+        },
+        {
+          "wave": 15,
+          "hpScale": 4.488,
+          "goldScale": 1.08,
+          "groups": [
+            {
+              "enemyId": "enemy_wakou_skiff",
+              "count": 8,
+              "interval": 2.0
+            },
+            {
+              "enemyId": "enemy_kamikaze_samurai",
+              "count": 10,
+              "interval": 1.8
+            }
+          ],
+          "bossId": "boss_hojo",
+          "totalWaveHp": 1160028,
+          "killGold": 756,
+          "waveBonus": 179,
+          "cumGoldBeforeWave": 10672,
+          "cumGoldAfterWave": 11607
+        }
+      ]
+    },
+    {
+      "nodeId": 19,
+      "name": "白藤江与雨林泥沼",
+      "map": "map_jungle",
+      "difficulty": 34.0,
+      "startGold": 2820,
+      "totalWaves": 15,
+      "goldBeforeFinalWave": 12609,
+      "totalStageGold": 13463,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.738,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 22100,
+          "killGold": 50,
+          "waveBonus": 69,
+          "cumGoldBeforeWave": 2820,
+          "cumGoldAfterWave": 2939
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.765,
+          "groups": [
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 80585,
+          "killGold": 207,
+          "waveBonus": 77,
+          "cumGoldBeforeWave": 2939,
+          "cumGoldAfterWave": 3223
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.791,
+          "groups": [
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 60965,
+          "killGold": 140,
+          "waveBonus": 85,
+          "cumGoldBeforeWave": 3223,
+          "cumGoldAfterWave": 3448
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.818,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 104411,
+          "killGold": 166,
+          "waveBonus": 93,
+          "cumGoldBeforeWave": 3448,
+          "cumGoldAfterWave": 3707
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.844,
+          "groups": [
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 123556,
+          "killGold": 250,
+          "waveBonus": 101,
+          "cumGoldBeforeWave": 3707,
+          "cumGoldAfterWave": 4058
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.87,
+          "groups": [
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 164220,
+          "killGold": 221,
+          "waveBonus": 109,
+          "cumGoldBeforeWave": 4058,
+          "cumGoldAfterWave": 4388
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.897,
+          "groups": [
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 433296,
+          "killGold": 660,
+          "waveBonus": 117,
+          "cumGoldBeforeWave": 4388,
+          "cumGoldAfterWave": 5165
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.923,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 8,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 475419,
+          "killGold": 644,
+          "waveBonus": 125,
+          "cumGoldBeforeWave": 5165,
+          "cumGoldAfterWave": 5934
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.949,
+          "groups": [
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 710532,
+          "killGold": 920,
+          "waveBonus": 133,
+          "cumGoldBeforeWave": 5934,
+          "cumGoldAfterWave": 6987
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 0.976,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 9,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 753785,
+          "killGold": 857,
+          "waveBonus": 141,
+          "cumGoldBeforeWave": 6987,
+          "cumGoldAfterWave": 7985
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 1.002,
+          "groups": [
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 6,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1086572,
+          "killGold": 1195,
+          "waveBonus": 149,
+          "cumGoldBeforeWave": 7985,
+          "cumGoldAfterWave": 9329
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 1.028,
+          "groups": [
+            {
+              "enemyId": "enemy_delhi_skirmisher",
+              "count": 20,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 10,
+              "interval": 0.9
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1146725,
+          "killGold": 1080,
+          "waveBonus": 157,
+          "cumGoldBeforeWave": 9329,
+          "cumGoldAfterWave": 10566
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 1.055,
+          "groups": [
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 1,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 982721,
+          "killGold": 792,
+          "waveBonus": 165,
+          "cumGoldBeforeWave": 10566,
+          "cumGoldAfterWave": 11523
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 1.081,
+          "groups": [
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 2,
+              "interval": 6.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1246303,
+          "killGold": 913,
+          "waveBonus": 173,
+          "cumGoldBeforeWave": 11523,
+          "cumGoldAfterWave": 12609
+        },
+        {
+          "wave": 15,
+          "hpScale": 4.488,
+          "goldScale": 1.108,
+          "groups": [
+            {
+              "enemyId": "enemy_java_war_elephant",
+              "count": 2,
+              "interval": 8.0
+            },
+            {
+              "enemyId": "enemy_viet_ambusher",
+              "count": 10,
+              "interval": 1.8
+            }
+          ],
+          "bossId": "boss_viet_java",
+          "totalWaveHp": 1329264,
+          "killGold": 673,
+          "waveBonus": 181,
+          "cumGoldBeforeWave": 12609,
+          "cumGoldAfterWave": 13463
+        }
+      ]
+    },
+    {
+      "nodeId": 20,
+      "name": "艾因贾鲁山谷",
+      "map": "map_ain_jalut",
+      "difficulty": 42.0,
+      "startGold": 3330,
+      "totalWaves": 18,
+      "goldBeforeFinalWave": 17415,
+      "totalStageGold": 18434,
+      "waves": [
+        {
+          "wave": 1,
+          "hpScale": 1.0,
+          "goldScale": 0.764,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 5,
+              "interval": 2.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 25200,
+          "killGold": 50,
+          "waveBonus": 72,
+          "cumGoldBeforeWave": 3330,
+          "cumGoldAfterWave": 3452
+        },
+        {
+          "wave": 2,
+          "hpScale": 1.145,
+          "goldScale": 0.791,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 7,
+              "interval": 1.6
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 2,
+              "interval": 1.6
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 80310,
+          "killGold": 158,
+          "waveBonus": 80,
+          "cumGoldBeforeWave": 3452,
+          "cumGoldAfterWave": 3690
+        },
+        {
+          "wave": 3,
+          "hpScale": 1.29,
+          "goldScale": 0.818,
+          "groups": [
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 2,
+              "interval": 2.2
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 117571,
+          "killGold": 217,
+          "waveBonus": 88,
+          "cumGoldBeforeWave": 3690,
+          "cumGoldAfterWave": 3995
+        },
+        {
+          "wave": 4,
+          "hpScale": 1.435,
+          "goldScale": 0.846,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 8,
+              "interval": 1.0
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 1,
+              "interval": 1.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 95227,
+          "killGold": 154,
+          "waveBonus": 96,
+          "cumGoldBeforeWave": 3995,
+          "cumGoldAfterWave": 4245
+        },
+        {
+          "wave": 5,
+          "hpScale": 1.58,
+          "goldScale": 0.873,
+          "groups": [
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.4
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 5,
+              "interval": 1.1
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 141015,
+          "killGold": 250,
+          "waveBonus": 104,
+          "cumGoldBeforeWave": 4245,
+          "cumGoldAfterWave": 4599
+        },
+        {
+          "wave": 6,
+          "hpScale": 1.725,
+          "goldScale": 0.9,
+          "groups": [
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 2,
+              "interval": 2.4
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 5,
+              "interval": 1.4
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 202136,
+          "killGold": 310,
+          "waveBonus": 112,
+          "cumGoldBeforeWave": 4599,
+          "cumGoldAfterWave": 5021
+        },
+        {
+          "wave": 7,
+          "hpScale": 1.888,
+          "goldScale": 0.927,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 10,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 5,
+              "interval": 1.3
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 312030,
+          "killGold": 481,
+          "waveBonus": 120,
+          "cumGoldBeforeWave": 5021,
+          "cumGoldAfterWave": 5622
+        },
+        {
+          "wave": 8,
+          "hpScale": 2.087,
+          "goldScale": 0.955,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 12,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 3,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 8,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 525924,
+          "killGold": 686,
+          "waveBonus": 128,
+          "cumGoldBeforeWave": 5622,
+          "cumGoldAfterWave": 6436
+        },
+        {
+          "wave": 9,
+          "hpScale": 2.322,
+          "goldScale": 0.982,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 14,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 535407,
+          "killGold": 713,
+          "waveBonus": 136,
+          "cumGoldBeforeWave": 6436,
+          "cumGoldAfterWave": 7285
+        },
+        {
+          "wave": 10,
+          "hpScale": 2.593,
+          "goldScale": 1.009,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 16,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 4,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 9,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 1,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 806993,
+          "killGold": 900,
+          "waveBonus": 144,
+          "cumGoldBeforeWave": 7285,
+          "cumGoldAfterWave": 8329
+        },
+        {
+          "wave": 11,
+          "hpScale": 2.9,
+          "goldScale": 1.037,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 18,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 844074,
+          "killGold": 943,
+          "waveBonus": 152,
+          "cumGoldBeforeWave": 8329,
+          "cumGoldAfterWave": 9424
+        },
+        {
+          "wave": 12,
+          "hpScale": 3.243,
+          "goldScale": 1.064,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 20,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 5,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 10,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1231302,
+          "killGold": 1167,
+          "waveBonus": 160,
+          "cumGoldBeforeWave": 9424,
+          "cumGoldAfterWave": 10751
+        },
+        {
+          "wave": 13,
+          "hpScale": 3.622,
+          "goldScale": 1.091,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 22,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 6,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 7,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1257305,
+          "killGold": 1178,
+          "waveBonus": 168,
+          "cumGoldBeforeWave": 10751,
+          "cumGoldAfterWave": 12097
+        },
+        {
+          "wave": 14,
+          "hpScale": 4.037,
+          "goldScale": 1.118,
+          "groups": [
+            {
+              "enemyId": "enemy_arab_levy",
+              "count": 24,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 6,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 10,
+              "interval": 0.9
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1719278,
+          "killGold": 1378,
+          "waveBonus": 176,
+          "cumGoldBeforeWave": 12097,
+          "cumGoldAfterWave": 13651
+        },
+        {
+          "wave": 15,
+          "hpScale": 4.488,
+          "goldScale": 1.146,
+          "groups": [
+            {
+              "enemyId": "enemy_rum_ghazi",
+              "count": 26,
+              "interval": 0.85
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 7,
+              "interval": 2.1
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 7,
+              "interval": 1.3
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 5.0
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1787885,
+          "killGold": 1408,
+          "waveBonus": 184,
+          "cumGoldBeforeWave": 13651,
+          "cumGoldAfterWave": 15243
+        },
+        {
+          "wave": 16,
+          "hpScale": 4.975,
+          "goldScale": 1.173,
+          "groups": [
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_desert_assassin",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 1,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1013407,
+          "killGold": 764,
+          "waveBonus": 192,
+          "cumGoldBeforeWave": 15243,
+          "cumGoldAfterWave": 16199
+        },
+        {
+          "wave": 17,
+          "hpScale": 5.498,
+          "goldScale": 1.2,
+          "groups": [
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 5,
+              "interval": 1.8
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 6,
+              "interval": 1.2
+            },
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 2,
+              "interval": 6.0
+            },
+            {
+              "enemyId": "enemy_syrian_cleric",
+              "count": 2,
+              "interval": 4.5
+            }
+          ],
+          "bossId": null,
+          "totalWaveHp": 1533282,
+          "killGold": 1016,
+          "waveBonus": 200,
+          "cumGoldBeforeWave": 16199,
+          "cumGoldAfterWave": 17415
+        },
+        {
+          "wave": 18,
+          "hpScale": 6.057,
+          "goldScale": 1.228,
+          "groups": [
+            {
+              "enemyId": "enemy_mamluk_lancer",
+              "count": 3,
+              "interval": 4.5
+            },
+            {
+              "enemyId": "enemy_mamluk_archer",
+              "count": 8,
+              "interval": 2.0
+            }
+          ],
+          "bossId": "boss_baibars",
+          "totalWaveHp": 2033950,
+          "killGold": 811,
+          "waveBonus": 208,
+          "cumGoldBeforeWave": 17415,
+          "cumGoldAfterWave": 18434
+        }
+      ]
+    }
+  ]
+}

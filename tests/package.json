@@ -1,0 +1,22 @@
+{
+  "name": "mongol-empire-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QA automation for 长生天之弓：汗国纪元 (data validation, E2E, platform package audits)",
+  "scripts": {
+    "validate:data": "node scripts/validate_data.mjs",
+    "validate:assets": "node scripts/validate_assets.mjs",
+    "qa:data": "node scripts/run_all.mjs --phase data",
+    "qa:smoke": "node scripts/run_all.mjs --phase smoke",
+    "qa:e2e": "node scripts/run_all.mjs --phase e2e",
+    "qa:platform": "node scripts/run_all.mjs --phase platform",
+    "qa:all": "node scripts/run_all.mjs --phase all",
+    "report": "node scripts/make_report.mjs"
+  },
+  "dependencies": {
+    "acorn": "^8.19.2",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.50.0"
+  }
+}

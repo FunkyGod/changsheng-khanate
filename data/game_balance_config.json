@@ -1,0 +1,3057 @@
+{
+  "meta": {
+    "gameTitle": "长生天之弓：汗国纪元",
+    "version": "1.0.0",
+    "gridSize": {
+      "cols": 16,
+      "rows": 9
+    },
+    "baseConstants": {
+      "baseTowerCost": 100,
+      "baseDps": 20.0,
+      "armorK": 100.0,
+      "alchemyResK": 100.0,
+      "baseCritMult": 1.6,
+      "maxCritChance": 0.9,
+      "maxVulnerability": 1.0,
+      "maxSlowRatio": 0.65,
+      "bossMaxSlowRatio": 0.4,
+      "bossPercentDpsCapRatio": 0.06,
+      "playerBaseHp": 20,
+      "baseCommandCap": 8,
+      "maxCommandCap": 14,
+      "earlyWaveBonusPerSec": 2.5,
+      "sellRefundBase": 0.75,
+      "sellRefundAdvanced": 0.7,
+      "respecBranchRefund": 0.8,
+      "mobileMoveCooldownSec": 12.0,
+      "mobileRelocateStunSec": 1.5,
+      "econTowerSoftCap": 2,
+      "econTowerOverflowMult": 0.5,
+      "levelCostMultipliers": [
+        1.0,
+        0.85,
+        1.25,
+        2.2,
+        3.1,
+        4.4
+      ],
+      "levelPowerBenchmarks": [
+        1.0,
+        1.55,
+        2.35,
+        4.05,
+        5.95,
+        8.6
+      ],
+      "enemyBaseHp": 100.0
+    }
+  },
+  "factions": [
+    {
+      "id": "yuan",
+      "name": "大汗直属与元朝",
+      "unlockNode": 1
+    },
+    {
+      "id": "chagatai",
+      "name": "察合台汗国",
+      "unlockNode": 3
+    },
+    {
+      "id": "ilkhan",
+      "name": "伊利汗国",
+      "unlockNode": 9
+    },
+    {
+      "id": "goldenhorde",
+      "name": "金帐/钦察汗国",
+      "unlockNode": 13
+    },
+    {
+      "id": "special",
+      "name": "特殊与附庸设施",
+      "unlockNode": 1
+    }
+  ],
+  "towers": [
+    {
+      "id": "kesig_archer",
+      "name": "怯薛军弓营",
+      "faction": "yuan",
+      "c1": 100,
+      "tags": [
+        "ranged",
+        "cavalry_archer",
+        "anti_air"
+      ],
+      "attackType": "direct_single",
+      "damageType": "physical",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 20,
+          "interval": 1.0,
+          "range": 3.4,
+          "crit": 0.08,
+          "critMult": 1.6,
+          "flatPen": 0,
+          "pctPen": 0.0,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        },
+        {
+          "lv": 2,
+          "dmg": 27,
+          "interval": 0.87,
+          "range": 3.6,
+          "crit": 0.1,
+          "critMult": 1.6,
+          "flatPen": 5,
+          "pctPen": 0.0,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        },
+        {
+          "lv": 3,
+          "dmg": 37,
+          "interval": 0.79,
+          "range": 3.8,
+          "crit": 0.12,
+          "critMult": 1.6,
+          "flatPen": 10,
+          "pctPen": 0.0,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "kesig_sharpshooter",
+          "name": "神射手（重弓）",
+          "attackType": "pierce_line",
+          "damageType": "physical",
+          "mobile": false,
+          "tags": [
+            "ranged",
+            "cavalry_archer",
+            "anti_air",
+            "pierce"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 92,
+              "interval": 0.9,
+              "range": 5.0,
+              "crit": 0.22,
+              "critMult": 1.85,
+              "flatPen": 25,
+              "pctPen": 0.0,
+              "aoeTargets": 1.9,
+              "pierceMax": 3,
+              "shieldMult": 1.0,
+              "antiAirBonus": 0.35
+            },
+            {
+              "lv": 5,
+              "dmg": 126,
+              "interval": 0.84,
+              "range": 5.3,
+              "crit": 0.26,
+              "critMult": 1.85,
+              "flatPen": 35,
+              "pctPen": 0.0,
+              "aoeTargets": 2.1,
+              "pierceMax": 4,
+              "shieldMult": 1.0,
+              "antiAirBonus": 0.35
+            },
+            {
+              "lv": 6,
+              "dmg": 172,
+              "interval": 0.78,
+              "range": 5.6,
+              "crit": 0.3,
+              "critMult": 1.85,
+              "flatPen": 45,
+              "pctPen": 0.0,
+              "aoeTargets": 2.3,
+              "pierceMax": 5,
+              "shieldMult": 1.0,
+              "antiAirBonus": 0.35
+            }
+          ]
+        },
+        "B": {
+          "id": "kesig_mangudai",
+          "name": "曼古歹（游骑）",
+          "attackType": "displacement_shot",
+          "damageType": "physical",
+          "mobile": true,
+          "tags": [
+            "ranged",
+            "cavalry_archer",
+            "mobile",
+            "control"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 44,
+              "interval": 0.56,
+              "range": 3.6,
+              "crit": 0.14,
+              "critMult": 1.65,
+              "flatPen": 10,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "knockbackEvery": 3,
+              "knockbackDist": 0.45,
+              "shieldMult": 1.0
+            },
+            {
+              "lv": 5,
+              "dmg": 60,
+              "interval": 0.51,
+              "range": 3.8,
+              "crit": 0.16,
+              "critMult": 1.65,
+              "flatPen": 15,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "knockbackEvery": 3,
+              "knockbackDist": 0.55,
+              "shieldMult": 1.0
+            },
+            {
+              "lv": 6,
+              "dmg": 82,
+              "interval": 0.47,
+              "range": 4.0,
+              "crit": 0.18,
+              "critMult": 1.65,
+              "flatPen": 20,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "knockbackEvery": 3,
+              "knockbackDist": 0.65,
+              "shieldMult": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "siege_trebuchet",
+      "name": "工兵投石车",
+      "faction": "yuan",
+      "c1": 175,
+      "tags": [
+        "siege",
+        "aoe"
+      ],
+      "attackType": "parabolic_aoe",
+      "damageType": "physical",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 68,
+          "interval": 2.6,
+          "range": 4.4,
+          "aoeRadius": 1.15,
+          "crit": 0.05,
+          "critMult": 1.6,
+          "flatPen": 0,
+          "pctPen": 0.0,
+          "aoeTargets": 2.3,
+          "shieldMult": 1.35
+        },
+        {
+          "lv": 2,
+          "dmg": 98,
+          "interval": 2.45,
+          "range": 4.6,
+          "aoeRadius": 1.25,
+          "crit": 0.06,
+          "critMult": 1.6,
+          "flatPen": 0,
+          "pctPen": 0.05,
+          "aoeTargets": 2.5,
+          "shieldMult": 1.45
+        },
+        {
+          "lv": 3,
+          "dmg": 138,
+          "interval": 2.3,
+          "range": 4.8,
+          "aoeRadius": 1.35,
+          "crit": 0.07,
+          "critMult": 1.6,
+          "flatPen": 0,
+          "pctPen": 0.1,
+          "aoeTargets": 2.7,
+          "shieldMult": 1.55
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "trebuchet_counterweight",
+          "name": "回回炮（巨石）",
+          "attackType": "parabolic_aoe",
+          "damageType": "physical",
+          "mobile": false,
+          "tags": [
+            "siege",
+            "aoe",
+            "shield_breaker"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 295,
+              "interval": 2.85,
+              "range": 6.0,
+              "aoeRadius": 1.55,
+              "crit": 0.1,
+              "critMult": 1.7,
+              "flatPen": 0,
+              "pctPen": 0.3,
+              "aoeTargets": 2.9,
+              "shieldMult": 2.4,
+              "armorBreakPct": 0.25
+            },
+            {
+              "lv": 5,
+              "dmg": 420,
+              "interval": 2.7,
+              "range": 6.3,
+              "aoeRadius": 1.7,
+              "crit": 0.12,
+              "critMult": 1.7,
+              "flatPen": 0,
+              "pctPen": 0.4,
+              "aoeTargets": 3.2,
+              "shieldMult": 2.7,
+              "armorBreakPct": 0.25
+            },
+            {
+              "lv": 6,
+              "dmg": 595,
+              "interval": 2.55,
+              "range": 6.6,
+              "aoeRadius": 1.85,
+              "crit": 0.14,
+              "critMult": 1.7,
+              "flatPen": 0,
+              "pctPen": 0.5,
+              "aoeTargets": 3.5,
+              "shieldMult": 3.0,
+              "armorBreakPct": 0.25
+            }
+          ]
+        },
+        "B": {
+          "id": "trebuchet_thunderbomb",
+          "name": "震天雷（火药）",
+          "attackType": "parabolic_aoe",
+          "damageType": "hybrid",
+          "mobile": false,
+          "tags": [
+            "siege",
+            "aoe",
+            "gunpowder",
+            "control"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 215,
+              "interval": 2.25,
+              "range": 4.6,
+              "aoeRadius": 1.65,
+              "crit": 0.1,
+              "critMult": 1.6,
+              "flatPen": 0,
+              "pctPen": 0.15,
+              "aoeTargets": 3.4,
+              "dotDps": 22,
+              "dotDur": 4.0,
+              "stunSec": 0.55,
+              "shieldMult": 1.7
+            },
+            {
+              "lv": 5,
+              "dmg": 305,
+              "interval": 2.12,
+              "range": 4.8,
+              "aoeRadius": 1.8,
+              "crit": 0.12,
+              "critMult": 1.6,
+              "flatPen": 0,
+              "pctPen": 0.2,
+              "aoeTargets": 3.7,
+              "dotDps": 32,
+              "dotDur": 4.0,
+              "stunSec": 0.65,
+              "shieldMult": 1.85
+            },
+            {
+              "lv": 6,
+              "dmg": 435,
+              "interval": 2.0,
+              "range": 5.0,
+              "aoeRadius": 1.95,
+              "crit": 0.14,
+              "critMult": 1.6,
+              "flatPen": 0,
+              "pctPen": 0.25,
+              "aoeTargets": 4.0,
+              "dotDps": 46,
+              "dotDur": 4.0,
+              "stunSec": 0.75,
+              "shieldMult": 2.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ordu_pavilion",
+      "name": "斡耳朵帐篷",
+      "faction": "yuan",
+      "c1": 150,
+      "tags": [
+        "support",
+        "econ"
+      ],
+      "attackType": "aura_econ",
+      "damageType": "none",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "range": 2.0,
+          "atkSpeedAura": 0.1,
+          "rangeAura": 0.05,
+          "goldPer15s": 8
+        },
+        {
+          "lv": 2,
+          "range": 2.2,
+          "atkSpeedAura": 0.14,
+          "rangeAura": 0.07,
+          "goldPer15s": 12
+        },
+        {
+          "lv": 3,
+          "range": 2.4,
+          "atkSpeedAura": 0.18,
+          "rangeAura": 0.09,
+          "goldPer15s": 17
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "ordu_yam_station",
+          "name": "驿站（那颜）",
+          "attackType": "aura_econ",
+          "damageType": "none",
+          "tags": [
+            "support"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "range": 2.6,
+              "atkSpeedAura": 0.26,
+              "rangeAura": 0.12,
+              "heroCdReduce": 0.12
+            },
+            {
+              "lv": 5,
+              "range": 2.9,
+              "atkSpeedAura": 0.33,
+              "rangeAura": 0.15,
+              "heroCdReduce": 0.16
+            },
+            {
+              "lv": 6,
+              "range": 3.2,
+              "atkSpeedAura": 0.4,
+              "rangeAura": 0.18,
+              "heroCdReduce": 0.2
+            }
+          ]
+        },
+        "B": {
+          "id": "ordu_pasture",
+          "name": "牧场（贡赋）",
+          "attackType": "aura_econ",
+          "damageType": "none",
+          "tags": [
+            "support",
+            "econ"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "range": 2.4,
+              "atkSpeedAura": 0.1,
+              "goldPer12s": 24,
+              "killGoldBonus": 0.18,
+              "silverDropChance": 0.04
+            },
+            {
+              "lv": 5,
+              "range": 2.6,
+              "atkSpeedAura": 0.1,
+              "goldPer12s": 36,
+              "killGoldBonus": 0.24,
+              "silverDropChance": 0.06
+            },
+            {
+              "lv": 6,
+              "range": 2.8,
+              "atkSpeedAura": 0.1,
+              "goldPer12s": 52,
+              "killGoldBonus": 0.32,
+              "silverDropChance": 0.08
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "chagatai_rider",
+      "name": "草原轻骑",
+      "faction": "chagatai",
+      "c1": 120,
+      "tags": [
+        "cavalry_archer",
+        "mobile"
+      ],
+      "attackType": "direct_single",
+      "damageType": "physical",
+      "mobile": true,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 25,
+          "interval": 1.05,
+          "range": 3.5,
+          "crit": 0.16,
+          "critMult": 1.7,
+          "flatPen": 0,
+          "pctPen": 0.0,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        },
+        {
+          "lv": 2,
+          "dmg": 35,
+          "interval": 0.95,
+          "range": 3.7,
+          "crit": 0.2,
+          "critMult": 1.75,
+          "flatPen": 0,
+          "pctPen": 0.0,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        },
+        {
+          "lv": 3,
+          "dmg": 48,
+          "interval": 0.86,
+          "range": 3.9,
+          "crit": 0.24,
+          "critMult": 1.8,
+          "flatPen": 5,
+          "pctPen": 0.0,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "chagatai_composite_cav",
+          "name": "复合弓骑",
+          "attackType": "direct_single",
+          "damageType": "physical",
+          "mobile": true,
+          "tags": [
+            "cavalry_archer",
+            "mobile",
+            "anti_fast"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 82,
+              "interval": 0.8,
+              "range": 4.1,
+              "crit": 0.3,
+              "critMult": 1.95,
+              "flatPen": 10,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "shieldMult": 1.0,
+              "hunterMaxBonus": 0.48
+            },
+            {
+              "lv": 5,
+              "dmg": 114,
+              "interval": 0.74,
+              "range": 4.3,
+              "crit": 0.35,
+              "critMult": 2.05,
+              "flatPen": 15,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "shieldMult": 1.0,
+              "hunterMaxBonus": 0.48
+            },
+            {
+              "lv": 6,
+              "dmg": 156,
+              "interval": 0.69,
+              "range": 4.5,
+              "crit": 0.4,
+              "critMult": 2.15,
+              "flatPen": 20,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "shieldMult": 1.0,
+              "hunterMaxBonus": 0.48
+            }
+          ]
+        },
+        "B": {
+          "id": "chagatai_javelin",
+          "name": "撒马尔罕镖骑",
+          "attackType": "direct_single",
+          "damageType": "physical",
+          "mobile": true,
+          "tags": [
+            "cavalry_archer",
+            "mobile",
+            "control"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 62,
+              "interval": 0.88,
+              "range": 3.5,
+              "crit": 0.16,
+              "critMult": 1.65,
+              "flatPen": 15,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "slow": 0.22,
+              "bleedDps": 18,
+              "shieldMult": 1.0
+            },
+            {
+              "lv": 5,
+              "dmg": 86,
+              "interval": 0.82,
+              "range": 3.7,
+              "crit": 0.18,
+              "critMult": 1.65,
+              "flatPen": 22,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "slow": 0.28,
+              "bleedDps": 26,
+              "shieldMult": 1.0
+            },
+            {
+              "lv": 6,
+              "dmg": 118,
+              "interval": 0.76,
+              "range": 3.9,
+              "crit": 0.2,
+              "critMult": 1.65,
+              "flatPen": 30,
+              "pctPen": 0.0,
+              "aoeTargets": 1.0,
+              "slow": 0.34,
+              "bleedDps": 38,
+              "shieldMult": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "chagatai_antibeast",
+      "name": "南亚特攻营",
+      "faction": "chagatai",
+      "c1": 190,
+      "tags": [
+        "ranged",
+        "anti_giant"
+      ],
+      "attackType": "percent_execute",
+      "damageType": "alchemy",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 34,
+          "interval": 1.65,
+          "range": 4.0,
+          "crit": 0.05,
+          "critMult": 1.6,
+          "pctHp": 0.012,
+          "bossPctCap": 45,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        },
+        {
+          "lv": 2,
+          "dmg": 48,
+          "interval": 1.55,
+          "range": 4.2,
+          "crit": 0.06,
+          "critMult": 1.6,
+          "pctHp": 0.015,
+          "bossPctCap": 70,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        },
+        {
+          "lv": 3,
+          "dmg": 66,
+          "interval": 1.45,
+          "range": 4.4,
+          "crit": 0.07,
+          "critMult": 1.6,
+          "pctHp": 0.018,
+          "bossPctCap": 105,
+          "aoeTargets": 1.0,
+          "shieldMult": 1.0
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "chagatai_fireox",
+          "name": "火牛火箭阵",
+          "attackType": "percent_execute",
+          "damageType": "alchemy",
+          "mobile": false,
+          "tags": [
+            "ranged",
+            "anti_giant",
+            "gunpowder"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 110,
+              "interval": 1.55,
+              "range": 4.4,
+              "crit": 0.1,
+              "critMult": 1.6,
+              "pctHp": 0.026,
+              "bossPctCap": 190,
+              "giantBonus": 0.4,
+              "aoeTargets": 1.4,
+              "shieldMult": 1.1
+            },
+            {
+              "lv": 5,
+              "dmg": 155,
+              "interval": 1.45,
+              "range": 4.6,
+              "crit": 0.12,
+              "critMult": 1.6,
+              "pctHp": 0.032,
+              "bossPctCap": 280,
+              "giantBonus": 0.4,
+              "aoeTargets": 1.5,
+              "shieldMult": 1.15
+            },
+            {
+              "lv": 6,
+              "dmg": 215,
+              "interval": 1.35,
+              "range": 4.8,
+              "crit": 0.14,
+              "critMult": 1.6,
+              "pctHp": 0.038,
+              "bossPctCap": 410,
+              "giantBonus": 0.4,
+              "aoeTargets": 1.6,
+              "shieldMult": 1.2
+            }
+          ]
+        },
+        "B": {
+          "id": "chagatai_mahout",
+          "name": "驯象师（反制）",
+          "attackType": "summon_block",
+          "damageType": "physical",
+          "mobile": false,
+          "tags": [
+            "summon",
+            "control",
+            "anti_giant"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 42,
+              "interval": 1.3,
+              "range": 3.0,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "summonCount": 1,
+              "summonHp": 520,
+              "summonArmor": 70,
+              "blockCount": 3,
+              "respawnSec": 14,
+              "aoeTargets": 1.0,
+              "shieldMult": 1.0
+            },
+            {
+              "lv": 5,
+              "dmg": 58,
+              "interval": 1.3,
+              "range": 3.0,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "summonCount": 1,
+              "summonHp": 760,
+              "summonArmor": 95,
+              "blockCount": 3,
+              "respawnSec": 12,
+              "aoeTargets": 1.0,
+              "shieldMult": 1.0
+            },
+            {
+              "lv": 6,
+              "dmg": 80,
+              "interval": 1.3,
+              "range": 3.0,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "summonCount": 1,
+              "summonHp": 1080,
+              "summonArmor": 120,
+              "blockCount": 4,
+              "respawnSec": 10,
+              "aoeTargets": 1.0,
+              "shieldMult": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ilkhan_alchemy",
+      "name": "炼金工坊",
+      "faction": "ilkhan",
+      "c1": 165,
+      "tags": [
+        "alchemy",
+        "dot"
+      ],
+      "attackType": "ground_dot",
+      "damageType": "alchemy",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 12,
+          "interval": 2.0,
+          "range": 3.4,
+          "dotDps": 22,
+          "dotDur": 3.5,
+          "trueRatio": 0.4,
+          "aoeRadius": 1.05,
+          "aoeTargets": 2.2
+        },
+        {
+          "lv": 2,
+          "dmg": 18,
+          "interval": 1.9,
+          "range": 3.6,
+          "dotDps": 34,
+          "dotDur": 4.0,
+          "trueRatio": 0.4,
+          "aoeRadius": 1.15,
+          "aoeTargets": 2.4
+        },
+        {
+          "lv": 3,
+          "dmg": 25,
+          "interval": 1.8,
+          "range": 3.8,
+          "dotDps": 50,
+          "dotDur": 4.5,
+          "trueRatio": 0.4,
+          "aoeRadius": 1.25,
+          "aoeTargets": 2.6
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "ilkhan_naphtha",
+          "name": "猛火油柜",
+          "attackType": "ground_dot",
+          "damageType": "true",
+          "mobile": false,
+          "tags": [
+            "alchemy",
+            "dot",
+            "true_dmg"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 30,
+              "interval": 1.85,
+              "range": 3.6,
+              "dotDps": 72,
+              "dotDur": 5.0,
+              "trueRatio": 1.0,
+              "aoeRadius": 1.35,
+              "aoeTargets": 2.6,
+              "maxStacks": 2
+            },
+            {
+              "lv": 5,
+              "dmg": 42,
+              "interval": 1.85,
+              "range": 3.8,
+              "dotDps": 102,
+              "dotDur": 5.0,
+              "trueRatio": 1.0,
+              "aoeRadius": 1.45,
+              "aoeTargets": 2.8,
+              "maxStacks": 2
+            },
+            {
+              "lv": 6,
+              "dmg": 58,
+              "interval": 1.85,
+              "range": 4.0,
+              "dotDps": 142,
+              "dotDur": 5.0,
+              "trueRatio": 1.0,
+              "aoeRadius": 1.55,
+              "aoeTargets": 3.0,
+              "maxStacks": 3
+            }
+          ]
+        },
+        "B": {
+          "id": "ilkhan_poison_mist",
+          "name": "波斯毒雾弹",
+          "attackType": "ground_dot",
+          "damageType": "alchemy",
+          "mobile": false,
+          "tags": [
+            "alchemy",
+            "dot",
+            "control"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 0,
+              "interval": 2.0,
+              "range": 3.9,
+              "dotDps": 46,
+              "dotDur": 5.5,
+              "aoeRadius": 1.65,
+              "aoeTargets": 3.4,
+              "slow": 0.3,
+              "alchemyVuln": 0.2,
+              "blind": true
+            },
+            {
+              "lv": 5,
+              "dmg": 0,
+              "interval": 2.0,
+              "range": 4.1,
+              "dotDps": 68,
+              "dotDur": 5.5,
+              "aoeRadius": 1.8,
+              "aoeTargets": 3.7,
+              "slow": 0.36,
+              "alchemyVuln": 0.26,
+              "blind": true
+            },
+            {
+              "lv": 6,
+              "dmg": 0,
+              "interval": 2.0,
+              "range": 4.3,
+              "dotDps": 98,
+              "dotDur": 5.5,
+              "aoeRadius": 1.95,
+              "aoeTargets": 4.0,
+              "slow": 0.42,
+              "alchemyVuln": 0.32,
+              "blind": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ilkhan_abbasid",
+      "name": "阿拔斯炮台",
+      "faction": "ilkhan",
+      "c1": 160,
+      "tags": [
+        "alchemy",
+        "shield_breaker"
+      ],
+      "attackType": "chain_arc",
+      "damageType": "alchemy",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 28,
+          "interval": 1.35,
+          "range": 3.8,
+          "crit": 0.08,
+          "critMult": 1.6,
+          "chainTargets": 2,
+          "aoeTargets": 1.88,
+          "shieldMult": 1.3
+        },
+        {
+          "lv": 2,
+          "dmg": 40,
+          "interval": 1.28,
+          "range": 4.0,
+          "crit": 0.1,
+          "critMult": 1.6,
+          "chainTargets": 2,
+          "aoeTargets": 1.88,
+          "shieldMult": 1.4
+        },
+        {
+          "lv": 3,
+          "dmg": 56,
+          "interval": 1.2,
+          "range": 4.2,
+          "crit": 0.12,
+          "critMult": 1.6,
+          "chainTargets": 3,
+          "aoeTargets": 2.65,
+          "shieldMult": 1.5
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "ilkhan_observatory",
+          "name": "星象塔（奥术）",
+          "attackType": "chain_arc",
+          "damageType": "alchemy",
+          "mobile": false,
+          "tags": [
+            "alchemy",
+            "support",
+            "chain"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 82,
+              "interval": 1.15,
+              "range": 4.4,
+              "crit": 0.15,
+              "critMult": 1.7,
+              "alchemyPierce": 0.3,
+              "chainTargets": 3,
+              "aoeTargets": 2.65,
+              "critAuraPerTower": 0.03,
+              "shieldMult": 1.4
+            },
+            {
+              "lv": 5,
+              "dmg": 118,
+              "interval": 1.08,
+              "range": 4.7,
+              "crit": 0.18,
+              "critMult": 1.7,
+              "alchemyPierce": 0.3,
+              "chainTargets": 4,
+              "aoeTargets": 3.34,
+              "critAuraPerTower": 0.04,
+              "shieldMult": 1.5
+            },
+            {
+              "lv": 6,
+              "dmg": 166,
+              "interval": 1.0,
+              "range": 5.0,
+              "crit": 0.22,
+              "critMult": 1.7,
+              "alchemyPierce": 0.3,
+              "chainTargets": 5,
+              "aoeTargets": 3.94,
+              "critAuraPerTower": 0.05,
+              "shieldMult": 1.6
+            }
+          ]
+        },
+        "B": {
+          "id": "ilkhan_battering_ram",
+          "name": "攻城槌营地",
+          "attackType": "summon_block",
+          "damageType": "physical",
+          "mobile": false,
+          "tags": [
+            "summon",
+            "siege",
+            "shield_breaker"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 55,
+              "interval": 1.7,
+              "range": 2.8,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "shieldDmgFlat": 165,
+              "shieldMult": 3.0,
+              "summonHp": 480,
+              "respawnSec": 11,
+              "aoeTargets": 1.0
+            },
+            {
+              "lv": 5,
+              "dmg": 80,
+              "interval": 1.7,
+              "range": 2.8,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "shieldDmgFlat": 245,
+              "shieldMult": 3.06,
+              "summonHp": 700,
+              "respawnSec": 11,
+              "aoeTargets": 1.0
+            },
+            {
+              "lv": 6,
+              "dmg": 115,
+              "interval": 1.7,
+              "range": 2.8,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "shieldDmgFlat": 355,
+              "shieldMult": 3.09,
+              "summonHp": 980,
+              "respawnSec": 11,
+              "aoeTargets": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "goldenhorde_barracks",
+      "name": "重装枪骑营",
+      "faction": "goldenhorde",
+      "c1": 135,
+      "tags": [
+        "summon",
+        "blocker"
+      ],
+      "attackType": "summon_block",
+      "damageType": "physical",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 10,
+          "interval": 1.0,
+          "range": 2.6,
+          "crit": 0.05,
+          "critMult": 1.6,
+          "summonCount": 2,
+          "summonHp": 150,
+          "summonArmor": 20,
+          "respawnSec": 10.0,
+          "aoeTargets": 2.0
+        },
+        {
+          "lv": 2,
+          "dmg": 15,
+          "interval": 1.0,
+          "range": 2.6,
+          "crit": 0.05,
+          "critMult": 1.6,
+          "summonCount": 2,
+          "summonHp": 225,
+          "summonArmor": 32,
+          "respawnSec": 9.0,
+          "aoeTargets": 2.0
+        },
+        {
+          "lv": 3,
+          "dmg": 22,
+          "interval": 1.0,
+          "range": 2.6,
+          "crit": 0.05,
+          "critMult": 1.6,
+          "summonCount": 2,
+          "summonHp": 320,
+          "summonArmor": 45,
+          "respawnSec": 8.5,
+          "aoeTargets": 2.0
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "gh_heavy_lancer",
+          "name": "怯薛重骑",
+          "attackType": "summon_block",
+          "damageType": "physical",
+          "mobile": false,
+          "tags": [
+            "summon",
+            "blocker"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 38,
+              "interval": 1.15,
+              "range": 2.8,
+              "crit": 0.08,
+              "critMult": 1.6,
+              "summonCount": 2,
+              "summonHp": 420,
+              "summonArmor": 75,
+              "reflect": 0.28,
+              "respawnSec": 12.0,
+              "aoeTargets": 2.0
+            },
+            {
+              "lv": 5,
+              "dmg": 54,
+              "interval": 1.15,
+              "range": 2.8,
+              "crit": 0.08,
+              "critMult": 1.6,
+              "summonCount": 2,
+              "summonHp": 610,
+              "summonArmor": 100,
+              "reflect": 0.35,
+              "respawnSec": 11.0,
+              "aoeTargets": 2.0
+            },
+            {
+              "lv": 6,
+              "dmg": 74,
+              "interval": 1.15,
+              "range": 2.8,
+              "crit": 0.08,
+              "critMult": 1.6,
+              "summonCount": 3,
+              "summonHp": 820,
+              "summonArmor": 125,
+              "reflect": 0.42,
+              "respawnSec": 10.0,
+              "aoeTargets": 3.0
+            }
+          ]
+        },
+        "B": {
+          "id": "gh_rus_infantry",
+          "name": "罗斯雇佣步兵",
+          "attackType": "summon_block",
+          "damageType": "physical",
+          "mobile": false,
+          "tags": [
+            "summon",
+            "blocker",
+            "swarm_block"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 16,
+              "interval": 1.0,
+              "range": 2.8,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "summonCount": 4,
+              "summonHp": 210,
+              "summonArmor": 35,
+              "respawnSec": 5.5,
+              "aoeTargets": 3.2
+            },
+            {
+              "lv": 5,
+              "dmg": 22,
+              "interval": 1.0,
+              "range": 2.8,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "summonCount": 5,
+              "summonHp": 275,
+              "summonArmor": 45,
+              "respawnSec": 4.8,
+              "aoeTargets": 3.8
+            },
+            {
+              "lv": 6,
+              "dmg": 30,
+              "interval": 1.0,
+              "range": 2.8,
+              "crit": 0.05,
+              "critMult": 1.6,
+              "summonCount": 6,
+              "summonHp": 360,
+              "summonArmor": 55,
+              "respawnSec": 4.2,
+              "aoeTargets": 4.4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "goldenhorde_court",
+      "name": "钦察汗庭",
+      "faction": "goldenhorde",
+      "c1": 155,
+      "tags": [
+        "support",
+        "econ"
+      ],
+      "attackType": "aura_econ",
+      "damageType": "alchemy",
+      "mobile": false,
+      "baseLevels": [
+        {
+          "lv": 1,
+          "dmg": 16,
+          "interval": 4.5,
+          "range": 2.6,
+          "killGoldBonus": 0.1,
+          "aoeTargets": 1.0
+        },
+        {
+          "lv": 2,
+          "dmg": 24,
+          "interval": 4.5,
+          "range": 2.6,
+          "killGoldBonus": 0.14,
+          "aoeTargets": 1.0
+        },
+        {
+          "lv": 3,
+          "dmg": 35,
+          "interval": 4.5,
+          "range": 2.6,
+          "killGoldBonus": 0.18,
+          "aoeTargets": 1.0
+        }
+      ],
+      "branches": {
+        "A": {
+          "id": "gh_darughachi",
+          "name": "达鲁花赤（督税）",
+          "attackType": "aura_econ",
+          "damageType": "none",
+          "tags": [
+            "support",
+            "econ"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "range": 2.8,
+              "killGoldBonus": 0.28,
+              "taxTributeSec": 10
+            },
+            {
+              "lv": 5,
+              "range": 3.1,
+              "killGoldBonus": 0.36,
+              "taxTributeSec": 15
+            },
+            {
+              "lv": 6,
+              "range": 3.5,
+              "killGoldBonus": 0.45,
+              "taxTributeSec": 22
+            }
+          ]
+        },
+        "B": {
+          "id": "gh_shaman_altar",
+          "name": "萨满祭坛（诅咒）",
+          "attackType": "chain_arc",
+          "damageType": "alchemy",
+          "mobile": false,
+          "tags": [
+            "alchemy",
+            "control",
+            "chain"
+          ],
+          "levels": [
+            {
+              "lv": 4,
+              "dmg": 95,
+              "interval": 3.0,
+              "range": 3.6,
+              "crit": 0.1,
+              "critMult": 1.6,
+              "chainTargets": 3,
+              "aoeTargets": 2.65,
+              "fearSec": 1.6
+            },
+            {
+              "lv": 5,
+              "dmg": 138,
+              "interval": 2.7,
+              "range": 3.9,
+              "crit": 0.12,
+              "critMult": 1.6,
+              "chainTargets": 4,
+              "aoeTargets": 3.34,
+              "fearSec": 1.9
+            },
+            {
+              "lv": 6,
+              "dmg": 195,
+              "interval": 2.4,
+              "range": 4.2,
+              "crit": 0.14,
+              "critMult": 1.6,
+              "chainTargets": 5,
+              "aoeTargets": 3.94,
+              "fearSec": 2.2
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "specialStructures": [
+    {
+      "id": "beacon_tower",
+      "name": "烽火台",
+      "costLv1": 90,
+      "upgradeCostLv2": 110,
+      "range": [
+        3.2,
+        4.2
+      ],
+      "critAura": [
+        0.06,
+        0.1
+      ],
+      "revealsStealth": true,
+      "countersSandstorm": true,
+      "occupiesCommandCap": false
+    },
+    {
+      "id": "rum_vassal_camp",
+      "name": "罗姆苏丹附庸营",
+      "costLv1": 140,
+      "upgradeCosts": [
+        120,
+        180
+      ],
+      "westAsiaDiscount": 0.25,
+      "westAsiaDmgBonus": 0.2,
+      "unlockNode": 11,
+      "levels": [
+        {
+          "lv": 1,
+          "summonCount": 2,
+          "summonHp": 240,
+          "summonArmor": 35,
+          "meleeDmg": 18,
+          "meleeInterval": 1.1,
+          "volleyCount": 2,
+          "volleyDmg": 32,
+          "volleyInterval": 4.0,
+          "respawnSec": 10.0
+        },
+        {
+          "lv": 2,
+          "summonCount": 3,
+          "summonHp": 350,
+          "summonArmor": 50,
+          "meleeDmg": 26,
+          "meleeInterval": 1.05,
+          "volleyCount": 3,
+          "volleyDmg": 44,
+          "volleyInterval": 3.6,
+          "respawnSec": 9.0
+        },
+        {
+          "lv": 3,
+          "summonCount": 3,
+          "summonHp": 500,
+          "summonArmor": 68,
+          "meleeDmg": 38,
+          "meleeInterval": 1.0,
+          "volleyCount": 3,
+          "volleyDmg": 62,
+          "volleyInterval": 3.2,
+          "burnDps": 14,
+          "respawnSec": 8.0
+        }
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "id": "hero_genghis",
+      "name": "成吉思汗",
+      "rarity": "SSR",
+      "role": "统帅",
+      "cd": 42,
+      "ultDmg": 420,
+      "ultType": "physical",
+      "globalAtkAura": 0.22,
+      "globalRangeAura": 0.08,
+      "idleMult": 0.25,
+      "star5Destiny": {
+        "name": "九斿同辉",
+        "effect": "全图塔共享暴击计数，每第4次暴击召唤九斿狼骑幻影冲刺4格(300物理+击退0.6格)；大招命中被击退目标CD额外-6s"
+      }
+    },
+    {
+      "id": "hero_subutai",
+      "name": "速不台",
+      "rarity": "SSR",
+      "role": "奇袭",
+      "cd": 38,
+      "ultDmg": 742,
+      "ultType": "physical",
+      "localAtkSpeedAura": 0.4,
+      "armorShred": 1.0,
+      "idleAutoPush": 0.25,
+      "star5Destiny": {
+        "name": "神策无间",
+        "effect": "【千里奔袭】追加第二落点回马斩(半径2.2格,220物理,重置破甲至5s)；旋风斩期间自身视为[可移动]塔并免疫台风吹飞"
+      }
+    },
+    {
+      "id": "hero_hulagu",
+      "name": "旭烈兀",
+      "rarity": "SSR",
+      "role": "攻城",
+      "cd": 46,
+      "ultDmg": 1770,
+      "ultType": "hybrid_true",
+      "siegeBonus": 0.3,
+      "shieldBonus": 0.6,
+      "idleEnhStone": 0.3,
+      "star5Destiny": {
+        "name": "焦土王座",
+        "effect": "焦土持续9s→13s，焦土上敌人死亡殉爆(140真伤,半径1.0格,可连锁)；焦土覆盖城墙按8.0×碎盾持续熔毁"
+      }
+    },
+    {
+      "id": "hero_kublai",
+      "name": "忽必烈",
+      "rarity": "SSR",
+      "role": "元朝火器",
+      "cd": 44,
+      "ultDmg": 520,
+      "ultType": "physical",
+      "armorPierce": 0.3,
+      "startGoldBonus": 120,
+      "idleSilverSilk": 0.25,
+      "star5Destiny": {
+        "name": "天工开物",
+        "effect": "齐射后可标记召唤回回炮支援(3×3格,380混合+4.0×碎盾)；全图火药/工程塔弹片连发由1次提升至2次(第二发35%)"
+      }
+    },
+    {
+      "id": "hero_batu",
+      "name": "拔都",
+      "rarity": "SR",
+      "role": "守备",
+      "cd": 36,
+      "ultDmg": 220,
+      "ultType": "alchemy",
+      "summonHpBonus": 0.4,
+      "iceWallSec": 5.5,
+      "idleFloor": 0.85,
+      "star5Destiny": {
+        "name": "铁幕永续",
+        "effect": "冰墙碎裂后塌缩为4s寒冰迟滞带(移速-55%/攻速-25%)；召唤单位复活减益额外提升至-40%"
+      }
+    },
+    {
+      "id": "hero_chagatai",
+      "name": "察合台",
+      "rarity": "SR",
+      "role": "法度",
+      "cd": 34,
+      "ultDmg": 0,
+      "ultType": "control",
+      "localCritAura": 0.14,
+      "vulnBonus": 0.45,
+      "firstClearBonus": 0.15,
+      "star5Destiny": {
+        "name": "札撒烙印",
+        "effect": "被暴击敌人叠【律令烙印】6s，死亡爆炸(180真伤,半径0.9格)并传染相邻1人；Boss定身2.4s→3.0s"
+      }
+    },
+    {
+      "id": "hero_tolui",
+      "name": "拖雷",
+      "rarity": "SR",
+      "role": "奇袭",
+      "cd": 36,
+      "ultDmg": 310,
+      "ultType": "physical",
+      "tauntSec": 4.5,
+      "eliteLootBonus": 0.22,
+      "star5Destiny": {
+        "name": "斡耳朵不破",
+        "effect": "虚影被击破时触发半径3.0格二次嘲讽2.0s并刷新自爆(310物理)；攻速叠层上限16→24层(+60%)"
+      }
+    },
+    {
+      "id": "hero_guokan",
+      "name": "郭侃",
+      "rarity": "SR",
+      "role": "攻城",
+      "cd": 30,
+      "ultDmg": 460,
+      "ultType": "true",
+      "localSiegeSpd": 0.28,
+      "idleEnhStone": 0.18,
+      "star5Destiny": {
+        "name": "雷公九子",
+        "effect": "震天雷分裂3颗延时子雷(各160无视护甲,1.2s后引爆,1.5×碎盾)；子雷对城墙目标伤害+50%"
+      }
+    },
+    {
+      "id": "hero_jebe",
+      "name": "哲别",
+      "rarity": "SR",
+      "role": "狙击",
+      "cd": 28,
+      "ultDmg": 540,
+      "ultType": "physical",
+      "rangeBonus": 1.2,
+      "executeThreshold": 0.15,
+      "idleSkip": 0.15,
+      "star5Destiny": {
+        "name": "鹰眼无界",
+        "effect": "贯穿巨箭对精英/Boss生效(50%贯穿伤害)；穿杨箭斩杀阈值15%→22%，贯穿击杀回复25%大招CD"
+      }
+    },
+    {
+      "id": "hero_jelme",
+      "name": "者勒蔑",
+      "rarity": "R",
+      "role": "开荒",
+      "cd": 26,
+      "ultDmg": 180,
+      "ultType": "physical",
+      "localAtkSpeedAura": 0.22,
+      "idleGold": 0.08,
+      "star5Destiny": {
+        "name": "群狼环伺",
+        "effect": "【狼矢齐发】目标6→9名，每箭生成70%伤害追狼箭回射第二目标；所在弓手/轻骑塔攻速+22%→+30%"
+      }
+    },
+    {
+      "id": "hero_muqali",
+      "name": "木华黎",
+      "rarity": "R",
+      "role": "阵地",
+      "cd": 30,
+      "ultDmg": 0,
+      "ultType": "support",
+      "localAtkAura": 0.15,
+      "idleCattle": 0.12,
+      "star5Destiny": {
+        "name": "太师镇国",
+        "effect": "阵令护盾25%→40% HP且免疫击退/眩晕；每波首次阵亡召唤单位以50%血量原地复活(每波限1次)"
+      }
+    },
+    {
+      "id": "hero_uriyangkhadai",
+      "name": "兀良合台",
+      "rarity": "R",
+      "role": "雨林对策",
+      "cd": 32,
+      "ultDmg": 240,
+      "ultType": "alchemy",
+      "terrainPenaltyResist": 0.6,
+      "revealsStealth": true,
+      "star5Destiny": {
+        "name": "焚瘴开路",
+        "effect": "烟障显形6s→10s，散去留3s燃油火路(80/s真伤)；地形/泥沼减益免疫60%→85%"
+      }
+    },
+    {
+      "id": "hero_rum_sultan",
+      "name": "凯霍斯鲁二世",
+      "rarity": "R",
+      "role": "附庸",
+      "cd": 35,
+      "ultDmg": 150,
+      "ultType": "alchemy",
+      "westAsiaDmgBonus": 0.25,
+      "westAsiaGold": 0.12,
+      "star5Destiny": {
+        "name": "苏丹誓约",
+        "effect": "援军4→6名；自动协防骑兵2→3名、持续12s→20s，阵亡30%概率留军旗(+10%攻速,8s)"
+      }
+    }
+  ],
+  "synergies": [
+    {
+      "id": "syn_steppe_storm",
+      "name": "草原风暴",
+      "req": "cavalry_archer >= 3",
+      "effect": "double_shot_22pct_and_fast_crit_dmg_25pct"
+    },
+    {
+      "id": "syn_imperial_ordnance",
+      "name": "帝国炮火",
+      "req": "siege >= 2 and alchemy >= 1",
+      "effect": "radius_25pct_burn_stacks_plus2_shield_25pct"
+    },
+    {
+      "id": "syn_kipchak_curtain",
+      "name": "钦察铁幕",
+      "req": "summon >= 2 and court >= 1",
+      "effect": "summon_res_15_reflect_12pct_death_shield"
+    },
+    {
+      "id": "syn_silk_road",
+      "name": "丝路双轨",
+      "req": "support_econ >= 2 and factions >= 2",
+      "effect": "tribute_15pct_hero_cd_minus12pct"
+    },
+    {
+      "id": "syn_desert_beacon",
+      "name": "大漠烽烟",
+      "req": "beacon >= 1 and (sharpshooter or trebuchet)",
+      "effect": "revealed_phys_vuln_12pct_crit_10pct"
+    },
+    {
+      "id": "syn_siege_symphony",
+      "name": "破城协奏",
+      "req": "battering_or_trebuchet >= 1 and naphtha >= 1",
+      "effect": "shield_break_blast_30pct_true"
+    },
+    {
+      "id": "syn_tengri_majesty",
+      "name": "长生天之威",
+      "req": "genghis + subutai + tolui",
+      "effect": "global_crit_15pct_ult_cd_minus18pct_stun_combo"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_steppe_scout",
+      "name": "草原斥候",
+      "tags": [
+        "fast_raider"
+      ],
+      "hpMult": 0.7,
+      "armor": 5,
+      "res": 0,
+      "speed": 1.35,
+      "gold": 8,
+      "leak": 1
+    },
+    {
+      "id": "enemy_xiliao_foot",
+      "name": "西辽长枪兵",
+      "tags": [
+        "light_swarm"
+      ],
+      "hpMult": 1.0,
+      "armor": 18,
+      "res": 5,
+      "speed": 0.95,
+      "gold": 10,
+      "leak": 1
+    },
+    {
+      "id": "enemy_xiliao_archer",
+      "name": "契丹弩手",
+      "tags": [
+        "ranged_slinger"
+      ],
+      "hpMult": 0.85,
+      "armor": 12,
+      "res": 10,
+      "speed": 0.9,
+      "gold": 12,
+      "leak": 1
+    },
+    {
+      "id": "enemy_khwarazm_raider",
+      "name": "花剌子模轻骑",
+      "tags": [
+        "fast_raider"
+      ],
+      "hpMult": 1.25,
+      "armor": 20,
+      "res": 5,
+      "speed": 1.55,
+      "gold": 15,
+      "leak": 1
+    },
+    {
+      "id": "enemy_khwarazm_heavy",
+      "name": "花剌子模重骑",
+      "tags": [
+        "heavy_armor"
+      ],
+      "hpMult": 2.8,
+      "armor": 85,
+      "res": 15,
+      "speed": 0.88,
+      "gold": 28,
+      "leak": 2
+    },
+    {
+      "id": "enemy_desert_assassin",
+      "name": "荒漠斥候刺客",
+      "tags": [
+        "stealth_ambush"
+      ],
+      "hpMult": 1.15,
+      "armor": 15,
+      "res": 10,
+      "speed": 1.4,
+      "gold": 20,
+      "leak": 1
+    },
+    {
+      "id": "enemy_delhi_skirmisher",
+      "name": "德里标枪兵",
+      "tags": [
+        "light_swarm"
+      ],
+      "hpMult": 1.3,
+      "armor": 25,
+      "res": 10,
+      "speed": 1.05,
+      "gold": 14,
+      "leak": 1
+    },
+    {
+      "id": "enemy_delhi_elephant",
+      "name": "德里战象",
+      "tags": [
+        "giant_beast"
+      ],
+      "hpMult": 9.5,
+      "armor": 75,
+      "res": 35,
+      "speed": 0.62,
+      "gold": 75,
+      "leak": 3
+    },
+    {
+      "id": "enemy_arab_levy",
+      "name": "沙漠弓步兵",
+      "tags": [
+        "light_swarm"
+      ],
+      "hpMult": 1.2,
+      "armor": 20,
+      "res": 15,
+      "speed": 1.0,
+      "gold": 13,
+      "leak": 1
+    },
+    {
+      "id": "enemy_rum_ghazi",
+      "name": "塞尔柱轻骑",
+      "tags": [
+        "fast_raider"
+      ],
+      "hpMult": 1.5,
+      "armor": 30,
+      "res": 15,
+      "speed": 1.45,
+      "gold": 18,
+      "leak": 1
+    },
+    {
+      "id": "enemy_abbasid_shield",
+      "name": "巴格达铁卫",
+      "tags": [
+        "shield_wall"
+      ],
+      "hpMult": 2.6,
+      "shieldMult": 1.2,
+      "armor": 65,
+      "res": 25,
+      "speed": 0.82,
+      "gold": 30,
+      "leak": 2
+    },
+    {
+      "id": "enemy_crusader_knight",
+      "name": "十字军重骑",
+      "tags": [
+        "heavy_armor"
+      ],
+      "hpMult": 3.4,
+      "armor": 115,
+      "res": 20,
+      "speed": 0.85,
+      "gold": 36,
+      "leak": 2
+    },
+    {
+      "id": "enemy_wall_catapult",
+      "name": "城墙守炮车",
+      "tags": [
+        "shield_wall",
+        "ranged_slinger"
+      ],
+      "hpMult": 4.2,
+      "shieldMult": 1.0,
+      "armor": 80,
+      "res": 30,
+      "speed": 0.48,
+      "gold": 44,
+      "leak": 2
+    },
+    {
+      "id": "enemy_syrian_cleric",
+      "name": "阿拔斯祭司",
+      "tags": [
+        "purify_support"
+      ],
+      "hpMult": 2.2,
+      "armor": 30,
+      "res": 50,
+      "speed": 0.88,
+      "gold": 34,
+      "leak": 2
+    },
+    {
+      "id": "enemy_rus_axeman",
+      "name": "罗斯斧兵",
+      "tags": [
+        "light_swarm"
+      ],
+      "hpMult": 1.55,
+      "armor": 35,
+      "res": 15,
+      "speed": 0.95,
+      "gold": 15,
+      "leak": 1
+    },
+    {
+      "id": "enemy_rus_druzhina",
+      "name": "罗斯亲卫重步",
+      "tags": [
+        "heavy_armor"
+      ],
+      "hpMult": 3.2,
+      "armor": 95,
+      "res": 25,
+      "speed": 0.8,
+      "gold": 32,
+      "leak": 2
+    },
+    {
+      "id": "enemy_polish_lancer",
+      "name": "波兰翼骑兵",
+      "tags": [
+        "fast_raider",
+        "heavy_armor"
+      ],
+      "hpMult": 2.9,
+      "armor": 70,
+      "res": 15,
+      "speed": 1.42,
+      "gold": 35,
+      "leak": 2
+    },
+    {
+      "id": "enemy_hungarian_xbow",
+      "name": "匈牙利重弩",
+      "tags": [
+        "ranged_slinger"
+      ],
+      "hpMult": 1.8,
+      "armor": 45,
+      "res": 20,
+      "speed": 0.88,
+      "gold": 22,
+      "leak": 1
+    },
+    {
+      "id": "enemy_lithuanian_wolf",
+      "name": "立陶宛冰原狼骑",
+      "tags": [
+        "stealth_ambush",
+        "fast_raider"
+      ],
+      "hpMult": 2.1,
+      "armor": 35,
+      "res": 25,
+      "speed": 1.5,
+      "gold": 28,
+      "leak": 1
+    },
+    {
+      "id": "enemy_teutonic_warden",
+      "name": "条顿骑士",
+      "tags": [
+        "heavy_armor",
+        "shield_wall"
+      ],
+      "hpMult": 7.5,
+      "shieldMult": 0.6,
+      "armor": 135,
+      "res": 35,
+      "speed": 0.76,
+      "gold": 80,
+      "leak": 3
+    },
+    {
+      "id": "enemy_kamikaze_samurai",
+      "name": "幕府武士",
+      "tags": [
+        "heavy_armor"
+      ],
+      "hpMult": 3.0,
+      "armor": 65,
+      "res": 25,
+      "speed": 1.12,
+      "gold": 34,
+      "leak": 2
+    },
+    {
+      "id": "enemy_wakou_skiff",
+      "name": "倭寇快船",
+      "tags": [
+        "flying_naval",
+        "fast_raider"
+      ],
+      "hpMult": 2.4,
+      "armor": 30,
+      "res": 15,
+      "speed": 1.38,
+      "gold": 30,
+      "leak": 2
+    },
+    {
+      "id": "enemy_viet_ambusher",
+      "name": "雨林藤甲伏击者",
+      "tags": [
+        "stealth_ambush"
+      ],
+      "hpMult": 2.3,
+      "armor": 35,
+      "res": 65,
+      "speed": 1.18,
+      "gold": 30,
+      "leak": 2
+    },
+    {
+      "id": "enemy_java_war_elephant",
+      "name": "爪哇猛象",
+      "tags": [
+        "giant_beast"
+      ],
+      "hpMult": 11.0,
+      "armor": 85,
+      "res": 60,
+      "speed": 0.68,
+      "gold": 95,
+      "leak": 3
+    },
+    {
+      "id": "enemy_mamluk_archer",
+      "name": "马穆鲁克弓骑",
+      "tags": [
+        "fast_raider",
+        "ranged_slinger"
+      ],
+      "hpMult": 3.1,
+      "armor": 55,
+      "res": 35,
+      "speed": 1.42,
+      "gold": 38,
+      "leak": 2
+    },
+    {
+      "id": "enemy_mamluk_lancer",
+      "name": "马穆鲁克皇家重骑",
+      "tags": [
+        "heavy_armor",
+        "purify_support"
+      ],
+      "hpMult": 6.2,
+      "armor": 125,
+      "res": 45,
+      "speed": 1.22,
+      "gold": 78,
+      "leak": 3
+    }
+  ],
+  "bosses": [
+    {
+      "id": "boss_jalal",
+      "name": "扎兰丁·明布尔努",
+      "node": 4,
+      "hpMult": 70,
+      "shieldMult": 0,
+      "armor": 60,
+      "res": 25,
+      "speed": 1.05,
+      "leak": 6
+    },
+    {
+      "id": "boss_bahadur",
+      "name": "雷霆巴哈杜尔",
+      "node": 7,
+      "hpMult": 84,
+      "shieldMult": 0,
+      "armor": 95,
+      "res": 40,
+      "speed": 0.52,
+      "leak": 8
+    },
+    {
+      "id": "boss_baghdad",
+      "name": "巴格达铁壁与哈里发禁卫",
+      "node": 10,
+      "hpMult": 72,
+      "shieldMult": 46,
+      "armor": 110,
+      "res": 45,
+      "speed": 0.45,
+      "leak": 8
+    },
+    {
+      "id": "boss_bela",
+      "name": "贝拉四世（蒂萨河联军）",
+      "node": 16,
+      "hpMult": 92,
+      "shieldMult": 0,
+      "armor": 130,
+      "res": 40,
+      "speed": 0.72,
+      "leak": 9
+    },
+    {
+      "id": "boss_hojo",
+      "name": "神风旗舰与北条时宗",
+      "node": 18,
+      "hpMult": 128,
+      "shieldMult": 0,
+      "armor": 85,
+      "res": 45,
+      "speed": 0.48,
+      "leak": 10
+    },
+    {
+      "id": "boss_viet_java",
+      "name": "陈兴道与拉登·维查亚",
+      "node": 19,
+      "hpMult": 135,
+      "shieldMult": 0,
+      "armor": 90,
+      "res": 70,
+      "speed": 0.66,
+      "leak": 10
+    },
+    {
+      "id": "boss_baibars",
+      "name": "拜巴尔斯（艾因贾鲁狮王）",
+      "node": 20,
+      "hpMult": 135,
+      "shieldMult": 0,
+      "armor": 120,
+      "res": 50,
+      "speed": 0.95,
+      "leak": 10
+    }
+  ],
+  "maps": [
+    {
+      "id": "map_steppe",
+      "name": "草原核心舆图",
+      "routeLen": 35,
+      "slots": {
+        "T": 8,
+        "H": 2,
+        "M": 2,
+        "B": 0
+      },
+      "env": "clear",
+      "starts": [
+        [
+          0,
+          2
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "map_central_asia",
+      "name": "中亚荒漠与南亚山口",
+      "routeLen": 33,
+      "slots": {
+        "T": 7,
+        "H": 2,
+        "M": 2,
+        "B": 2
+      },
+      "env": "sandstorm",
+      "starts": [
+        [
+          0,
+          2
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "map_west_asia",
+      "name": "西亚巴格达围城",
+      "routeLen": 18,
+      "secondaryRouteLen": 17,
+      "slots": {
+        "T": 8,
+        "H": 2,
+        "M": 1,
+        "B": 1
+      },
+      "env": "siege_wall",
+      "starts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          4
+        ]
+      ],
+      "vassalDiscountSlot": [
+        11,
+        6
+      ]
+    },
+    {
+      "id": "map_east_europe",
+      "name": "东欧蒂萨河冰河",
+      "routeLen": 24,
+      "iceRouteLen": 18,
+      "slots": {
+        "T": 8,
+        "H": 2,
+        "M": 2,
+        "B": 0
+      },
+      "env": "ice_river",
+      "starts": [
+        [
+          0,
+          1
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "map_kamikaze",
+      "name": "博多湾·神风试炼",
+      "routeLen": 21,
+      "waterRouteLen": 15,
+      "slots": {
+        "T": 8,
+        "H": 3,
+        "M": 2,
+        "B": 0
+      },
+      "env": "typhoon",
+      "starts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "map_jungle",
+      "name": "白藤江与雨林泥沼",
+      "routeLen": 23,
+      "slots": {
+        "T": 8,
+        "H": 2,
+        "M": 0,
+        "B": 2
+      },
+      "env": "jungle_mud",
+      "starts": [
+        [
+          0,
+          2
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "map_ain_jalut",
+      "name": "艾因贾鲁山谷",
+      "routeLen": 32,
+      "effectiveBossRouteLen": 37.6,
+      "slots": {
+        "T": 8,
+        "H": 3,
+        "M": 2,
+        "B": 1
+      },
+      "env": "feigned_retreat",
+      "starts": [
+        [
+          0,
+          1
+        ]
+      ],
+      "ends": [
+        [
+          15,
+          4
+        ]
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "act": 0,
+      "name": "斡难河源",
+      "map": "map_steppe",
+      "difficulty": 1.0,
+      "waves": 10,
+      "startGold": 260,
+      "metaPower": 1.0,
+      "boss": null,
+      "tributePerMin": 12
+    },
+    {
+      "id": 2,
+      "act": 0,
+      "name": "和林大帐",
+      "map": "map_steppe",
+      "difficulty": 1.25,
+      "waves": 10,
+      "startGold": 310,
+      "metaPower": 1.15,
+      "boss": null,
+      "tributePerMin": 16
+    },
+    {
+      "id": 3,
+      "act": 1,
+      "name": "七河流域",
+      "map": "map_central_asia",
+      "difficulty": 1.6,
+      "waves": 12,
+      "startGold": 400,
+      "metaPower": 1.35,
+      "boss": null,
+      "tributePerMin": 22
+    },
+    {
+      "id": 4,
+      "act": 1,
+      "name": "撒马尔罕·帕尔万谷",
+      "map": "map_central_asia",
+      "difficulty": 2.15,
+      "waves": 12,
+      "startGold": 500,
+      "metaPower": 1.6,
+      "boss": "boss_jalal",
+      "tributePerMin": 30
+    },
+    {
+      "id": 5,
+      "act": 1,
+      "name": "呼罗珊荒漠",
+      "map": "map_central_asia",
+      "difficulty": 2.7,
+      "waves": 12,
+      "startGold": 570,
+      "metaPower": 1.9,
+      "boss": null,
+      "tributePerMin": 38
+    },
+    {
+      "id": 6,
+      "act": 1,
+      "name": "兴都库什山口",
+      "map": "map_central_asia",
+      "difficulty": 3.35,
+      "waves": 12,
+      "startGold": 660,
+      "metaPower": 2.25,
+      "boss": null,
+      "tributePerMin": 48
+    },
+    {
+      "id": 7,
+      "act": 1,
+      "name": "印度河边境",
+      "map": "map_central_asia",
+      "difficulty": 4.2,
+      "waves": 14,
+      "startGold": 760,
+      "metaPower": 2.65,
+      "boss": "boss_bahadur",
+      "tributePerMin": 62
+    },
+    {
+      "id": 8,
+      "act": 2,
+      "name": "伊朗高原",
+      "map": "map_west_asia",
+      "difficulty": 5.1,
+      "waves": 12,
+      "startGold": 870,
+      "metaPower": 3.1,
+      "boss": null,
+      "tributePerMin": 78
+    },
+    {
+      "id": 9,
+      "act": 2,
+      "name": "伊斯法罕绿洲",
+      "map": "map_west_asia",
+      "difficulty": 6.15,
+      "waves": 12,
+      "startGold": 980,
+      "metaPower": 3.55,
+      "boss": null,
+      "tributePerMin": 96
+    },
+    {
+      "id": 10,
+      "act": 2,
+      "name": "巴格达围城",
+      "map": "map_west_asia",
+      "difficulty": 7.6,
+      "waves": 14,
+      "startGold": 1140,
+      "metaPower": 4.1,
+      "boss": "boss_baghdad",
+      "tributePerMin": 120
+    },
+    {
+      "id": 11,
+      "act": 2,
+      "name": "安纳托利亚",
+      "map": "map_west_asia",
+      "difficulty": 8.8,
+      "waves": 12,
+      "startGold": 1240,
+      "metaPower": 4.6,
+      "boss": null,
+      "tributePerMin": 145
+    },
+    {
+      "id": 12,
+      "act": 2,
+      "name": "大马士革·阿勒颇",
+      "map": "map_west_asia",
+      "difficulty": 10.2,
+      "waves": 14,
+      "startGold": 1350,
+      "metaPower": 5.15,
+      "boss": null,
+      "tributePerMin": 175
+    },
+    {
+      "id": 13,
+      "act": 3,
+      "name": "伏尔加保加尔",
+      "map": "map_east_europe",
+      "difficulty": 12.0,
+      "waves": 12,
+      "startGold": 1480,
+      "metaPower": 5.8,
+      "boss": null,
+      "tributePerMin": 210
+    },
+    {
+      "id": 14,
+      "act": 3,
+      "name": "基辅罗斯平原",
+      "map": "map_east_europe",
+      "difficulty": 14.1,
+      "waves": 12,
+      "startGold": 1620,
+      "metaPower": 6.45,
+      "boss": null,
+      "tributePerMin": 250
+    },
+    {
+      "id": 15,
+      "act": 3,
+      "name": "列格尼察原野",
+      "map": "map_east_europe",
+      "difficulty": 16.6,
+      "waves": 14,
+      "startGold": 1790,
+      "metaPower": 7.15,
+      "boss": null,
+      "tributePerMin": 295
+    },
+    {
+      "id": 16,
+      "act": 3,
+      "name": "蒂萨河冰河",
+      "map": "map_east_europe",
+      "difficulty": 20.0,
+      "waves": 15,
+      "startGold": 2000,
+      "metaPower": 8.0,
+      "boss": "boss_bela",
+      "tributePerMin": 360
+    },
+    {
+      "id": 17,
+      "act": 3,
+      "name": "亚得里亚海滨",
+      "map": "map_east_europe",
+      "difficulty": 23.5,
+      "waves": 15,
+      "startGold": 2230,
+      "metaPower": 8.9,
+      "boss": null,
+      "tributePerMin": 430
+    },
+    {
+      "id": 18,
+      "act": 4,
+      "name": "博多湾·神风试炼",
+      "map": "map_kamikaze",
+      "difficulty": 29.0,
+      "waves": 15,
+      "startGold": 2530,
+      "metaPower": 10.2,
+      "boss": "boss_hojo",
+      "tributePerMin": 520
+    },
+    {
+      "id": 19,
+      "act": 4,
+      "name": "白藤江与雨林泥沼",
+      "map": "map_jungle",
+      "difficulty": 34.0,
+      "waves": 15,
+      "startGold": 2820,
+      "metaPower": 11.6,
+      "boss": "boss_viet_java",
+      "tributePerMin": 630
+    },
+    {
+      "id": 20,
+      "act": 4,
+      "name": "艾因贾鲁山谷",
+      "map": "map_ain_jalut",
+      "difficulty": 42.0,
+      "waves": 18,
+      "startGold": 3330,
+      "metaPower": 13.5,
+      "boss": "boss_baibars",
+      "tributePerMin": 800
+    }
+  ],
+  "idleEconomy": {
+    "maxOfflineHours": 12,
+    "offlineEfficiencyBase": 0.75,
+    "resourceSplit": {
+      "cattle": 0.45,
+      "silk": 0.3,
+      "silver": 0.2,
+      "enhStone": 0.05
+    },
+    "tributeFormula": "sum(unlockedNode.tributePerMin) * (1 + idleBonusSum) * elapsedMin * offlineEfficiency",
+    "waveGoldScale": "0.42 + 0.015 * (wave - 1)",
+    "waveHpScale": "1 + 0.145 * (wave - 1) + 0.018 * max(0, wave - 6)^2",
+    "goldPerNodeExponent": 0.16,
+    "waveBonusBase": 28,
+    "waveBonusStep": 8,
+    "endlessMode": {
+      "unlockCondition": "任意战区三星通关",
+      "hpScalePerWave": "1.12^floor((wave - 1) / 5)",
+      "bossEveryNWaves": 5,
+      "rewardSealPer5Waves": 18,
+      "rewardSilverPerWave": 15
+    },
+    "sweepRewards": {
+      "unlockStar": 3,
+      "tributeMinutesEquivalent": 30,
+      "dailyFreeSweeps": 3
+    }
+  },
+  "prestige": {
+    "name": "分封汗国",
+    "currency": "长生天之印",
+    "minNodeRequired": 4,
+    "sealFormula": "floor(12 * (nodesCleared ** 1.35) * (1 + 0.025 * maxWaveRecord) * endGameMult)",
+    "endGameBonusByBoss": {
+      "boss_hojo": 0.2,
+      "boss_baibars": 0.35
+    },
+    "talents": [
+      {
+        "id": "tal_start_gold",
+        "branch": "开荒效率",
+        "name": "草原军需",
+        "maxLv": 10,
+        "baseCost": 15,
+        "costMult": 1.45,
+        "effectPerLv": "+45 初始局内金币"
+      },
+      {
+        "id": "tal_command_cap",
+        "branch": "机制解锁",
+        "name": "千户扩张",
+        "maxLv": 4,
+        "baseCost": 60,
+        "costMult": 2.2,
+        "effectPerLv": "军令上限 +1"
+      },
+      {
+        "id": "tal_auto_branch",
+        "branch": "开荒效率",
+        "name": "军制直属",
+        "maxLv": 1,
+        "baseCost": 120,
+        "costMult": 1.0,
+        "effectPerLv": "Lv1-3 升级费用 -12%"
+      },
+      {
+        "id": "tal_offline_eff",
+        "branch": "离线保底",
+        "name": "八思巴驿网",
+        "maxLv": 8,
+        "baseCost": 25,
+        "costMult": 1.55,
+        "effectPerLv": "离线收益效率 +5% (封顶 115%) 且上限 +1h"
+      },
+      {
+        "id": "tal_hero_cd",
+        "branch": "机制解锁",
+        "name": "金牌调令",
+        "maxLv": 5,
+        "baseCost": 45,
+        "costMult": 1.8,
+        "effectPerLv": "全英雄主动大招冷却 -5%"
+      },
+      {
+        "id": "tal_terrain_resist",
+        "branch": "机制解锁",
+        "name": "四方水土",
+        "maxLv": 5,
+        "baseCost": 55,
+        "costMult": 1.75,
+        "effectPerLv": "沙暴/泥沼/台风减益降低 10%"
+      },
+      {
+        "id": "tal_base_power",
+        "branch": "数值上限",
+        "name": "长生天祝佑",
+        "maxLv": 15,
+        "baseCost": 30,
+        "costMult": 1.5,
+        "effectPerLv": "全汗国基础攻击 +8% (加算)"
+      },
+      {
+        "id": "tal_seal_gain",
+        "branch": "数值上限",
+        "name": "宗王分封法",
+        "maxLv": 10,
+        "baseCost": 50,
+        "costMult": 1.65,
+        "effectPerLv": "分封长生天之印获取 +10%"
+      }
+    ]
+  },
+  "metaProgression": {
+    "cattleTraining": {
+      "maxLv": 30,
+      "atkBonusPerLv": 0.05,
+      "baseCost": 60,
+      "costMult": 1.18,
+      "formula": "TowerAtkMult = 1 + 0.05 * lv"
+    },
+    "heroLeveling": {
+      "maxLv": 60,
+      "ultDmgMultPerLv": 0.045,
+      "cattleCostFormula": "round(40 * 1.095^(lv-1))",
+      "silverCostFormula": "round(12 * 1.085^(lv-1))",
+      "starShardCosts": [
+        0,
+        30,
+        60,
+        120,
+        200
+      ]
+    },
+    "silkTechTree": [
+      {
+        "id": "tech_y1",
+        "faction": "yuan",
+        "name": "复合角弓工艺",
+        "maxLv": 5,
+        "baseSilk": 80,
+        "mult": 1.55,
+        "effect": "弓手/骑射攻速 +4%/级"
+      },
+      {
+        "id": "tech_y2",
+        "faction": "yuan",
+        "name": "配重机械学",
+        "maxLv": 5,
+        "baseSilk": 120,
+        "mult": 1.6,
+        "effect": "投石/火药伤害 +6%/级"
+      },
+      {
+        "id": "tech_y3",
+        "faction": "yuan",
+        "name": "驿道快马",
+        "maxLv": 3,
+        "baseSilk": 180,
+        "mult": 1.8,
+        "effect": "全图英雄大招 CD -4%/级"
+      },
+      {
+        "id": "tech_c1",
+        "faction": "chagatai",
+        "name": "河中双鞍",
+        "maxLv": 5,
+        "baseSilk": 110,
+        "mult": 1.55,
+        "effect": "可移动塔迁徙冷却 -1s/级"
+      },
+      {
+        "id": "tech_c2",
+        "faction": "chagatai",
+        "name": "火药火箭改良",
+        "maxLv": 5,
+        "baseSilk": 150,
+        "mult": 1.65,
+        "effect": "百分比伤害上限 +8%/级"
+      },
+      {
+        "id": "tech_c3",
+        "faction": "chagatai",
+        "name": "沙漠烽火网",
+        "maxLv": 3,
+        "baseSilk": 160,
+        "mult": 1.75,
+        "effect": "烽火台半径 +0.4 格/级"
+      },
+      {
+        "id": "tech_i1",
+        "faction": "ilkhan",
+        "name": "波斯炼油术",
+        "maxLv": 5,
+        "baseSilk": 160,
+        "mult": 1.6,
+        "effect": "灼烧/油海 DoT +7%/级"
+      },
+      {
+        "id": "tech_i2",
+        "faction": "ilkhan",
+        "name": "阿拔斯星盘",
+        "maxLv": 5,
+        "baseSilk": 190,
+        "mult": 1.65,
+        "effect": "全图暴击率 +2%/级"
+      },
+      {
+        "id": "tech_i3",
+        "faction": "ilkhan",
+        "name": "破城铁锤",
+        "maxLv": 3,
+        "baseSilk": 220,
+        "mult": 1.85,
+        "effect": "碎盾倍率 +10%/级"
+      },
+      {
+        "id": "tech_g1",
+        "faction": "goldenhorde",
+        "name": "具装铁马铠",
+        "maxLv": 5,
+        "baseSilk": 210,
+        "mult": 1.6,
+        "effect": "召唤物最大 HP +8%/级"
+      },
+      {
+        "id": "tech_g2",
+        "faction": "goldenhorde",
+        "name": "钦察督税律",
+        "maxLv": 5,
+        "baseSilk": 240,
+        "mult": 1.65,
+        "effect": "离线贡品总量 +6%/级"
+      },
+      {
+        "id": "tech_g3",
+        "faction": "goldenhorde",
+        "name": "萨满铜鼓",
+        "maxLv": 3,
+        "baseSilk": 260,
+        "mult": 1.85,
+        "effect": "恐惧/眩晕非Boss时长 +8%/级"
+      }
+    ],
+    "recruitment": {
+      "singleCostSilver": 120,
+      "tenPullCostSilver": 1080,
+      "rates": {
+        "SSR": 0.025,
+        "SR": 0.145,
+        "R": 0.43,
+        "shards": 0.4
+      },
+      "softPityStart": 50,
+      "softPityStep": 0.025,
+      "hardPitySSR": 75,
+      "hardPitySR": 10,
+      "dupShards": {
+        "SSR": 30,
+        "SR": 20,
+        "R": 10
+      }
+    },
+    "relicRefinement": {
+      "slots": [
+        "兵符(攻)",
+        "马镫(速/暴)",
+        "宝玺(挂机/CD)"
+      ],
+      "maxLv": 20,
+      "baseStoneCost": 15,
+      "costMult": 1.32,
+      "statPerLv": {
+        "atk": 0.03,
+        "crit": 0.008,
+        "ultCdReduce": 0.006
+      }
+    },
+    "endlessSinks": {
+      "cattleWarForge": {
+        "name": "无尽军械",
+        "unlock": "牛羊强化 Lv30 满级后开放",
+        "effectPerLv": "全塔基础攻击 +2%（无上限，叠乘于 Lv30 的 +150% 之上）",
+        "costFormula": "round(60 * 1.18 ^ lv)",
+        "note": "指数成本，Lv31 约 4.7 万牛羊，Lv40 约 24 万——永久消耗口"
+      },
+      "silkAstronomy": {
+        "name": "无尽星象推演",
+        "unlock": "四大汗国 12 项科技全部满级后开放",
+        "effectPerLv": "全塔全伤害 +1.5%（无上限）",
+        "costFormula": "round(300 * 1.62 ^ lv)",
+        "note": "Lv1 需 300 丝绸、Lv10 约 3.7 万丝绸，匹配 N20 后贡品曲线"
+      },
+      "enhStoneDivine": {
+        "name": "神铸",
+        "unlock": "信物三槽 Lv20 满级后开放",
+        "effectPerLv": "全塔攻击 +0.6%、暴击率 +0.15%（无上限）",
+        "costFormula": "round(15 * 1.32 ^ lv)"
+      },
+      "silverShardShop": {
+        "name": "汗庭军市",
+        "unlock": "通关 N4 撒马尔罕后开放",
+        "offers": [
+          {
+            "item": "通用碎片 → 指定名将碎片",
+            "price": "3 : 1 兑换"
+          },
+          {
+            "item": "SSR 名将外观（非数值）",
+            "price": "2000 白银/个"
+          },
+          {
+            "item": "转生印记包（+50 印记）",
+            "price": "1500 白银/包，每周限购 2"
+          }
+        ]
+      }
+    }
+  },
+  "miniGame": {
+    "platforms": [
+      "TapTap Play",
+      "抖音小站",
+      "小红书小工具(后续)"
+    ],
+    "packageBudget": {
+      "totalZipMB": 30,
+      "firstPackMB": 5,
+      "zonePackMB": 3,
+      "audioMB": 8,
+      "bootToClickSec": 3.0
+    },
+    "performance": {
+      "targetFps": 60,
+      "minFps": 30,
+      "maxDrawCalls": 60,
+      "maxUnitsOnScreen": 120,
+      "defaultBattleSpeed": 2
+    },
+    "session": {
+      "waveCheckpoint": true,
+      "maxWaveSec": 55,
+      "bossWaveMaxSec": 90,
+      "autoBattleUnlock": "任意战区三星通关",
+      "bannerSec": {
+        "show": 15,
+        "interval": 60
+      }
+    },
+    "adSlots": [
+      {
+        "id": "double_offline",
+        "reward": "本次离线贡品×2",
+        "dailyLimit": 2
+      },
+      {
+        "id": "free_ten_pull",
+        "reward": "十连一次(1080白银等值)",
+        "dailyLimit": 1
+      },
+      {
+        "id": "boss_revive",
+        "reward": "清空漏怪+Boss回路线3格定身3s",
+        "perStageLimit": 1
+      },
+      {
+        "id": "quick_tribute",
+        "rewardMinutes": 120,
+        "dailyLimit": 3
+      },
+      {
+        "id": "branch_reroll",
+        "reward": "Lv4转职免费重选",
+        "perRunLimit": 1,
+        "goldAlternative": 80
+      }
+    ],
+    "shop": {
+      "monthlyCardCNY": 6,
+      "permanentPassCNY": 12,
+      "growthFundCNY": 18,
+      "ssrDirectCNY": 30
+    },
+    "prestige": {
+      "firstRingDiscount": 0.5,
+      "firstRingBudgetSeals": 200
+    },
+    "daily": {
+      "tasksTotal": 6,
+      "tasksPick": 4,
+      "sweepFreeCount": 3,
+      "signIn": {
+        "d2": "500白银",
+        "d4": "SR碎片包×20",
+        "d7": "十连券×1"
+      }
+    },
+    "endless": {
+      "fatiguePerWave": 0.02,
+      "fatigueCap": 0.3,
+      "fatigueStackWaves": 10,
+      "envStackEvery": 25,
+      "rewardShardsBoss": 2,
+      "shardDropChance": 0.15,
+      "appearanceShardsNeed": 30
+    },
+    "events": {
+      "festival_signin": {
+        "type": "签到加成",
+        "params": {
+          "bonusPercent": 50,
+          "durationDays": 7,
+          "rewardPool": "白银/碎片/印记"
+        }
+      },
+      "limited_stage": {
+        "type": "限定关卡",
+        "params": {
+          "reuseMechanics": true,
+          "rewardScale": 1.5,
+          "durationDays": 5
+        }
+      },
+      "prestige_week": {
+        "type": "双倍印记周",
+        "params": {
+          "sealMult": 2.0,
+          "durationDays": 7
+        }
+      },
+      "contentReuseRatioTarget": 0.7
+    }
+  }
+}

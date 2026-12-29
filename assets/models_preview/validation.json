@@ -1,0 +1,3670 @@
+[
+  {
+    "file": "bosses/boss_jalal_p1.glb",
+    "bytes": 85536,
+    "tris": 1188,
+    "bbox": [
+      0.96,
+      1.0025,
+      0.35641
+    ],
+    "sha256": "fb1b313d235dbf93288d13a0877fd5890c6aafcd9c9f8ff0b1c4faa78694f92d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      1.0025,
+      0.35641
+    ]
+  },
+  {
+    "file": "bosses/boss_jalal_p2.glb",
+    "bytes": 94560,
+    "tris": 1304,
+    "bbox": [
+      0.96,
+      0.92315,
+      0.3493
+    ],
+    "sha256": "54fc01f7f38fcb0597d94573e2116aa2c2de85b82b964204460143bfbdecefad",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      0.92315,
+      0.3493
+    ]
+  },
+  {
+    "file": "bosses/boss_bahadur_p1.glb",
+    "bytes": 88360,
+    "tris": 1286,
+    "bbox": [
+      0.96,
+      1.0321,
+      0.62231
+    ],
+    "sha256": "093ef2708ecd4b6f6f98d9f2747f6af37d6ff010e2d49a83e46c9cdbec9f0879",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      1.0321,
+      0.62231
+    ]
+  },
+  {
+    "file": "bosses/boss_bahadur_p2.glb",
+    "bytes": 94188,
+    "tris": 1372,
+    "bbox": [
+      0.96,
+      1.07983,
+      0.55281
+    ],
+    "sha256": "d2986f36798acf42c7f117d0d48a0e888fcffb0a472347f9c067207eea3d30c3",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      1.07983,
+      0.55281
+    ]
+  },
+  {
+    "file": "bosses/boss_baghdad_p1.glb",
+    "bytes": 90632,
+    "tris": 1270,
+    "bbox": [
+      0.49878,
+      0.99559,
+      0.96
+    ],
+    "sha256": "eb925b9f7d61e842fa309b0674446227592ce9c0a0bd125651efd2ccebf95b9e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.49878,
+      0.99559,
+      0.96
+    ]
+  },
+  {
+    "file": "bosses/boss_baghdad_p2.glb",
+    "bytes": 102332,
+    "tris": 1470,
+    "bbox": [
+      0.49469,
+      1.00092,
+      0.96
+    ],
+    "sha256": "2de6772665ada57b11f8f7943b4264bb635a22a90fe0b7ab17b7e76a0a9b7eb8",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.49469,
+      1.00092,
+      0.96
+    ]
+  },
+  {
+    "file": "bosses/boss_bela_p1.glb",
+    "bytes": 74320,
+    "tris": 1048,
+    "bbox": [
+      0.96,
+      1.0106,
+      0.51439
+    ],
+    "sha256": "1eb1cb664667b74c969dbab333ab6539a6b2c71f8e7fa8295f7b5f3505bbd56d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      1.0106,
+      0.51439
+    ]
+  },
+  {
+    "file": "bosses/boss_bela_p2.glb",
+    "bytes": 86996,
+    "tris": 1240,
+    "bbox": [
+      0.96,
+      0.98431,
+      0.61107
+    ],
+    "sha256": "b2a39f6860254a681f8e9f93f4c82c914be51c7b268cf950199c12d67a471e88",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      0.98431,
+      0.61107
+    ]
+  },
+  {
+    "file": "bosses/boss_hojo_p1.glb",
+    "bytes": 85940,
+    "tris": 1204,
+    "bbox": [
+      0.96,
+      0.79261,
+      0.51693
+    ],
+    "sha256": "35c95ec031711b5e54c167d455e03990f092be2703bbfe6d34c85210538e8629",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      0.79261,
+      0.51693
+    ]
+  },
+  {
+    "file": "bosses/boss_hojo_p2.glb",
+    "bytes": 94672,
+    "tris": 1316,
+    "bbox": [
+      0.96,
+      0.79261,
+      0.71278
+    ],
+    "sha256": "eee93bd95f46547e30a6d8b35f2b11fbb17d7dcb5ebd149638aac6dc2748e4a7",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      0.79261,
+      0.71278
+    ]
+  },
+  {
+    "file": "bosses/boss_viet_java_raden_p1.glb",
+    "bytes": 84160,
+    "tris": 1224,
+    "bbox": [
+      0.92681,
+      1.12,
+      0.60079
+    ],
+    "sha256": "f791d8e05ceb7f7139aaba8a2c7ef78b226be5fc0ceca4f96f8f52663c4f0038",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.92681,
+      1.12,
+      0.60079
+    ]
+  },
+  {
+    "file": "bosses/boss_viet_java_raden_p2.glb",
+    "bytes": 89632,
+    "tris": 1304,
+    "bbox": [
+      0.88451,
+      1.12,
+      0.57337
+    ],
+    "sha256": "6a1a7cdcc414f18c75d752ffa4e1f5d74e910eacabd84f1e042342caa4556d6e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.88451,
+      1.12,
+      0.57337
+    ]
+  },
+  {
+    "file": "bosses/boss_viet_java_tran_p1.glb",
+    "bytes": 70936,
+    "tris": 994,
+    "bbox": [
+      0.94888,
+      1.12,
+      0.69825
+    ],
+    "sha256": "ec8db2832cab3ddf9d483b9f9c8debe45bdecf4bb4430b70b2ec3485654168f8",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.94888,
+      1.12,
+      0.69825
+    ]
+  },
+  {
+    "file": "bosses/boss_viet_java_tran_p2.glb",
+    "bytes": 93104,
+    "tris": 1318,
+    "bbox": [
+      0.96,
+      1.04799,
+      0.71291
+    ],
+    "sha256": "f409f55211a6daffe40e549c85ee2252f5c6876e998b4a8eba33524310dca3d9",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      1.04799,
+      0.71291
+    ]
+  },
+  {
+    "file": "bosses/boss_baibars_p1.glb",
+    "bytes": 92156,
+    "tris": 1320,
+    "bbox": [
+      0.96,
+      1.02322,
+      0.72637
+    ],
+    "sha256": "7a36ac8116c5bc8e178088c37c3a9c6c9bd5cee1c0966b8667a0d143f3195335",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      1.02322,
+      0.72637
+    ]
+  },
+  {
+    "file": "bosses/boss_baibars_p2.glb",
+    "bytes": 102464,
+    "tris": 1470,
+    "bbox": [
+      0.96,
+      0.93524,
+      0.65447
+    ],
+    "sha256": "c07606f7fb72502f8945eb57d3d6ecd4525b09eab3dce41c498a31eb726cbc3f",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      0.93524,
+      0.65447
+    ]
+  },
+  {
+    "file": "bosses/boss_baibars_p3.glb",
+    "bytes": 95084,
+    "tris": 1360,
+    "bbox": [
+      0.96,
+      0.7917,
+      0.63653
+    ],
+    "sha256": "77f15bd580d1b016d553e43f0edd6934e28e4e6bfff536b20f2e610d403e0913",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.96,
+      0.7917,
+      0.63653
+    ]
+  },
+  {
+    "file": "scene/ordu_main_camp.glb",
+    "bytes": 257192,
+    "tris": 3792,
+    "bbox": [
+      7.12111,
+      3.6,
+      9.25187
+    ],
+    "sha256": "25900835ce1c8c5835b5802e53204526220d5a6159628ad166fdb635e868277e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      7.12111,
+      3.6,
+      9.25187
+    ]
+  },
+  {
+    "file": "enemies/enemy_steppe_scout.glb",
+    "bytes": 39736,
+    "tris": 566,
+    "bbox": [
+      0.4078,
+      0.5,
+      0.26492
+    ],
+    "sha256": "2b2de3cd418c57105d27933c9160d7972c2d6c83ae1e99d76863472e3a68d6e2",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.4078,
+      0.5,
+      0.26492
+    ]
+  },
+  {
+    "file": "enemies/enemy_xiliao_foot.glb",
+    "bytes": 35516,
+    "tris": 522,
+    "bbox": [
+      0.42,
+      0.46515,
+      0.26026
+    ],
+    "sha256": "7d16117d05bd6d3d2a4382f960448a373d05109c6388c087c72718bf50bdde88",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.46515,
+      0.26026
+    ]
+  },
+  {
+    "file": "enemies/enemy_xiliao_archer.glb",
+    "bytes": 36200,
+    "tris": 518,
+    "bbox": [
+      0.42,
+      0.49457,
+      0.34702
+    ],
+    "sha256": "3ba0e5c7498d78d751c15be13cdb143bee2b541ec22cc7900a3ba2dd4d99f62e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.49457,
+      0.34702
+    ]
+  },
+  {
+    "file": "enemies/enemy_khwarazm_raider.glb",
+    "bytes": 51048,
+    "tris": 730,
+    "bbox": [
+      0.42,
+      0.41698,
+      0.15593
+    ],
+    "sha256": "3d54bad854ead5b3589da1597de3c709b571706e31d7a95b4c14e07b45993b41",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.41698,
+      0.15593
+    ]
+  },
+  {
+    "file": "enemies/enemy_khwarazm_heavy.glb",
+    "bytes": 54948,
+    "tris": 794,
+    "bbox": [
+      0.42,
+      0.3946,
+      0.1798
+    ],
+    "sha256": "cf0ef59dbc397f6883397da26376f656be301cc5d2164acd0c7b271d9e7f1a33",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.3946,
+      0.1798
+    ]
+  },
+  {
+    "file": "enemies/enemy_desert_assassin.glb",
+    "bytes": 40792,
+    "tris": 578,
+    "bbox": [
+      0.42,
+      0.48481,
+      0.23929
+    ],
+    "sha256": "05c1ef209fc40d33903922b0d9f97aa2ccf711cd4747f86cda2811eb0128ee40",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.48481,
+      0.23929
+    ]
+  },
+  {
+    "file": "enemies/enemy_delhi_skirmisher.glb",
+    "bytes": 41212,
+    "tris": 589,
+    "bbox": [
+      0.42,
+      0.39801,
+      0.21088
+    ],
+    "sha256": "18428a585c563dedbbdbe475fe0a62384af9b681a1c88e8db3461f6f1ae1c31b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.39801,
+      0.21088
+    ]
+  },
+  {
+    "file": "enemies/enemy_delhi_elephant.glb",
+    "bytes": 85440,
+    "tris": 1258,
+    "bbox": [
+      0.68,
+      0.73107,
+      0.4408
+    ],
+    "sha256": "d3f1e1b4d5cdab26b7c6b43989c8bf7f300fc222ed84e694ea39615cefd3161d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.68,
+      0.73107,
+      0.4408
+    ]
+  },
+  {
+    "file": "enemies/enemy_arab_levy.glb",
+    "bytes": 44908,
+    "tris": 631,
+    "bbox": [
+      0.42,
+      0.47444,
+      0.23417
+    ],
+    "sha256": "c4a7e2dba70b519c2b545711a407fa18197f80dafbf3030f3459d6dd27811426",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.47444,
+      0.23417
+    ]
+  },
+  {
+    "file": "enemies/enemy_rum_ghazi.glb",
+    "bytes": 52488,
+    "tris": 748,
+    "bbox": [
+      0.42,
+      0.39496,
+      0.14059
+    ],
+    "sha256": "8a1709c0be1bd3e6034a0de9173e0f3bf3c62e43da5a13ac63592650d1fa68b8",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.39496,
+      0.14059
+    ]
+  },
+  {
+    "file": "enemies/enemy_abbasid_shield.glb",
+    "bytes": 39468,
+    "tris": 582,
+    "bbox": [
+      0.24646,
+      0.5,
+      0.3126
+    ],
+    "sha256": "3f682a6abed0adb15c2d9d9afee246b2688d9e29f054aca66e7adb38ee8d6154",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.24646,
+      0.5,
+      0.3126
+    ]
+  },
+  {
+    "file": "enemies/enemy_crusader_knight.glb",
+    "bytes": 49760,
+    "tris": 708,
+    "bbox": [
+      0.42,
+      0.40103,
+      0.15593
+    ],
+    "sha256": "bc42761b1cc8461c3d3d50404b44ae4e9fb52a0bb2914bd0ccc25cf8ac5c8387",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.40103,
+      0.15593
+    ]
+  },
+  {
+    "file": "enemies/enemy_wall_catapult.glb",
+    "bytes": 40796,
+    "tris": 590,
+    "bbox": [
+      0.42,
+      0.4386,
+      0.29562
+    ],
+    "sha256": "cdd48038f9bb4984e933b4f9957115948a238e35dc8b26bd22122702181665e6",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.4386,
+      0.29562
+    ]
+  },
+  {
+    "file": "enemies/enemy_syrian_cleric.glb",
+    "bytes": 48540,
+    "tris": 678,
+    "bbox": [
+      0.27718,
+      0.5,
+      0.207
+    ],
+    "sha256": "8444fa6ae0e02072f62cdf17b97c0ebb908511a3c399fba83c3147ba99d52b23",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.27718,
+      0.5,
+      0.207
+    ]
+  },
+  {
+    "file": "enemies/enemy_rus_axeman.glb",
+    "bytes": 38724,
+    "tris": 566,
+    "bbox": [
+      0.42,
+      0.44783,
+      0.25057
+    ],
+    "sha256": "64b91405713541a493eb3137d535f54f592fdb9f2cc9acf4ca3da5b6d4de4bd2",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.44783,
+      0.25057
+    ]
+  },
+  {
+    "file": "enemies/enemy_rus_druzhina.glb",
+    "bytes": 37864,
+    "tris": 550,
+    "bbox": [
+      0.42,
+      0.44813,
+      0.26485
+    ],
+    "sha256": "683fbf9627cf73da13e061022e3b5abce08d64373d1bd8c3be2b1587e770c4d4",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.44813,
+      0.26485
+    ]
+  },
+  {
+    "file": "enemies/enemy_polish_lancer.glb",
+    "bytes": 53908,
+    "tris": 760,
+    "bbox": [
+      0.42,
+      0.48765,
+      0.15593
+    ],
+    "sha256": "a326b8595d698f4cd327b7713b0d2586a2d2d81f6c3853a6adea4a8d1482db5a",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.48765,
+      0.15593
+    ]
+  },
+  {
+    "file": "enemies/enemy_hungarian_xbow.glb",
+    "bytes": 36624,
+    "tris": 524,
+    "bbox": [
+      0.42,
+      0.40599,
+      0.35991
+    ],
+    "sha256": "26c5d8aad0714ce0d7301d69dc48bdea52fdf4d0a94034ce0892eb3530ed1d64",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.40599,
+      0.35991
+    ]
+  },
+  {
+    "file": "enemies/enemy_lithuanian_wolf.glb",
+    "bytes": 55144,
+    "tris": 784,
+    "bbox": [
+      0.42,
+      0.3946,
+      0.15593
+    ],
+    "sha256": "004389f2753de94341c55cb19dcfb66cdb714ed1622ce9af389f0ae76a1a07f1",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.3946,
+      0.15593
+    ]
+  },
+  {
+    "file": "enemies/enemy_teutonic_warden.glb",
+    "bytes": 66112,
+    "tris": 958,
+    "bbox": [
+      0.67565,
+      0.78,
+      0.51122
+    ],
+    "sha256": "73f4ef9fd7aef138ee8627d6e5fbe4b5cb62c81e6365247b4b8de3081448520c",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.67565,
+      0.78,
+      0.51122
+    ]
+  },
+  {
+    "file": "enemies/enemy_kamikaze_samurai.glb",
+    "bytes": 45052,
+    "tris": 640,
+    "bbox": [
+      0.41647,
+      0.5,
+      0.24679
+    ],
+    "sha256": "be083134a2390d45220430c39794e46dd764f0bf93f172016fddc1e1fb6d5352",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.41647,
+      0.5,
+      0.24679
+    ]
+  },
+  {
+    "file": "enemies/enemy_wakou_skiff.glb",
+    "bytes": 36872,
+    "tris": 502,
+    "bbox": [
+      0.42,
+      0.34577,
+      0.23672
+    ],
+    "sha256": "f423d9fd66895ad5e70f7f34875793996c6e3e4bbf2525b2432949862b659753",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.34577,
+      0.23672
+    ]
+  },
+  {
+    "file": "enemies/enemy_viet_ambusher.glb",
+    "bytes": 50724,
+    "tris": 752,
+    "bbox": [
+      0.42,
+      0.4897,
+      0.30616
+    ],
+    "sha256": "3f9264bca3e05316ce9f160e50f8933b37dab04e91fd5af45780d81bfd61b3cd",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.4897,
+      0.30616
+    ]
+  },
+  {
+    "file": "enemies/enemy_java_war_elephant.glb",
+    "bytes": 78996,
+    "tris": 1164,
+    "bbox": [
+      0.68,
+      0.76198,
+      0.4408
+    ],
+    "sha256": "6f63f8a3a38b8ccf16fb31060915ddc3afc91779e9f11bde439ca77f65a1764e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.68,
+      0.76198,
+      0.4408
+    ]
+  },
+  {
+    "file": "enemies/enemy_mamluk_archer.glb",
+    "bytes": 52436,
+    "tris": 738,
+    "bbox": [
+      0.42,
+      0.41698,
+      0.15593
+    ],
+    "sha256": "83add419b48ec8a4b8868ed3e857b01475bf3b032841650985afe8a7f7268362",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.42,
+      0.41698,
+      0.15593
+    ]
+  },
+  {
+    "file": "enemies/enemy_mamluk_lancer.glb",
+    "bytes": 66392,
+    "tris": 974,
+    "bbox": [
+      0.68,
+      0.66105,
+      0.46175
+    ],
+    "sha256": "44312630eec0fa3da6a5b8e64a8a5fcca2077cbe3472cfaeb0b43295df130711",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.68,
+      0.66105,
+      0.46175
+    ]
+  },
+  {
+    "file": "towers/kesig_sharpshooter_lv4.glb",
+    "bytes": 63384,
+    "tris": 878,
+    "bbox": [
+      0.82053,
+      1.18,
+      0.48413
+    ],
+    "sha256": "0cac4747330556e9a423e0d96cb6b9088bc692b94c2b54fe0ed253d82746f1d8",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.82053,
+      1.18,
+      0.48413
+    ]
+  },
+  {
+    "file": "towers/kesig_sharpshooter_lv5.glb",
+    "bytes": 76072,
+    "tris": 1060,
+    "bbox": [
+      0.76479,
+      1.18,
+      0.43611
+    ],
+    "sha256": "1ba107b6309dcb6a39d3836474b5a296d5f18cc5d15c56abb4f03ce5fdea87aa",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.76479,
+      1.18,
+      0.43611
+    ]
+  },
+  {
+    "file": "towers/kesig_sharpshooter_lv6.glb",
+    "bytes": 88752,
+    "tris": 1242,
+    "bbox": [
+      0.71897,
+      1.18,
+      0.39665
+    ],
+    "sha256": "7e950d2aaf1e0d0d6c92cee8374f9ae978058c0a498397ecfec3d97307b69b46",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.71897,
+      1.18,
+      0.39665
+    ]
+  },
+  {
+    "file": "towers/kesig_mangudai_lv4.glb",
+    "bytes": 78484,
+    "tris": 1090,
+    "bbox": [
+      0.9,
+      0.84815,
+      0.31717
+    ],
+    "sha256": "0a4f739f73f2b44e6b357378dcd89eea566b6ccd5d77540b32a5b9af467c3cc5",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.84815,
+      0.31717
+    ]
+  },
+  {
+    "file": "towers/kesig_mangudai_lv5.glb",
+    "bytes": 82568,
+    "tris": 1152,
+    "bbox": [
+      0.9,
+      0.84815,
+      0.31717
+    ],
+    "sha256": "22ef6c117699466ef642b7529d7553e2b7f02015c7a4c14817973f00aaa2568c",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.84815,
+      0.31717
+    ]
+  },
+  {
+    "file": "towers/kesig_mangudai_lv6.glb",
+    "bytes": 91696,
+    "tris": 1286,
+    "bbox": [
+      0.9,
+      0.84815,
+      0.31717
+    ],
+    "sha256": "8068a0c62996e6287d184af81d6ba5d4dba64ab70090d40b91973605e7c55479",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.84815,
+      0.31717
+    ]
+  },
+  {
+    "file": "towers/trebuchet_counterweight_lv4.glb",
+    "bytes": 62572,
+    "tris": 888,
+    "bbox": [
+      0.9,
+      0.67191,
+      0.44694
+    ],
+    "sha256": "4c830d3740c2919e5e52f7198dcfa1c352d6e2bac0ec264d48dcf22bccc2d029",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.67191,
+      0.44694
+    ]
+  },
+  {
+    "file": "towers/trebuchet_counterweight_lv5.glb",
+    "bytes": 66932,
+    "tris": 954,
+    "bbox": [
+      0.9,
+      0.66732,
+      0.43029
+    ],
+    "sha256": "5014fa6e815211e7302e291cb7f9dc29ff518542509463240716462ccf9f1b99",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.66732,
+      0.43029
+    ]
+  },
+  {
+    "file": "towers/trebuchet_counterweight_lv6.glb",
+    "bytes": 73336,
+    "tris": 1050,
+    "bbox": [
+      0.9,
+      0.66306,
+      0.41484
+    ],
+    "sha256": "9a22519e213ede4c891d21a23dcb96d11b6b1ac2acab9f7e83cb984e57cbac1a",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.66306,
+      0.41484
+    ]
+  },
+  {
+    "file": "towers/trebuchet_thunderbomb_lv4.glb",
+    "bytes": 66020,
+    "tris": 1006,
+    "bbox": [
+      0.9,
+      0.97549,
+      0.63354
+    ],
+    "sha256": "ab26924bce8bdc08f17060a8471402478320e8b13269e7f40cf1f92d3ecb48ba",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.97549,
+      0.63354
+    ]
+  },
+  {
+    "file": "towers/trebuchet_thunderbomb_lv5.glb",
+    "bytes": 75816,
+    "tris": 1156,
+    "bbox": [
+      0.9,
+      0.97549,
+      0.63354
+    ],
+    "sha256": "04fbb4e7ef5e4eaf669561a185c27748f3724bab2492c3cd06f68cdf6405941a",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.97549,
+      0.63354
+    ]
+  },
+  {
+    "file": "towers/trebuchet_thunderbomb_lv6.glb",
+    "bytes": 85612,
+    "tris": 1306,
+    "bbox": [
+      0.9,
+      0.97549,
+      0.63354
+    ],
+    "sha256": "959c852579a284e9c0019b60dcfa8bd22c19fd71cd85f20583a4f3fb4318740e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.97549,
+      0.63354
+    ]
+  },
+  {
+    "file": "towers/ordu_yam_station_lv4.glb",
+    "bytes": 70948,
+    "tris": 996,
+    "bbox": [
+      0.58266,
+      0.70419,
+      0.9
+    ],
+    "sha256": "a9cab60c7edba123d908a7cd63ec6163079e257116c4f6c2e82f73d7c89885f7",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.58266,
+      0.70419,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/ordu_yam_station_lv5.glb",
+    "bytes": 75848,
+    "tris": 1071,
+    "bbox": [
+      0.58266,
+      0.70419,
+      0.9
+    ],
+    "sha256": "86c5141de3dab7e62069ad508ae1e3413030b2109b0226b18ff174c9640bab04",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.58266,
+      0.70419,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/ordu_yam_station_lv6.glb",
+    "bytes": 80744,
+    "tris": 1146,
+    "bbox": [
+      0.58266,
+      0.70419,
+      0.9
+    ],
+    "sha256": "3879ce6f1a616c82bdc0bb105b079ed32e3b19f2d7debe726c4daceeb1e1b1e5",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.58266,
+      0.70419,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/ordu_pasture_lv4.glb",
+    "bytes": 84272,
+    "tris": 1202,
+    "bbox": [
+      0.70231,
+      0.45119,
+      0.9
+    ],
+    "sha256": "38d8cc0f6a9ca97671402095f5962008834bb1ffdee2754da4cf50b4f1fccfea",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.70231,
+      0.45119,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/ordu_pasture_lv5.glb",
+    "bytes": 93584,
+    "tris": 1346,
+    "bbox": [
+      0.69994,
+      0.62964,
+      0.9
+    ],
+    "sha256": "d27ba2201695cd9738153ae54c1a131a5623f5789960a846ab78d95c1477d3c4",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.69994,
+      0.62964,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/ordu_pasture_lv6.glb",
+    "bytes": 100024,
+    "tris": 1448,
+    "bbox": [
+      0.69994,
+      0.67712,
+      0.9
+    ],
+    "sha256": "e863e7f7bdbaf151e2e7805c9760311939680a8331844f200e4face2100dff7b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.69994,
+      0.67712,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/chagatai_composite_cav_lv4.glb",
+    "bytes": 78976,
+    "tris": 1094,
+    "bbox": [
+      0.9,
+      0.93985,
+      0.33413
+    ],
+    "sha256": "b33a532c704b9e0b56d2329ff13c2d8680c854f58eafb9852829f835538306f3",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.93985,
+      0.33413
+    ]
+  },
+  {
+    "file": "towers/chagatai_composite_cav_lv5.glb",
+    "bytes": 83608,
+    "tris": 1162,
+    "bbox": [
+      0.9,
+      0.93985,
+      0.33413
+    ],
+    "sha256": "904a4314b1a64fb19699198117236fae741ac91e2244637668bfbac2b6bc20be",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.93985,
+      0.33413
+    ]
+  },
+  {
+    "file": "towers/chagatai_composite_cav_lv6.glb",
+    "bytes": 93280,
+    "tris": 1302,
+    "bbox": [
+      0.9,
+      0.93985,
+      0.33413
+    ],
+    "sha256": "ef6576002625dade24d999b896d8729092c0093298b732dd95fbb985f5682158",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.93985,
+      0.33413
+    ]
+  },
+  {
+    "file": "towers/chagatai_javelin_lv4.glb",
+    "bytes": 74660,
+    "tris": 1038,
+    "bbox": [
+      0.9,
+      0.93985,
+      0.33413
+    ],
+    "sha256": "6e79c1024c8912184343741deb6274400de4ac132b2bf0fdb035200a7d2d6c98",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.93985,
+      0.33413
+    ]
+  },
+  {
+    "file": "towers/chagatai_javelin_lv5.glb",
+    "bytes": 79292,
+    "tris": 1106,
+    "bbox": [
+      0.9,
+      0.93985,
+      0.33413
+    ],
+    "sha256": "77c695508cb898c5099f151313842a08531b0067e3bbe6127b14b49bcb701e5b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.93985,
+      0.33413
+    ]
+  },
+  {
+    "file": "towers/chagatai_javelin_lv6.glb",
+    "bytes": 88968,
+    "tris": 1246,
+    "bbox": [
+      0.9,
+      0.93985,
+      0.33413
+    ],
+    "sha256": "f4457ec78c96b08dbc98aded889f88d23012e6b6a0892ba3611e8b4660ed8498",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.93985,
+      0.33413
+    ]
+  },
+  {
+    "file": "towers/chagatai_fireox_lv4.glb",
+    "bytes": 72352,
+    "tris": 1060,
+    "bbox": [
+      0.9,
+      0.53587,
+      0.44094
+    ],
+    "sha256": "ad4955bd7f64026a88be89be0d5f84344cf5be8fb9210d9178568804393c735d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.53587,
+      0.44094
+    ]
+  },
+  {
+    "file": "towers/chagatai_fireox_lv5.glb",
+    "bytes": 77632,
+    "tris": 1140,
+    "bbox": [
+      0.9,
+      0.53587,
+      0.44094
+    ],
+    "sha256": "b85efb616426fb6f96bedc16fe6c514b5f7deae7dafe13c10ed800555e8865d7",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.53587,
+      0.44094
+    ]
+  },
+  {
+    "file": "towers/chagatai_fireox_lv6.glb",
+    "bytes": 82916,
+    "tris": 1220,
+    "bbox": [
+      0.9,
+      0.53561,
+      0.44072
+    ],
+    "sha256": "7e53742595e0a3ee417444e24cdc6d674b9196e803e90d76c898e909e8c65614",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.53561,
+      0.44072
+    ]
+  },
+  {
+    "file": "towers/chagatai_mahout_lv4.glb",
+    "bytes": 87936,
+    "tris": 1258,
+    "bbox": [
+      0.9,
+      0.92286,
+      0.5165
+    ],
+    "sha256": "6a2690beedd23d5d161834f6287a6aebd0543fa949ae1c9695bb49c94551a2e2",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.92286,
+      0.5165
+    ]
+  },
+  {
+    "file": "towers/chagatai_mahout_lv5.glb",
+    "bytes": 90896,
+    "tris": 1302,
+    "bbox": [
+      0.9,
+      0.9518,
+      0.5556
+    ],
+    "sha256": "c0ef230c5710dc40108d5d3a57b7ebd8c14d7130907b3ea44311c508fdbd073c",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.9518,
+      0.5556
+    ]
+  },
+  {
+    "file": "towers/chagatai_mahout_lv6.glb",
+    "bytes": 93852,
+    "tris": 1346,
+    "bbox": [
+      0.9,
+      0.96503,
+      0.58516
+    ],
+    "sha256": "4066af44130e522caacea1c46ea6bfc058a808ec54bc93d092e643f712fd1341",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.96503,
+      0.58516
+    ]
+  },
+  {
+    "file": "towers/ilkhan_naphtha_lv4.glb",
+    "bytes": 56484,
+    "tris": 792,
+    "bbox": [
+      0.9,
+      0.62483,
+      0.37069
+    ],
+    "sha256": "14039a6a1edcf7c5db025bdc3d1635a0e754bf02e514a6742e7cdea7191a530c",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.62483,
+      0.37069
+    ]
+  },
+  {
+    "file": "towers/ilkhan_naphtha_lv5.glb",
+    "bytes": 64352,
+    "tris": 908,
+    "bbox": [
+      0.9,
+      0.60312,
+      0.35781
+    ],
+    "sha256": "a14629a8bfedd3e0ec2c0cb863a8cf607e3fd2606cea063297db033187e965c0",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.60312,
+      0.35781
+    ]
+  },
+  {
+    "file": "towers/ilkhan_naphtha_lv6.glb",
+    "bytes": 72220,
+    "tris": 1024,
+    "bbox": [
+      0.9,
+      0.58291,
+      0.34582
+    ],
+    "sha256": "aaf308d3037c45167a8ed74a4eaf3ef3010f29efceef6d19378a9c0c551a668f",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.58291,
+      0.34582
+    ]
+  },
+  {
+    "file": "towers/ilkhan_poison_mist_lv4.glb",
+    "bytes": 68280,
+    "tris": 954,
+    "bbox": [
+      0.85545,
+      1.18,
+      0.77096
+    ],
+    "sha256": "5ae08b2dd88fd722468783bca00f8ee960ea56817fd2552b60c6801f29c869f4",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.85545,
+      1.18,
+      0.77096
+    ]
+  },
+  {
+    "file": "towers/ilkhan_poison_mist_lv5.glb",
+    "bytes": 81276,
+    "tris": 1146,
+    "bbox": [
+      0.81347,
+      1.18,
+      0.73313
+    ],
+    "sha256": "6cc59737c7e171cc63574d6af75c2b17aa263eda4935939f990253f44b4f1247",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.81347,
+      1.18,
+      0.73313
+    ]
+  },
+  {
+    "file": "towers/ilkhan_poison_mist_lv6.glb",
+    "bytes": 94272,
+    "tris": 1338,
+    "bbox": [
+      0.77541,
+      1.18,
+      0.69883
+    ],
+    "sha256": "fa0403207e9fc62ae732011fdae357b060cc63a4ffa762149489754f17100449",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77541,
+      1.18,
+      0.69883
+    ]
+  },
+  {
+    "file": "towers/ilkhan_observatory_lv4.glb",
+    "bytes": 65708,
+    "tris": 888,
+    "bbox": [
+      0.77698,
+      1.18,
+      0.55636
+    ],
+    "sha256": "4ca987aa07a7ad088be95222d904ab43e7626cf50eb6a0416bca14a011207802",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77698,
+      1.18,
+      0.55636
+    ]
+  },
+  {
+    "file": "towers/ilkhan_observatory_lv5.glb",
+    "bytes": 70824,
+    "tris": 962,
+    "bbox": [
+      0.77403,
+      1.18,
+      0.55425
+    ],
+    "sha256": "7d5faee0265f1921939cefb80d54a5120a7dd8ff3332b7ee604b0c099103c7cb",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77403,
+      1.18,
+      0.55425
+    ]
+  },
+  {
+    "file": "towers/ilkhan_observatory_lv6.glb",
+    "bytes": 75940,
+    "tris": 1036,
+    "bbox": [
+      0.77172,
+      1.18,
+      0.55259
+    ],
+    "sha256": "df91b10a84641991f49a44b372aab663cd5fe644c703daa5a1d20ef4eac96934",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77172,
+      1.18,
+      0.55259
+    ]
+  },
+  {
+    "file": "towers/ilkhan_battering_ram_lv4.glb",
+    "bytes": 68876,
+    "tris": 980,
+    "bbox": [
+      0.9,
+      0.77418,
+      0.46741
+    ],
+    "sha256": "cb082730b880c0766c3e1380f9502d1905fcc80ef885173fbc8f9ce2c83d1e7a",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.77418,
+      0.46741
+    ]
+  },
+  {
+    "file": "towers/ilkhan_battering_ram_lv5.glb",
+    "bytes": 72260,
+    "tris": 1032,
+    "bbox": [
+      0.9,
+      0.77418,
+      0.46741
+    ],
+    "sha256": "e876087e2cb601171ce6dac10b0e9729b2cba5fa1ace4ed95fa91045dc7ac450",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.77418,
+      0.46741
+    ]
+  },
+  {
+    "file": "towers/ilkhan_battering_ram_lv6.glb",
+    "bytes": 75644,
+    "tris": 1084,
+    "bbox": [
+      0.9,
+      0.77418,
+      0.46741
+    ],
+    "sha256": "6584388ec60b2a2dedd4231cc9ba19bcdee0bdc8a5e9c5025e878255c86421a9",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.77418,
+      0.46741
+    ]
+  },
+  {
+    "file": "towers/gh_heavy_lancer_lv4.glb",
+    "bytes": 79924,
+    "tris": 1126,
+    "bbox": [
+      0.9,
+      0.61446,
+      0.27541
+    ],
+    "sha256": "a0d29770707ca319fec17398c0f012ee574a0f95bef8fb6314a652eed421fc51",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.61446,
+      0.27541
+    ]
+  },
+  {
+    "file": "towers/gh_heavy_lancer_lv5.glb",
+    "bytes": 83628,
+    "tris": 1178,
+    "bbox": [
+      0.9,
+      0.61446,
+      0.27541
+    ],
+    "sha256": "1329abf2567407ed86d196e84c99ab9fdf40524cfee1b08529d1e3be7971cf81",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.61446,
+      0.27541
+    ]
+  },
+  {
+    "file": "towers/gh_heavy_lancer_lv6.glb",
+    "bytes": 87332,
+    "tris": 1230,
+    "bbox": [
+      0.9,
+      0.61446,
+      0.27541
+    ],
+    "sha256": "6cf959b23de89eac995d54867933d38bae31400eddd5538458a766ca40479db3",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      0.61446,
+      0.27541
+    ]
+  },
+  {
+    "file": "towers/gh_rus_infantry_lv4.glb",
+    "bytes": 72764,
+    "tris": 1054,
+    "bbox": [
+      0.9,
+      1.00075,
+      0.46326
+    ],
+    "sha256": "f6e5905cc56d7b2273bbb134a748d039e5dd3873eb70f31b337b895d640b446b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      1.00075,
+      0.46326
+    ]
+  },
+  {
+    "file": "towers/gh_rus_infantry_lv5.glb",
+    "bytes": 74724,
+    "tris": 1082,
+    "bbox": [
+      0.9,
+      1.08168,
+      0.46326
+    ],
+    "sha256": "7f1d3aededec40eccdf1f34738ae82106f58bf16a93fb48ab8185450e90277ea",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      1.08168,
+      0.46326
+    ]
+  },
+  {
+    "file": "towers/gh_rus_infantry_lv6.glb",
+    "bytes": 80052,
+    "tris": 1158,
+    "bbox": [
+      0.9,
+      1.16262,
+      0.48375
+    ],
+    "sha256": "dcb7526a3d329344c0030159c5ae7d4c722fa9d5df4832b5a41e70911762f83a",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.9,
+      1.16262,
+      0.48375
+    ]
+  },
+  {
+    "file": "towers/gh_darughachi_lv4.glb",
+    "bytes": 55956,
+    "tris": 782,
+    "bbox": [
+      0.7046,
+      1.03884,
+      0.9
+    ],
+    "sha256": "f1c63bd6b6584e1020c005a81c6773da000d080e3dc6834ec4ef10459ab9deed",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.7046,
+      1.03884,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/gh_darughachi_lv5.glb",
+    "bytes": 58988,
+    "tris": 828,
+    "bbox": [
+      0.7046,
+      1.03884,
+      0.9
+    ],
+    "sha256": "f7f1fa8dbc92376d63844f74e32bef3747b1535ed73f37dc71bcdc711ff5644c",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.7046,
+      1.03884,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/gh_darughachi_lv6.glb",
+    "bytes": 62016,
+    "tris": 874,
+    "bbox": [
+      0.7046,
+      1.03884,
+      0.9
+    ],
+    "sha256": "a9e1b1d69ad12773c9a5c1a609fe7e3b66d3ccdfda16047ee6a74900f4074239",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.7046,
+      1.03884,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/gh_shaman_altar_lv4.glb",
+    "bytes": 71004,
+    "tris": 1004,
+    "bbox": [
+      0.57631,
+      0.78799,
+      0.9
+    ],
+    "sha256": "cd34f71c715ecd061afa9a0f78d4b80907dc035f72959dc0db36f5bc0e5b0285",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.57631,
+      0.78799,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/gh_shaman_altar_lv5.glb",
+    "bytes": 74368,
+    "tris": 1052,
+    "bbox": [
+      0.57631,
+      0.78799,
+      0.9
+    ],
+    "sha256": "1f36a3fb0f7518895230b234dfd1886242422f39adec26aafeaa0fde6a1697a2",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.57631,
+      0.78799,
+      0.9
+    ]
+  },
+  {
+    "file": "towers/gh_shaman_altar_lv6.glb",
+    "bytes": 77728,
+    "tris": 1100,
+    "bbox": [
+      0.57631,
+      0.78799,
+      0.9
+    ],
+    "sha256": "7e3e19cebdecce0a817154c55c767f4c15987d185ac64c77c0ab2fbeb635c537",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.57631,
+      0.78799,
+      0.9
+    ]
+  },
+  {
+    "file": "heroes/hero_genghis_piece.glb",
+    "bytes": 87044,
+    "tris": 742,
+    "bbox": [
+      0.4,
+      0.38824,
+      0.16846
+    ],
+    "sha256": "c4442f79a8facd78d8ae752e7e5f15199dbb6d940788df25a113e408fb89a215",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.38824,
+      0.16846
+    ]
+  },
+  {
+    "file": "heroes/hero_subutai_piece.glb",
+    "bytes": 90116,
+    "tris": 782,
+    "bbox": [
+      0.4,
+      0.3965,
+      0.1324
+    ],
+    "sha256": "0dd3faa1b5c4ddbe40b2dd0adb84ba168fe24e49c791b6797b0cfab5851f5729",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.3965,
+      0.1324
+    ]
+  },
+  {
+    "file": "heroes/hero_hulagu_piece.glb",
+    "bytes": 88580,
+    "tris": 778,
+    "bbox": [
+      0.4,
+      0.4543,
+      0.21404
+    ],
+    "sha256": "210533e3ba02d77a9c5c54108da5630bd916eae8fa5da3bdb722c956f5a513dd",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.4543,
+      0.21404
+    ]
+  },
+  {
+    "file": "heroes/hero_kublai_piece.glb",
+    "bytes": 84144,
+    "tris": 750,
+    "bbox": [
+      0.4,
+      0.40945,
+      0.20687
+    ],
+    "sha256": "8e5f0348f9bad538799bcb4ba4b558ede7a5777e668fdd79e879659f77dd85a7",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.40945,
+      0.20687
+    ]
+  },
+  {
+    "file": "heroes/hero_batu_piece.glb",
+    "bytes": 88256,
+    "tris": 774,
+    "bbox": [
+      0.4,
+      0.39109,
+      0.20806
+    ],
+    "sha256": "a4aff8466e5902c49c8ad0a87e20e909c38b27de35039e041bd0ca99a8ab9bcc",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.39109,
+      0.20806
+    ]
+  },
+  {
+    "file": "heroes/hero_chagatai_piece.glb",
+    "bytes": 79236,
+    "tris": 694,
+    "bbox": [
+      0.4,
+      0.47322,
+      0.23909
+    ],
+    "sha256": "d23ae467203ec79bbd76dc9ee042d3d9de7caa5308280f79eb9dfccf6d8c59f3",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.47322,
+      0.23909
+    ]
+  },
+  {
+    "file": "heroes/hero_tolui_piece.glb",
+    "bytes": 79068,
+    "tris": 678,
+    "bbox": [
+      0.4,
+      0.34995,
+      0.145
+    ],
+    "sha256": "c6b6acc56c9c0d9c0f0e97de0beab56a4793e5a7455c91aa3507739f80fc9c86",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.34995,
+      0.145
+    ]
+  },
+  {
+    "file": "heroes/hero_guokan_piece.glb",
+    "bytes": 86660,
+    "tris": 754,
+    "bbox": [
+      0.4,
+      0.5347,
+      0.27569
+    ],
+    "sha256": "8f94c214d1c4b7eb966703e0a8823e131b4b65f85cc8c5fe99135478e31c8315",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.5347,
+      0.2757
+    ]
+  },
+  {
+    "file": "heroes/hero_jebe_piece.glb",
+    "bytes": 90152,
+    "tris": 764,
+    "bbox": [
+      0.4,
+      0.42322,
+      0.21658
+    ],
+    "sha256": "9fb5347602ec0a1b969596153537b93d5455ab362ce68ee6fe0677f6d753344e",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.42322,
+      0.21658
+    ]
+  },
+  {
+    "file": "heroes/hero_jelme_piece.glb",
+    "bytes": 86620,
+    "tris": 742,
+    "bbox": [
+      0.4,
+      0.45421,
+      0.22419
+    ],
+    "sha256": "e263c4ccb9660236f46480a18ee5cc96e94b930fd130c8e3ed97cba57e3504ba",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.45421,
+      0.22419
+    ]
+  },
+  {
+    "file": "heroes/hero_muqali_piece.glb",
+    "bytes": 80364,
+    "tris": 704,
+    "bbox": [
+      0.39781,
+      0.56,
+      0.24282
+    ],
+    "sha256": "98e06d78dea89332f3fdc1cb2d195f4432f8dde6633c393aec087ae7c161cf75",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.39781,
+      0.56,
+      0.24282
+    ]
+  },
+  {
+    "file": "heroes/hero_uriyangkhadai_piece.glb",
+    "bytes": 88888,
+    "tris": 782,
+    "bbox": [
+      0.4,
+      0.47322,
+      0.24678
+    ],
+    "sha256": "6eea885488bfd9059ddf064e7b38ad23fd6d4ae3f143700b53cba73345d139db",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.47322,
+      0.24678
+    ]
+  },
+  {
+    "file": "heroes/hero_rum_sultan_piece.glb",
+    "bytes": 89020,
+    "tris": 786,
+    "bbox": [
+      0.4,
+      0.48965,
+      0.25197
+    ],
+    "sha256": "0dcc8a2328f87cb0a2b5c331f9141a110ef425adda5f8057cf30c1744ef1e715",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 13,
+    "threeBBox": [
+      0.4,
+      0.48965,
+      0.25197
+    ]
+  },
+  {
+    "file": "towers/beacon_tower_lv1.glb",
+    "bytes": 48796,
+    "tris": 686,
+    "bbox": [
+      0.54955,
+      0.8155,
+      0.78
+    ],
+    "sha256": "e90fe0555b9be17c25dd7a6cbc5d1c3892fa006a4d9c7c30be5a0e5f17efae48",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.54955,
+      0.8155,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/beacon_tower_lv2.glb",
+    "bytes": 54884,
+    "tris": 772,
+    "bbox": [
+      0.31609,
+      0.95,
+      0.44679
+    ],
+    "sha256": "071b070c8e7b8863ba3475717bceb5b6d1c4811d538baefb72a17c088da89738",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.31609,
+      0.95,
+      0.44679
+    ]
+  },
+  {
+    "file": "towers/rum_vassal_camp_lv1.glb",
+    "bytes": 48956,
+    "tris": 702,
+    "bbox": [
+      0.77821,
+      0.84286,
+      0.78
+    ],
+    "sha256": "77315b4c91551d9f55cbe160f23ae5bf43cce08b5979a69c98ef086e32233884",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77821,
+      0.84286,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/rum_vassal_camp_lv2.glb",
+    "bytes": 52124,
+    "tris": 750,
+    "bbox": [
+      0.75644,
+      0.81927,
+      0.78
+    ],
+    "sha256": "48e4d549b6d8da547a0245fc162be709e367cbe9790d8c0b8275db5b8fff2aa2",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.75644,
+      0.81927,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/rum_vassal_camp_lv3.glb",
+    "bytes": 54472,
+    "tris": 790,
+    "bbox": [
+      0.71198,
+      0.78316,
+      0.78
+    ],
+    "sha256": "cdc5d2fe6c50b1b9b65d6cf70a3e846d1c2c01cde5de33f5d290750657014e5d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.71198,
+      0.78316,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/kesig_archer_lv1.glb",
+    "bytes": 46940,
+    "tris": 656,
+    "bbox": [
+      0.72181,
+      0.95,
+      0.5578
+    ],
+    "sha256": "43f81495872b99bb7839ce323a219b79d599a8ef3716e073ea07466ddb3d0ddb",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.72181,
+      0.95,
+      0.5578
+    ]
+  },
+  {
+    "file": "towers/kesig_archer_lv2.glb",
+    "bytes": 51156,
+    "tris": 718,
+    "bbox": [
+      0.64366,
+      0.95,
+      0.49784
+    ],
+    "sha256": "3af7d2a20644b3d4c1081fe1bc2f4de650013791a51670bfabe409ea5e024926",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.64366,
+      0.95,
+      0.49784
+    ]
+  },
+  {
+    "file": "towers/kesig_archer_lv3.glb",
+    "bytes": 55368,
+    "tris": 780,
+    "bbox": [
+      0.58039,
+      0.95,
+      0.4491
+    ],
+    "sha256": "a46fb8d43fc579bd7ff5cc52f4c3ff27add1505200efd4b98bc1c5a979f08186",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.58039,
+      0.95,
+      0.4491
+    ]
+  },
+  {
+    "file": "towers/siege_trebuchet_lv1.glb",
+    "bytes": 46256,
+    "tris": 668,
+    "bbox": [
+      0.78,
+      0.59224,
+      0.42335
+    ],
+    "sha256": "d420287a7bf2ed6a264da7032a5bebcc3bbb77b12682b7db52d2da30a4f4610d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.59224,
+      0.42335
+    ]
+  },
+  {
+    "file": "towers/siege_trebuchet_lv2.glb",
+    "bytes": 48940,
+    "tris": 710,
+    "bbox": [
+      0.78,
+      0.58751,
+      0.40617
+    ],
+    "sha256": "497645ddad2b5a53ba9b167657bd64c939ecad7354f99d7c7d29dfd8b59ac354",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.58751,
+      0.40617
+    ]
+  },
+  {
+    "file": "towers/siege_trebuchet_lv3.glb",
+    "bytes": 53660,
+    "tris": 782,
+    "bbox": [
+      0.78,
+      0.58314,
+      0.39033
+    ],
+    "sha256": "444c86a26858987fbc344bd6053ec5c8f21488a51140b3423dd490aae2e9c3b6",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.58314,
+      0.39033
+    ]
+  },
+  {
+    "file": "towers/ordu_pavilion_lv1.glb",
+    "bytes": 38500,
+    "tris": 550,
+    "bbox": [
+      0.78,
+      0.54758,
+      0.63775
+    ],
+    "sha256": "b72577e72d1e0776330d8e99a61f7d04ac96e65c86840cd3dc7d1f7894c2e39d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.54758,
+      0.63775
+    ]
+  },
+  {
+    "file": "towers/ordu_pavilion_lv2.glb",
+    "bytes": 43156,
+    "tris": 622,
+    "bbox": [
+      0.78,
+      0.54758,
+      0.63775
+    ],
+    "sha256": "4dad5ed9da30f1ea1b9b53a8638e7c21070f826b8d0b894fe68be6c54065e671",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.54758,
+      0.63775
+    ]
+  },
+  {
+    "file": "towers/ordu_pavilion_lv3.glb",
+    "bytes": 47816,
+    "tris": 694,
+    "bbox": [
+      0.78,
+      0.54758,
+      0.63775
+    ],
+    "sha256": "8752f959dc6f8dbe4c61a22817cdb8392778d087a9d3f8ebc40f0c2ad0210595",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.54758,
+      0.63775
+    ]
+  },
+  {
+    "file": "towers/chagatai_rider_lv1.glb",
+    "bytes": 51988,
+    "tris": 733,
+    "bbox": [
+      0.78,
+      0.77439,
+      0.26857
+    ],
+    "sha256": "fb8bd8f5f7411de8dc6c8158ef52c922b7da6d1a65b82dae77e5e18997aafa11",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.77439,
+      0.26857
+    ]
+  },
+  {
+    "file": "towers/chagatai_rider_lv2.glb",
+    "bytes": 53780,
+    "tris": 760,
+    "bbox": [
+      0.78,
+      0.77439,
+      0.26857
+    ],
+    "sha256": "761c1f934c52b6e93968da9d83ddc33fc7fba9c5d58700dafa6629471403941b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.77439,
+      0.26857
+    ]
+  },
+  {
+    "file": "towers/chagatai_rider_lv3.glb",
+    "bytes": 55436,
+    "tris": 785,
+    "bbox": [
+      0.78,
+      0.77439,
+      0.26857
+    ],
+    "sha256": "590632fdbde069d3daca24bf3753f0d6ce72a6dc899274f0d1941125ec7d46cf",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.77439,
+      0.26857
+    ]
+  },
+  {
+    "file": "towers/chagatai_antibeast_lv1.glb",
+    "bytes": 47736,
+    "tris": 700,
+    "bbox": [
+      0.78,
+      0.43765,
+      0.38215
+    ],
+    "sha256": "8e91312c4e40e3d23ee17d27fd13752dd983e2b7d78233f42848871a820a5190",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.43765,
+      0.38215
+    ]
+  },
+  {
+    "file": "towers/chagatai_antibeast_lv2.glb",
+    "bytes": 50904,
+    "tris": 748,
+    "bbox": [
+      0.78,
+      0.43765,
+      0.38215
+    ],
+    "sha256": "f9bdf63735c94c8e330828e76dc0af74bd1072c847b163e18e5ca8b6b7e1d0f8",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.43765,
+      0.38215
+    ]
+  },
+  {
+    "file": "towers/chagatai_antibeast_lv3.glb",
+    "bytes": 54072,
+    "tris": 796,
+    "bbox": [
+      0.78,
+      0.43743,
+      0.38196
+    ],
+    "sha256": "4e7a413840012dc7d074c5550e3ea9ed9978f633d8b17268ed6087fa8af2bba3",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.43743,
+      0.38196
+    ]
+  },
+  {
+    "file": "towers/ilkhan_alchemy_lv1.glb",
+    "bytes": 43220,
+    "tris": 620,
+    "bbox": [
+      0.78,
+      0.79312,
+      0.50532
+    ],
+    "sha256": "74598ea0d3a24395d1084a6f94c4d4d8bbd760633bf0a9b805794d99e6a93e21",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.79312,
+      0.50532
+    ]
+  },
+  {
+    "file": "towers/ilkhan_alchemy_lv2.glb",
+    "bytes": 47392,
+    "tris": 684,
+    "bbox": [
+      0.78,
+      0.79796,
+      0.50532
+    ],
+    "sha256": "2e01e44ae4e27a70d063931160ea18eff613fb1f823dc10847ba3cd25a2b0620",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.79796,
+      0.50532
+    ]
+  },
+  {
+    "file": "towers/ilkhan_alchemy_lv3.glb",
+    "bytes": 51552,
+    "tris": 748,
+    "bbox": [
+      0.78,
+      0.8028,
+      0.50535
+    ],
+    "sha256": "a159bf5ff5b814c7cacf90c164ac4c56424de3a79f142eb932e2e8b902dc86a3",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.8028,
+      0.50535
+    ]
+  },
+  {
+    "file": "towers/ilkhan_abbasid_lv1.glb",
+    "bytes": 38312,
+    "tris": 506,
+    "bbox": [
+      0.59977,
+      0.95,
+      0.57735
+    ],
+    "sha256": "96f95f9a2ab182944475e7b5a199d051ac9b9d593816d1d42c70cdde3427489d",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.59977,
+      0.95,
+      0.57735
+    ]
+  },
+  {
+    "file": "towers/ilkhan_abbasid_lv2.glb",
+    "bytes": 46984,
+    "tris": 618,
+    "bbox": [
+      0.59713,
+      0.95,
+      0.57481
+    ],
+    "sha256": "18c98b68b8413b76e850ccf231879c389fb6b2ea4e3884dd179f594e212a2b69",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.59713,
+      0.95,
+      0.57481
+    ]
+  },
+  {
+    "file": "towers/ilkhan_abbasid_lv3.glb",
+    "bytes": 55660,
+    "tris": 730,
+    "bbox": [
+      0.59581,
+      0.95,
+      0.57354
+    ],
+    "sha256": "23f2007c77699c4ce577a164ab478c1651136f570482107713925bad1c2e821b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.59581,
+      0.95,
+      0.57354
+    ]
+  },
+  {
+    "file": "towers/goldenhorde_barracks_lv1.glb",
+    "bytes": 42628,
+    "tris": 606,
+    "bbox": [
+      0.77821,
+      0.78236,
+      0.78
+    ],
+    "sha256": "9ff632923dccd6c0c9dc8133b0bf116131bf89f58a3f21f9789ab5b900254941",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77821,
+      0.78236,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/goldenhorde_barracks_lv2.glb",
+    "bytes": 51940,
+    "tris": 750,
+    "bbox": [
+      0.77821,
+      0.78236,
+      0.78
+    ],
+    "sha256": "ee743c635456b62952942b14b646dad1d7dc7572fb363e2f6b418f2ac8f760e9",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.77821,
+      0.78236,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/goldenhorde_barracks_lv3.glb",
+    "bytes": 53260,
+    "tris": 778,
+    "bbox": [
+      0.76626,
+      0.78236,
+      0.78
+    ],
+    "sha256": "8f6b1ad4d48487032a89e024ed44499cd1ebf244902e99b9e56f9daab807c0c0",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.76626,
+      0.78236,
+      0.78
+    ]
+  },
+  {
+    "file": "towers/goldenhorde_court_lv1.glb",
+    "bytes": 37728,
+    "tris": 524,
+    "bbox": [
+      0.78,
+      0.82032,
+      0.72276
+    ],
+    "sha256": "9d87b1b547ac8a84e3ea2b50a3eff7870407f486e7716efa20339c94877f6aad",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.82032,
+      0.72276
+    ]
+  },
+  {
+    "file": "towers/goldenhorde_court_lv2.glb",
+    "bytes": 43684,
+    "tris": 620,
+    "bbox": [
+      0.78,
+      0.88089,
+      0.72276
+    ],
+    "sha256": "f265f2d07b8974cb4b950861834e417031a5c82be035f98626f20650fe231673",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.88089,
+      0.72276
+    ]
+  },
+  {
+    "file": "towers/goldenhorde_court_lv3.glb",
+    "bytes": 49636,
+    "tris": 716,
+    "bbox": [
+      0.78,
+      0.94147,
+      0.72276
+    ],
+    "sha256": "5b74581a957e966a4686ef3503912acd1d07a996116e48f66ddc31336a0c792b",
+    "swatchNearestMaxChannelDelta": [
+      0,
+      0,
+      0
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "issues": [],
+    "threeLoaded": true,
+    "bones": 0,
+    "threeBBox": [
+      0.78,
+      0.94147,
+      0.72276
+    ]
+  }
+]

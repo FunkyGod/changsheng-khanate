@@ -1,0 +1,2782 @@
+{
+  "version": 1,
+  "matchers": {
+    "towers": [
+      "beacon_tower",
+      "chagatai_antibeast",
+      "chagatai_composite_cav",
+      "chagatai_fireox",
+      "chagatai_javelin",
+      "chagatai_mahout",
+      "chagatai_rider",
+      "gh_darughachi",
+      "gh_heavy_lancer",
+      "gh_rus_infantry",
+      "gh_shaman_altar",
+      "goldenhorde_barracks",
+      "goldenhorde_court",
+      "ilkhan_abbasid",
+      "ilkhan_alchemy",
+      "ilkhan_battering_ram",
+      "ilkhan_naphtha",
+      "ilkhan_observatory",
+      "ilkhan_poison_mist",
+      "kesig_archer",
+      "kesig_mangudai",
+      "kesig_sharpshooter",
+      "ordu_pasture",
+      "ordu_pavilion",
+      "ordu_yam_station",
+      "rum_vassal_camp",
+      "siege_trebuchet",
+      "trebuchet_counterweight",
+      "trebuchet_thunderbomb"
+    ],
+    "enemies": [
+      "enemy_abbasid_shield",
+      "enemy_arab_levy",
+      "enemy_crusader_knight",
+      "enemy_delhi_elephant",
+      "enemy_delhi_skirmisher",
+      "enemy_desert_assassin",
+      "enemy_hungarian_xbow",
+      "enemy_java_war_elephant",
+      "enemy_kamikaze_samurai",
+      "enemy_khwarazm_heavy",
+      "enemy_khwarazm_raider",
+      "enemy_lithuanian_wolf",
+      "enemy_mamluk_archer",
+      "enemy_mamluk_lancer",
+      "enemy_polish_lancer",
+      "enemy_rum_ghazi",
+      "enemy_rus_axeman",
+      "enemy_rus_druzhina",
+      "enemy_steppe_scout",
+      "enemy_syrian_cleric",
+      "enemy_teutonic_warden",
+      "enemy_viet_ambusher",
+      "enemy_wakou_skiff",
+      "enemy_wall_catapult",
+      "enemy_xiliao_archer",
+      "enemy_xiliao_foot"
+    ],
+    "heroes": [
+      "hero_batu",
+      "hero_chagatai",
+      "hero_genghis",
+      "hero_guokan",
+      "hero_hulagu",
+      "hero_jebe",
+      "hero_jelme",
+      "hero_kublai",
+      "hero_muqali",
+      "hero_rum_sultan",
+      "hero_subutai",
+      "hero_tolui",
+      "hero_uriyangkhadai"
+    ],
+    "bosses": [
+      "boss_baghdad",
+      "boss_bahadur",
+      "boss_baibars",
+      "boss_bela",
+      "boss_hojo",
+      "boss_jalal",
+      "boss_viet_java_raden",
+      "boss_viet_java_tran",
+      "boss_viet_java"
+    ]
+  },
+  "models": [
+    {
+      "kind": "boss",
+      "id": "bosses/boss_jalal_p1.glb",
+      "assetId": "boss_jalal",
+      "level": 1,
+      "cardId": "B-01",
+      "file": "bosses/boss_jalal_p1.glb",
+      "tris": 1188,
+      "bbox": [
+        0.96,
+        1.0025,
+        0.35641
+      ],
+      "palette": [
+        "#C0C5CE",
+        "#2D8A6E"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_jalal_p2.glb",
+      "assetId": "boss_jalal",
+      "level": 2,
+      "cardId": "B-01",
+      "file": "bosses/boss_jalal_p2.glb",
+      "tris": 1304,
+      "bbox": [
+        0.96,
+        0.92315,
+        0.3493
+      ],
+      "palette": [
+        "#C0C5CE",
+        "#2D8A6E"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_bahadur_p1.glb",
+      "assetId": "boss_bahadur",
+      "level": 1,
+      "cardId": "B-02",
+      "file": "bosses/boss_bahadur_p1.glb",
+      "tris": 1286,
+      "bbox": [
+        0.96,
+        1.0321,
+        0.62231
+      ],
+      "palette": [
+        "#B01E28",
+        "#E8B931"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_bahadur_p2.glb",
+      "assetId": "boss_bahadur",
+      "level": 2,
+      "cardId": "B-02",
+      "file": "bosses/boss_bahadur_p2.glb",
+      "tris": 1372,
+      "bbox": [
+        0.96,
+        1.07983,
+        0.55281
+      ],
+      "palette": [
+        "#B01E28",
+        "#E8B931"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_baghdad_p1.glb",
+      "assetId": "boss_baghdad",
+      "level": 1,
+      "cardId": "B-03",
+      "file": "bosses/boss_baghdad_p1.glb",
+      "tris": 1270,
+      "bbox": [
+        0.49878,
+        0.99559,
+        0.96
+      ],
+      "palette": [
+        "#1F1D24",
+        "#D4AF37"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_baghdad_p2.glb",
+      "assetId": "boss_baghdad",
+      "level": 2,
+      "cardId": "B-03",
+      "file": "bosses/boss_baghdad_p2.glb",
+      "tris": 1470,
+      "bbox": [
+        0.49469,
+        1.00092,
+        0.96
+      ],
+      "palette": [
+        "#1F1D24",
+        "#D4AF37"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_bela_p1.glb",
+      "assetId": "boss_bela",
+      "level": 1,
+      "cardId": "B-04",
+      "file": "bosses/boss_bela_p1.glb",
+      "tris": 1048,
+      "bbox": [
+        0.96,
+        1.0106,
+        0.51439
+      ],
+      "palette": [
+        "#D8DEE9",
+        "#B22222"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_bela_p2.glb",
+      "assetId": "boss_bela",
+      "level": 2,
+      "cardId": "B-04",
+      "file": "bosses/boss_bela_p2.glb",
+      "tris": 1240,
+      "bbox": [
+        0.96,
+        0.98431,
+        0.61107
+      ],
+      "palette": [
+        "#D8DEE9",
+        "#B22222"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_hojo_p1.glb",
+      "assetId": "boss_hojo",
+      "level": 1,
+      "cardId": "B-05",
+      "file": "bosses/boss_hojo_p1.glb",
+      "tris": 1204,
+      "bbox": [
+        0.96,
+        0.79261,
+        0.51693
+      ],
+      "palette": [
+        "#1B3B6F",
+        "#E63946"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_hojo_p2.glb",
+      "assetId": "boss_hojo",
+      "level": 2,
+      "cardId": "B-05",
+      "file": "bosses/boss_hojo_p2.glb",
+      "tris": 1316,
+      "bbox": [
+        0.96,
+        0.79261,
+        0.71278
+      ],
+      "palette": [
+        "#1B3B6F",
+        "#E63946"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_viet_java_raden_p1.glb",
+      "assetId": "boss_viet_java_raden",
+      "level": 1,
+      "cardId": "B-06",
+      "file": "bosses/boss_viet_java_raden_p1.glb",
+      "tris": 1224,
+      "bbox": [
+        0.92681,
+        1.12,
+        0.60079
+      ],
+      "palette": [
+        "#3B5F41",
+        "#7BC950"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_viet_java_raden_p2.glb",
+      "assetId": "boss_viet_java_raden",
+      "level": 2,
+      "cardId": "B-06",
+      "file": "bosses/boss_viet_java_raden_p2.glb",
+      "tris": 1304,
+      "bbox": [
+        0.88451,
+        1.12,
+        0.57337
+      ],
+      "palette": [
+        "#3B5F41",
+        "#7BC950"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_viet_java_tran_p1.glb",
+      "assetId": "boss_viet_java_tran",
+      "level": 1,
+      "cardId": "B-06",
+      "file": "bosses/boss_viet_java_tran_p1.glb",
+      "tris": 994,
+      "bbox": [
+        0.94888,
+        1.12,
+        0.69825
+      ],
+      "palette": [
+        "#3B5F41",
+        "#7BC950"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_viet_java_tran_p2.glb",
+      "assetId": "boss_viet_java_tran",
+      "level": 2,
+      "cardId": "B-06",
+      "file": "bosses/boss_viet_java_tran_p2.glb",
+      "tris": 1318,
+      "bbox": [
+        0.96,
+        1.04799,
+        0.71291
+      ],
+      "palette": [
+        "#3B5F41",
+        "#7BC950"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_baibars_p1.glb",
+      "assetId": "boss_baibars",
+      "level": 1,
+      "cardId": "B-07",
+      "file": "bosses/boss_baibars_p1.glb",
+      "tris": 1320,
+      "bbox": [
+        0.96,
+        1.02322,
+        0.72637
+      ],
+      "palette": [
+        "#E2B447",
+        "#1C2833"
+      ],
+      "phase": 1
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_baibars_p2.glb",
+      "assetId": "boss_baibars",
+      "level": 2,
+      "cardId": "B-07",
+      "file": "bosses/boss_baibars_p2.glb",
+      "tris": 1470,
+      "bbox": [
+        0.96,
+        0.93524,
+        0.65447
+      ],
+      "palette": [
+        "#E2B447",
+        "#1C2833"
+      ],
+      "phase": 2
+    },
+    {
+      "kind": "boss",
+      "id": "bosses/boss_baibars_p3.glb",
+      "assetId": "boss_baibars",
+      "level": 3,
+      "cardId": "B-07",
+      "file": "bosses/boss_baibars_p3.glb",
+      "tris": 1360,
+      "bbox": [
+        0.96,
+        0.7917,
+        0.63653
+      ],
+      "palette": [
+        "#E2B447",
+        "#1C2833"
+      ],
+      "phase": 3
+    },
+    {
+      "kind": "scene",
+      "id": "scene/ordu_main_camp.glb",
+      "assetId": "ordu_main_camp",
+      "level": 1,
+      "cardId": "C-01",
+      "file": "scene/ordu_main_camp.glb",
+      "tris": 3792,
+      "bbox": [
+        7.12111,
+        3.6,
+        9.25187
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#EFE6D5",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_steppe_scout.glb",
+      "assetId": "enemy_steppe_scout",
+      "level": 1,
+      "cardId": "E-01",
+      "file": "enemies/enemy_steppe_scout.glb",
+      "tris": 566,
+      "bbox": [
+        0.4078,
+        0.5,
+        0.26492
+      ],
+      "palette": [
+        "#2B2118",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_xiliao_foot.glb",
+      "assetId": "enemy_xiliao_foot",
+      "level": 1,
+      "cardId": "E-02",
+      "file": "enemies/enemy_xiliao_foot.glb",
+      "tris": 522,
+      "bbox": [
+        0.42,
+        0.46515,
+        0.26026
+      ],
+      "palette": [
+        "#2B2118",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_xiliao_archer.glb",
+      "assetId": "enemy_xiliao_archer",
+      "level": 1,
+      "cardId": "E-03",
+      "file": "enemies/enemy_xiliao_archer.glb",
+      "tris": 518,
+      "bbox": [
+        0.42,
+        0.49457,
+        0.34702
+      ],
+      "palette": [
+        "#2B2118",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_khwarazm_raider.glb",
+      "assetId": "enemy_khwarazm_raider",
+      "level": 1,
+      "cardId": "E-04",
+      "file": "enemies/enemy_khwarazm_raider.glb",
+      "tris": 730,
+      "bbox": [
+        0.42,
+        0.41698,
+        0.15593
+      ],
+      "palette": [
+        "#B79B6E",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_khwarazm_heavy.glb",
+      "assetId": "enemy_khwarazm_heavy",
+      "level": 1,
+      "cardId": "E-05",
+      "file": "enemies/enemy_khwarazm_heavy.glb",
+      "tris": 794,
+      "bbox": [
+        0.42,
+        0.3946,
+        0.1798
+      ],
+      "palette": [
+        "#3A3D42",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_desert_assassin.glb",
+      "assetId": "enemy_desert_assassin",
+      "level": 1,
+      "cardId": "E-06",
+      "file": "enemies/enemy_desert_assassin.glb",
+      "tris": 578,
+      "bbox": [
+        0.42,
+        0.48481,
+        0.23929
+      ],
+      "palette": [
+        "#2B2118",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_delhi_skirmisher.glb",
+      "assetId": "enemy_delhi_skirmisher",
+      "level": 1,
+      "cardId": "E-07",
+      "file": "enemies/enemy_delhi_skirmisher.glb",
+      "tris": 589,
+      "bbox": [
+        0.42,
+        0.39801,
+        0.21088
+      ],
+      "palette": [
+        "#8A99A8",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_delhi_elephant.glb",
+      "assetId": "enemy_delhi_elephant",
+      "level": 1,
+      "cardId": "E-08",
+      "file": "enemies/enemy_delhi_elephant.glb",
+      "tris": 1258,
+      "bbox": [
+        0.68,
+        0.73107,
+        0.4408
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#8C2D2D",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_arab_levy.glb",
+      "assetId": "enemy_arab_levy",
+      "level": 1,
+      "cardId": "E-09",
+      "file": "enemies/enemy_arab_levy.glb",
+      "tris": 631,
+      "bbox": [
+        0.42,
+        0.47444,
+        0.23417
+      ],
+      "palette": [
+        "#2B2118",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_rum_ghazi.glb",
+      "assetId": "enemy_rum_ghazi",
+      "level": 1,
+      "cardId": "E-10",
+      "file": "enemies/enemy_rum_ghazi.glb",
+      "tris": 748,
+      "bbox": [
+        0.42,
+        0.39496,
+        0.14059
+      ],
+      "palette": [
+        "#3C8C7E",
+        "#6E5A3A"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_abbasid_shield.glb",
+      "assetId": "enemy_abbasid_shield",
+      "level": 1,
+      "cardId": "E-11",
+      "file": "enemies/enemy_abbasid_shield.glb",
+      "tris": 582,
+      "bbox": [
+        0.24646,
+        0.5,
+        0.3126
+      ],
+      "palette": [
+        "#3A3D42",
+        "#A9D2E2"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_crusader_knight.glb",
+      "assetId": "enemy_crusader_knight",
+      "level": 1,
+      "cardId": "E-12",
+      "file": "enemies/enemy_crusader_knight.glb",
+      "tris": 708,
+      "bbox": [
+        0.42,
+        0.40103,
+        0.15593
+      ],
+      "palette": [
+        "#3A3D42",
+        "#8C2D2D"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_wall_catapult.glb",
+      "assetId": "enemy_wall_catapult",
+      "level": 1,
+      "cardId": "E-13",
+      "file": "enemies/enemy_wall_catapult.glb",
+      "tris": 590,
+      "bbox": [
+        0.42,
+        0.4386,
+        0.29562
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_syrian_cleric.glb",
+      "assetId": "enemy_syrian_cleric",
+      "level": 1,
+      "cardId": "E-14",
+      "file": "enemies/enemy_syrian_cleric.glb",
+      "tris": 678,
+      "bbox": [
+        0.27718,
+        0.5,
+        0.207
+      ],
+      "palette": [
+        "#33302E",
+        "#F2C14E",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_rus_axeman.glb",
+      "assetId": "enemy_rus_axeman",
+      "level": 1,
+      "cardId": "E-15",
+      "file": "enemies/enemy_rus_axeman.glb",
+      "tris": 566,
+      "bbox": [
+        0.42,
+        0.44783,
+        0.25057
+      ],
+      "palette": [
+        "#4A4E54",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_rus_druzhina.glb",
+      "assetId": "enemy_rus_druzhina",
+      "level": 1,
+      "cardId": "E-16",
+      "file": "enemies/enemy_rus_druzhina.glb",
+      "tris": 550,
+      "bbox": [
+        0.42,
+        0.44813,
+        0.26485
+      ],
+      "palette": [
+        "#3A3D42",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_polish_lancer.glb",
+      "assetId": "enemy_polish_lancer",
+      "level": 1,
+      "cardId": "E-17",
+      "file": "enemies/enemy_polish_lancer.glb",
+      "tris": 760,
+      "bbox": [
+        0.42,
+        0.48765,
+        0.15593
+      ],
+      "palette": [
+        "#3A3D42",
+        "#D8DEE9"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_hungarian_xbow.glb",
+      "assetId": "enemy_hungarian_xbow",
+      "level": 1,
+      "cardId": "E-18",
+      "file": "enemies/enemy_hungarian_xbow.glb",
+      "tris": 524,
+      "bbox": [
+        0.42,
+        0.40599,
+        0.35991
+      ],
+      "palette": [
+        "#3A3D42",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_lithuanian_wolf.glb",
+      "assetId": "enemy_lithuanian_wolf",
+      "level": 1,
+      "cardId": "E-19",
+      "file": "enemies/enemy_lithuanian_wolf.glb",
+      "tris": 784,
+      "bbox": [
+        0.42,
+        0.3946,
+        0.15593
+      ],
+      "palette": [
+        "#2C3E50",
+        "#A9D2E2"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_teutonic_warden.glb",
+      "assetId": "enemy_teutonic_warden",
+      "level": 1,
+      "cardId": "E-20",
+      "file": "enemies/enemy_teutonic_warden.glb",
+      "tris": 958,
+      "bbox": [
+        0.67565,
+        0.78,
+        0.51122
+      ],
+      "palette": [
+        "#3A3D42",
+        "#6E5A3A",
+        "#8C2D2D",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_kamikaze_samurai.glb",
+      "assetId": "enemy_kamikaze_samurai",
+      "level": 1,
+      "cardId": "E-21",
+      "file": "enemies/enemy_kamikaze_samurai.glb",
+      "tris": 640,
+      "bbox": [
+        0.41647,
+        0.5,
+        0.24679
+      ],
+      "palette": [
+        "#1B3B6F",
+        "#8C2D2D"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_wakou_skiff.glb",
+      "assetId": "enemy_wakou_skiff",
+      "level": 1,
+      "cardId": "E-22",
+      "file": "enemies/enemy_wakou_skiff.glb",
+      "tris": 502,
+      "bbox": [
+        0.42,
+        0.34577,
+        0.23672
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#4A4E54"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_viet_ambusher.glb",
+      "assetId": "enemy_viet_ambusher",
+      "level": 1,
+      "cardId": "E-23",
+      "file": "enemies/enemy_viet_ambusher.glb",
+      "tris": 752,
+      "bbox": [
+        0.42,
+        0.4897,
+        0.30616
+      ],
+      "palette": [
+        "#5A6B4A",
+        "#2B2118"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_java_war_elephant.glb",
+      "assetId": "enemy_java_war_elephant",
+      "level": 1,
+      "cardId": "E-24",
+      "file": "enemies/enemy_java_war_elephant.glb",
+      "tris": 1164,
+      "bbox": [
+        0.68,
+        0.76198,
+        0.4408
+      ],
+      "palette": [
+        "#5A6B4A",
+        "#7E5A3C",
+        "#8C2D2D",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_mamluk_archer.glb",
+      "assetId": "enemy_mamluk_archer",
+      "level": 1,
+      "cardId": "E-25",
+      "file": "enemies/enemy_mamluk_archer.glb",
+      "tris": 738,
+      "bbox": [
+        0.42,
+        0.41698,
+        0.15593
+      ],
+      "palette": [
+        "#6E5A3A",
+        "#B79B6E"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "enemies/enemy_mamluk_lancer.glb",
+      "assetId": "enemy_mamluk_lancer",
+      "level": 1,
+      "cardId": "E-26",
+      "file": "enemies/enemy_mamluk_lancer.glb",
+      "tris": 974,
+      "bbox": [
+        0.68,
+        0.66105,
+        0.46175
+      ],
+      "palette": [
+        "#6E5A3A",
+        "#3A3D42",
+        "#8C2D2D",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_sharpshooter_lv4.glb",
+      "assetId": "kesig_sharpshooter",
+      "level": 4,
+      "cardId": "F-01",
+      "file": "towers/kesig_sharpshooter_lv4.glb",
+      "tris": 878,
+      "bbox": [
+        0.82053,
+        1.18,
+        0.48413
+      ],
+      "palette": [
+        "#33302E",
+        "#C43E2B",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_sharpshooter_lv5.glb",
+      "assetId": "kesig_sharpshooter",
+      "level": 5,
+      "cardId": "F-01",
+      "file": "towers/kesig_sharpshooter_lv5.glb",
+      "tris": 1060,
+      "bbox": [
+        0.76479,
+        1.18,
+        0.43611
+      ],
+      "palette": [
+        "#33302E",
+        "#C43E2B",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_sharpshooter_lv6.glb",
+      "assetId": "kesig_sharpshooter",
+      "level": 6,
+      "cardId": "F-01",
+      "file": "towers/kesig_sharpshooter_lv6.glb",
+      "tris": 1242,
+      "bbox": [
+        0.71897,
+        1.18,
+        0.39665
+      ],
+      "palette": [
+        "#33302E",
+        "#C43E2B",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_mangudai_lv4.glb",
+      "assetId": "kesig_mangudai",
+      "level": 4,
+      "cardId": "F-02",
+      "file": "towers/kesig_mangudai_lv4.glb",
+      "tris": 1090,
+      "bbox": [
+        0.9,
+        0.84815,
+        0.31717
+      ],
+      "palette": [
+        "#33302E",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_mangudai_lv5.glb",
+      "assetId": "kesig_mangudai",
+      "level": 5,
+      "cardId": "F-02",
+      "file": "towers/kesig_mangudai_lv5.glb",
+      "tris": 1152,
+      "bbox": [
+        0.9,
+        0.84815,
+        0.31717
+      ],
+      "palette": [
+        "#33302E",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_mangudai_lv6.glb",
+      "assetId": "kesig_mangudai",
+      "level": 6,
+      "cardId": "F-02",
+      "file": "towers/kesig_mangudai_lv6.glb",
+      "tris": 1286,
+      "bbox": [
+        0.9,
+        0.84815,
+        0.31717
+      ],
+      "palette": [
+        "#33302E",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/trebuchet_counterweight_lv4.glb",
+      "assetId": "trebuchet_counterweight",
+      "level": 4,
+      "cardId": "F-03",
+      "file": "towers/trebuchet_counterweight_lv4.glb",
+      "tris": 888,
+      "bbox": [
+        0.9,
+        0.67191,
+        0.44694
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/trebuchet_counterweight_lv5.glb",
+      "assetId": "trebuchet_counterweight",
+      "level": 5,
+      "cardId": "F-03",
+      "file": "towers/trebuchet_counterweight_lv5.glb",
+      "tris": 954,
+      "bbox": [
+        0.9,
+        0.66732,
+        0.43029
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/trebuchet_counterweight_lv6.glb",
+      "assetId": "trebuchet_counterweight",
+      "level": 6,
+      "cardId": "F-03",
+      "file": "towers/trebuchet_counterweight_lv6.glb",
+      "tris": 1050,
+      "bbox": [
+        0.9,
+        0.66306,
+        0.41484
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/trebuchet_thunderbomb_lv4.glb",
+      "assetId": "trebuchet_thunderbomb",
+      "level": 4,
+      "cardId": "F-04",
+      "file": "towers/trebuchet_thunderbomb_lv4.glb",
+      "tris": 1006,
+      "bbox": [
+        0.9,
+        0.97549,
+        0.63354
+      ],
+      "palette": [
+        "#D4A13B",
+        "#E85D2A",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/trebuchet_thunderbomb_lv5.glb",
+      "assetId": "trebuchet_thunderbomb",
+      "level": 5,
+      "cardId": "F-04",
+      "file": "towers/trebuchet_thunderbomb_lv5.glb",
+      "tris": 1156,
+      "bbox": [
+        0.9,
+        0.97549,
+        0.63354
+      ],
+      "palette": [
+        "#D4A13B",
+        "#E85D2A",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/trebuchet_thunderbomb_lv6.glb",
+      "assetId": "trebuchet_thunderbomb",
+      "level": 6,
+      "cardId": "F-04",
+      "file": "towers/trebuchet_thunderbomb_lv6.glb",
+      "tris": 1306,
+      "bbox": [
+        0.9,
+        0.97549,
+        0.63354
+      ],
+      "palette": [
+        "#D4A13B",
+        "#E85D2A",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_yam_station_lv4.glb",
+      "assetId": "ordu_yam_station",
+      "level": 4,
+      "cardId": "F-05",
+      "file": "towers/ordu_yam_station_lv4.glb",
+      "tris": 996,
+      "bbox": [
+        0.58266,
+        0.70419,
+        0.9
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_yam_station_lv5.glb",
+      "assetId": "ordu_yam_station",
+      "level": 5,
+      "cardId": "F-05",
+      "file": "towers/ordu_yam_station_lv5.glb",
+      "tris": 1071,
+      "bbox": [
+        0.58266,
+        0.70419,
+        0.9
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_yam_station_lv6.glb",
+      "assetId": "ordu_yam_station",
+      "level": 6,
+      "cardId": "F-05",
+      "file": "towers/ordu_yam_station_lv6.glb",
+      "tris": 1146,
+      "bbox": [
+        0.58266,
+        0.70419,
+        0.9
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_pasture_lv4.glb",
+      "assetId": "ordu_pasture",
+      "level": 4,
+      "cardId": "F-06",
+      "file": "towers/ordu_pasture_lv4.glb",
+      "tris": 1202,
+      "bbox": [
+        0.70231,
+        0.45119,
+        0.9
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#E0E5EB"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_pasture_lv5.glb",
+      "assetId": "ordu_pasture",
+      "level": 5,
+      "cardId": "F-06",
+      "file": "towers/ordu_pasture_lv5.glb",
+      "tris": 1346,
+      "bbox": [
+        0.69994,
+        0.62964,
+        0.9
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#E0E5EB"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_pasture_lv6.glb",
+      "assetId": "ordu_pasture",
+      "level": 6,
+      "cardId": "F-06",
+      "file": "towers/ordu_pasture_lv6.glb",
+      "tris": 1448,
+      "bbox": [
+        0.69994,
+        0.67712,
+        0.9
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#E0E5EB"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_composite_cav_lv4.glb",
+      "assetId": "chagatai_composite_cav",
+      "level": 4,
+      "cardId": "F-07",
+      "file": "towers/chagatai_composite_cav_lv4.glb",
+      "tris": 1094,
+      "bbox": [
+        0.9,
+        0.93985,
+        0.33413
+      ],
+      "palette": [
+        "#D4A13B",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_composite_cav_lv5.glb",
+      "assetId": "chagatai_composite_cav",
+      "level": 5,
+      "cardId": "F-07",
+      "file": "towers/chagatai_composite_cav_lv5.glb",
+      "tris": 1162,
+      "bbox": [
+        0.9,
+        0.93985,
+        0.33413
+      ],
+      "palette": [
+        "#D4A13B",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_composite_cav_lv6.glb",
+      "assetId": "chagatai_composite_cav",
+      "level": 6,
+      "cardId": "F-07",
+      "file": "towers/chagatai_composite_cav_lv6.glb",
+      "tris": 1302,
+      "bbox": [
+        0.9,
+        0.93985,
+        0.33413
+      ],
+      "palette": [
+        "#D4A13B",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_javelin_lv4.glb",
+      "assetId": "chagatai_javelin",
+      "level": 4,
+      "cardId": "F-08",
+      "file": "towers/chagatai_javelin_lv4.glb",
+      "tris": 1038,
+      "bbox": [
+        0.9,
+        0.93985,
+        0.33413
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#C9182B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_javelin_lv5.glb",
+      "assetId": "chagatai_javelin",
+      "level": 5,
+      "cardId": "F-08",
+      "file": "towers/chagatai_javelin_lv5.glb",
+      "tris": 1106,
+      "bbox": [
+        0.9,
+        0.93985,
+        0.33413
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#C9182B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_javelin_lv6.glb",
+      "assetId": "chagatai_javelin",
+      "level": 6,
+      "cardId": "F-08",
+      "file": "towers/chagatai_javelin_lv6.glb",
+      "tris": 1246,
+      "bbox": [
+        0.9,
+        0.93985,
+        0.33413
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#C9182B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_fireox_lv4.glb",
+      "assetId": "chagatai_fireox",
+      "level": 4,
+      "cardId": "F-09",
+      "file": "towers/chagatai_fireox_lv4.glb",
+      "tris": 1060,
+      "bbox": [
+        0.9,
+        0.53587,
+        0.44094
+      ],
+      "palette": [
+        "#D4A13B",
+        "#F77F00",
+        "#8C2D2D"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_fireox_lv5.glb",
+      "assetId": "chagatai_fireox",
+      "level": 5,
+      "cardId": "F-09",
+      "file": "towers/chagatai_fireox_lv5.glb",
+      "tris": 1140,
+      "bbox": [
+        0.9,
+        0.53587,
+        0.44094
+      ],
+      "palette": [
+        "#D4A13B",
+        "#F77F00",
+        "#8C2D2D"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_fireox_lv6.glb",
+      "assetId": "chagatai_fireox",
+      "level": 6,
+      "cardId": "F-09",
+      "file": "towers/chagatai_fireox_lv6.glb",
+      "tris": 1220,
+      "bbox": [
+        0.9,
+        0.53561,
+        0.44072
+      ],
+      "palette": [
+        "#D4A13B",
+        "#F77F00",
+        "#8C2D2D"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_mahout_lv4.glb",
+      "assetId": "chagatai_mahout",
+      "level": 4,
+      "cardId": "F-10",
+      "file": "towers/chagatai_mahout_lv4.glb",
+      "tris": 1258,
+      "bbox": [
+        0.9,
+        0.92286,
+        0.5165
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_mahout_lv5.glb",
+      "assetId": "chagatai_mahout",
+      "level": 5,
+      "cardId": "F-10",
+      "file": "towers/chagatai_mahout_lv5.glb",
+      "tris": 1302,
+      "bbox": [
+        0.9,
+        0.9518,
+        0.5556
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_mahout_lv6.glb",
+      "assetId": "chagatai_mahout",
+      "level": 6,
+      "cardId": "F-10",
+      "file": "towers/chagatai_mahout_lv6.glb",
+      "tris": 1346,
+      "bbox": [
+        0.9,
+        0.96503,
+        0.58516
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_naphtha_lv4.glb",
+      "assetId": "ilkhan_naphtha",
+      "level": 4,
+      "cardId": "F-11",
+      "file": "towers/ilkhan_naphtha_lv4.glb",
+      "tris": 792,
+      "bbox": [
+        0.9,
+        0.62483,
+        0.37069
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#FF9F1C",
+        "#D4A13B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_naphtha_lv5.glb",
+      "assetId": "ilkhan_naphtha",
+      "level": 5,
+      "cardId": "F-11",
+      "file": "towers/ilkhan_naphtha_lv5.glb",
+      "tris": 908,
+      "bbox": [
+        0.9,
+        0.60312,
+        0.35781
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#FF9F1C",
+        "#D4A13B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_naphtha_lv6.glb",
+      "assetId": "ilkhan_naphtha",
+      "level": 6,
+      "cardId": "F-11",
+      "file": "towers/ilkhan_naphtha_lv6.glb",
+      "tris": 1024,
+      "bbox": [
+        0.9,
+        0.58291,
+        0.34582
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#FF9F1C",
+        "#D4A13B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_poison_mist_lv4.glb",
+      "assetId": "ilkhan_poison_mist",
+      "level": 4,
+      "cardId": "F-12",
+      "file": "towers/ilkhan_poison_mist_lv4.glb",
+      "tris": 954,
+      "bbox": [
+        0.85545,
+        1.18,
+        0.77096
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#7BC950",
+        "#9B72CF"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_poison_mist_lv5.glb",
+      "assetId": "ilkhan_poison_mist",
+      "level": 5,
+      "cardId": "F-12",
+      "file": "towers/ilkhan_poison_mist_lv5.glb",
+      "tris": 1146,
+      "bbox": [
+        0.81347,
+        1.18,
+        0.73313
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#7BC950",
+        "#9B72CF"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_poison_mist_lv6.glb",
+      "assetId": "ilkhan_poison_mist",
+      "level": 6,
+      "cardId": "F-12",
+      "file": "towers/ilkhan_poison_mist_lv6.glb",
+      "tris": 1338,
+      "bbox": [
+        0.77541,
+        1.18,
+        0.69883
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#7BC950",
+        "#9B72CF"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_observatory_lv4.glb",
+      "assetId": "ilkhan_observatory",
+      "level": 4,
+      "cardId": "F-13",
+      "file": "towers/ilkhan_observatory_lv4.glb",
+      "tris": 888,
+      "bbox": [
+        0.77698,
+        1.18,
+        0.55636
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#D4A13B",
+        "#A9D2E2"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_observatory_lv5.glb",
+      "assetId": "ilkhan_observatory",
+      "level": 5,
+      "cardId": "F-13",
+      "file": "towers/ilkhan_observatory_lv5.glb",
+      "tris": 962,
+      "bbox": [
+        0.77403,
+        1.18,
+        0.55425
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#D4A13B",
+        "#A9D2E2"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_observatory_lv6.glb",
+      "assetId": "ilkhan_observatory",
+      "level": 6,
+      "cardId": "F-13",
+      "file": "towers/ilkhan_observatory_lv6.glb",
+      "tris": 1036,
+      "bbox": [
+        0.77172,
+        1.18,
+        0.55259
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#D4A13B",
+        "#A9D2E2"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_battering_ram_lv4.glb",
+      "assetId": "ilkhan_battering_ram",
+      "level": 4,
+      "cardId": "F-14",
+      "file": "towers/ilkhan_battering_ram_lv4.glb",
+      "tris": 980,
+      "bbox": [
+        0.9,
+        0.77418,
+        0.46741
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#8A99A8",
+        "#1F7A8C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_battering_ram_lv5.glb",
+      "assetId": "ilkhan_battering_ram",
+      "level": 5,
+      "cardId": "F-14",
+      "file": "towers/ilkhan_battering_ram_lv5.glb",
+      "tris": 1032,
+      "bbox": [
+        0.9,
+        0.77418,
+        0.46741
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#8A99A8",
+        "#1F7A8C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_battering_ram_lv6.glb",
+      "assetId": "ilkhan_battering_ram",
+      "level": 6,
+      "cardId": "F-14",
+      "file": "towers/ilkhan_battering_ram_lv6.glb",
+      "tris": 1084,
+      "bbox": [
+        0.9,
+        0.77418,
+        0.46741
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#8A99A8",
+        "#1F7A8C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_heavy_lancer_lv4.glb",
+      "assetId": "gh_heavy_lancer",
+      "level": 4,
+      "cardId": "F-15",
+      "file": "towers/gh_heavy_lancer_lv4.glb",
+      "tris": 1126,
+      "bbox": [
+        0.9,
+        0.61446,
+        0.27541
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#E0E5EB"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_heavy_lancer_lv5.glb",
+      "assetId": "gh_heavy_lancer",
+      "level": 5,
+      "cardId": "F-15",
+      "file": "towers/gh_heavy_lancer_lv5.glb",
+      "tris": 1178,
+      "bbox": [
+        0.9,
+        0.61446,
+        0.27541
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#E0E5EB"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_heavy_lancer_lv6.glb",
+      "assetId": "gh_heavy_lancer",
+      "level": 6,
+      "cardId": "F-15",
+      "file": "towers/gh_heavy_lancer_lv6.glb",
+      "tris": 1230,
+      "bbox": [
+        0.9,
+        0.61446,
+        0.27541
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#E0E5EB"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_rus_infantry_lv4.glb",
+      "assetId": "gh_rus_infantry",
+      "level": 4,
+      "cardId": "F-16",
+      "file": "towers/gh_rus_infantry_lv4.glb",
+      "tris": 1054,
+      "bbox": [
+        0.9,
+        1.00075,
+        0.46326
+      ],
+      "palette": [
+        "#8A99A8",
+        "#7E5A3C",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_rus_infantry_lv5.glb",
+      "assetId": "gh_rus_infantry",
+      "level": 5,
+      "cardId": "F-16",
+      "file": "towers/gh_rus_infantry_lv5.glb",
+      "tris": 1082,
+      "bbox": [
+        0.9,
+        1.08168,
+        0.46326
+      ],
+      "palette": [
+        "#8A99A8",
+        "#7E5A3C",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_rus_infantry_lv6.glb",
+      "assetId": "gh_rus_infantry",
+      "level": 6,
+      "cardId": "F-16",
+      "file": "towers/gh_rus_infantry_lv6.glb",
+      "tris": 1158,
+      "bbox": [
+        0.9,
+        1.16262,
+        0.48375
+      ],
+      "palette": [
+        "#8A99A8",
+        "#7E5A3C",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_darughachi_lv4.glb",
+      "assetId": "gh_darughachi",
+      "level": 4,
+      "cardId": "F-17",
+      "file": "towers/gh_darughachi_lv4.glb",
+      "tris": 782,
+      "bbox": [
+        0.7046,
+        1.03884,
+        0.9
+      ],
+      "palette": [
+        "#8A99A8",
+        "#F2C14E",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_darughachi_lv5.glb",
+      "assetId": "gh_darughachi",
+      "level": 5,
+      "cardId": "F-17",
+      "file": "towers/gh_darughachi_lv5.glb",
+      "tris": 828,
+      "bbox": [
+        0.7046,
+        1.03884,
+        0.9
+      ],
+      "palette": [
+        "#8A99A8",
+        "#F2C14E",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_darughachi_lv6.glb",
+      "assetId": "gh_darughachi",
+      "level": 6,
+      "cardId": "F-17",
+      "file": "towers/gh_darughachi_lv6.glb",
+      "tris": 874,
+      "bbox": [
+        0.7046,
+        1.03884,
+        0.9
+      ],
+      "palette": [
+        "#8A99A8",
+        "#F2C14E",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_shaman_altar_lv4.glb",
+      "assetId": "gh_shaman_altar",
+      "level": 4,
+      "cardId": "F-18",
+      "file": "towers/gh_shaman_altar_lv4.glb",
+      "tris": 1004,
+      "bbox": [
+        0.57631,
+        0.78799,
+        0.9
+      ],
+      "palette": [
+        "#8A99A8",
+        "#9B72CF",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_shaman_altar_lv5.glb",
+      "assetId": "gh_shaman_altar",
+      "level": 5,
+      "cardId": "F-18",
+      "file": "towers/gh_shaman_altar_lv5.glb",
+      "tris": 1052,
+      "bbox": [
+        0.57631,
+        0.78799,
+        0.9
+      ],
+      "palette": [
+        "#8A99A8",
+        "#9B72CF",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/gh_shaman_altar_lv6.glb",
+      "assetId": "gh_shaman_altar",
+      "level": 6,
+      "cardId": "F-18",
+      "file": "towers/gh_shaman_altar_lv6.glb",
+      "tris": 1100,
+      "bbox": [
+        0.57631,
+        0.78799,
+        0.9
+      ],
+      "palette": [
+        "#8A99A8",
+        "#9B72CF",
+        "#7E5A3C"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_genghis_piece.glb",
+      "assetId": "hero_genghis",
+      "level": 1,
+      "cardId": "H-01",
+      "file": "heroes/hero_genghis_piece.glb",
+      "tris": 742,
+      "bbox": [
+        0.4,
+        0.38824,
+        0.16846
+      ],
+      "palette": [
+        "#33302E",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_subutai_piece.glb",
+      "assetId": "hero_subutai",
+      "level": 1,
+      "cardId": "H-02",
+      "file": "heroes/hero_subutai_piece.glb",
+      "tris": 782,
+      "bbox": [
+        0.4,
+        0.3965,
+        0.1324
+      ],
+      "palette": [
+        "#2C3E50",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_hulagu_piece.glb",
+      "assetId": "hero_hulagu",
+      "level": 1,
+      "cardId": "H-03",
+      "file": "heroes/hero_hulagu_piece.glb",
+      "tris": 778,
+      "bbox": [
+        0.4,
+        0.4543,
+        0.21404
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#FF9F1C"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_kublai_piece.glb",
+      "assetId": "hero_kublai",
+      "level": 1,
+      "cardId": "H-04",
+      "file": "heroes/hero_kublai_piece.glb",
+      "tris": 750,
+      "bbox": [
+        0.4,
+        0.40945,
+        0.20687
+      ],
+      "palette": [
+        "#EFE6D5",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_batu_piece.glb",
+      "assetId": "hero_batu",
+      "level": 1,
+      "cardId": "H-05",
+      "file": "heroes/hero_batu_piece.glb",
+      "tris": 774,
+      "bbox": [
+        0.4,
+        0.39109,
+        0.20806
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_chagatai_piece.glb",
+      "assetId": "hero_chagatai",
+      "level": 1,
+      "cardId": "H-06",
+      "file": "heroes/hero_chagatai_piece.glb",
+      "tris": 694,
+      "bbox": [
+        0.4,
+        0.47322,
+        0.23909
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_tolui_piece.glb",
+      "assetId": "hero_tolui",
+      "level": 1,
+      "cardId": "H-07",
+      "file": "heroes/hero_tolui_piece.glb",
+      "tris": 678,
+      "bbox": [
+        0.4,
+        0.34995,
+        0.145
+      ],
+      "palette": [
+        "#8C2D2D",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_guokan_piece.glb",
+      "assetId": "hero_guokan",
+      "level": 1,
+      "cardId": "H-08",
+      "file": "heroes/hero_guokan_piece.glb",
+      "tris": 754,
+      "bbox": [
+        0.4,
+        0.5347,
+        0.27569
+      ],
+      "palette": [
+        "#4A4E54",
+        "#E85D2A"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_jebe_piece.glb",
+      "assetId": "hero_jebe",
+      "level": 1,
+      "cardId": "H-09",
+      "file": "heroes/hero_jebe_piece.glb",
+      "tris": 764,
+      "bbox": [
+        0.4,
+        0.42322,
+        0.21658
+      ],
+      "palette": [
+        "#3B4D3B",
+        "#FFD166"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_jelme_piece.glb",
+      "assetId": "hero_jelme",
+      "level": 1,
+      "cardId": "H-10",
+      "file": "heroes/hero_jelme_piece.glb",
+      "tris": 742,
+      "bbox": [
+        0.4,
+        0.45421,
+        0.22419
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_muqali_piece.glb",
+      "assetId": "hero_muqali",
+      "level": 1,
+      "cardId": "H-11",
+      "file": "heroes/hero_muqali_piece.glb",
+      "tris": 704,
+      "bbox": [
+        0.39781,
+        0.56,
+        0.24282
+      ],
+      "palette": [
+        "#6E5A3A",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_uriyangkhadai_piece.glb",
+      "assetId": "hero_uriyangkhadai",
+      "level": 1,
+      "cardId": "H-12",
+      "file": "heroes/hero_uriyangkhadai_piece.glb",
+      "tris": 782,
+      "bbox": [
+        0.4,
+        0.47322,
+        0.24678
+      ],
+      "palette": [
+        "#4D6B53",
+        "#FF9F1C"
+      ]
+    },
+    {
+      "kind": "hero",
+      "id": "heroes/hero_rum_sultan_piece.glb",
+      "assetId": "hero_rum_sultan",
+      "level": 1,
+      "cardId": "H-13",
+      "file": "heroes/hero_rum_sultan_piece.glb",
+      "tris": 786,
+      "bbox": [
+        0.4,
+        0.48965,
+        0.25197
+      ],
+      "palette": [
+        "#3C8C7E",
+        "#EFE6D5"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/beacon_tower_lv1.glb",
+      "assetId": "beacon_tower",
+      "level": 1,
+      "cardId": "S-01",
+      "file": "towers/beacon_tower_lv1.glb",
+      "tris": 686,
+      "bbox": [
+        0.54955,
+        0.8155,
+        0.78
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#D94E2A",
+        "#FFD166"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/beacon_tower_lv2.glb",
+      "assetId": "beacon_tower",
+      "level": 2,
+      "cardId": "S-01",
+      "file": "towers/beacon_tower_lv2.glb",
+      "tris": 772,
+      "bbox": [
+        0.31609,
+        0.95,
+        0.44679
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#D94E2A",
+        "#FFD166"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/rum_vassal_camp_lv1.glb",
+      "assetId": "rum_vassal_camp",
+      "level": 1,
+      "cardId": "S-02",
+      "file": "towers/rum_vassal_camp_lv1.glb",
+      "tris": 702,
+      "bbox": [
+        0.77821,
+        0.84286,
+        0.78
+      ],
+      "palette": [
+        "#3C8C7E",
+        "#EFE6D5",
+        "#F77F00"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/rum_vassal_camp_lv2.glb",
+      "assetId": "rum_vassal_camp",
+      "level": 2,
+      "cardId": "S-02",
+      "file": "towers/rum_vassal_camp_lv2.glb",
+      "tris": 750,
+      "bbox": [
+        0.75644,
+        0.81927,
+        0.78
+      ],
+      "palette": [
+        "#3C8C7E",
+        "#EFE6D5",
+        "#F77F00"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/rum_vassal_camp_lv3.glb",
+      "assetId": "rum_vassal_camp",
+      "level": 3,
+      "cardId": "S-02",
+      "file": "towers/rum_vassal_camp_lv3.glb",
+      "tris": 790,
+      "bbox": [
+        0.71198,
+        0.78316,
+        0.78
+      ],
+      "palette": [
+        "#3C8C7E",
+        "#EFE6D5",
+        "#F77F00"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_archer_lv1.glb",
+      "assetId": "kesig_archer",
+      "level": 1,
+      "cardId": "T-01",
+      "file": "towers/kesig_archer_lv1.glb",
+      "tris": 656,
+      "bbox": [
+        0.72181,
+        0.95,
+        0.5578
+      ],
+      "palette": [
+        "#33302E",
+        "#C43E2B",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_archer_lv2.glb",
+      "assetId": "kesig_archer",
+      "level": 2,
+      "cardId": "T-01",
+      "file": "towers/kesig_archer_lv2.glb",
+      "tris": 718,
+      "bbox": [
+        0.64366,
+        0.95,
+        0.49784
+      ],
+      "palette": [
+        "#33302E",
+        "#C43E2B",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/kesig_archer_lv3.glb",
+      "assetId": "kesig_archer",
+      "level": 3,
+      "cardId": "T-01",
+      "file": "towers/kesig_archer_lv3.glb",
+      "tris": 780,
+      "bbox": [
+        0.58039,
+        0.95,
+        0.4491
+      ],
+      "palette": [
+        "#33302E",
+        "#C43E2B",
+        "#F2C14E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/siege_trebuchet_lv1.glb",
+      "assetId": "siege_trebuchet",
+      "level": 1,
+      "cardId": "T-02",
+      "file": "towers/siege_trebuchet_lv1.glb",
+      "tris": 668,
+      "bbox": [
+        0.78,
+        0.59224,
+        0.42335
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118",
+        "#C43E2B",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/siege_trebuchet_lv2.glb",
+      "assetId": "siege_trebuchet",
+      "level": 2,
+      "cardId": "T-02",
+      "file": "towers/siege_trebuchet_lv2.glb",
+      "tris": 710,
+      "bbox": [
+        0.78,
+        0.58751,
+        0.40617
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118",
+        "#C43E2B",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/siege_trebuchet_lv3.glb",
+      "assetId": "siege_trebuchet",
+      "level": 3,
+      "cardId": "T-02",
+      "file": "towers/siege_trebuchet_lv3.glb",
+      "tris": 782,
+      "bbox": [
+        0.78,
+        0.58314,
+        0.39033
+      ],
+      "palette": [
+        "#7E5A3C",
+        "#2B2118",
+        "#C43E2B",
+        "#8A99A8"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_pavilion_lv1.glb",
+      "assetId": "ordu_pavilion",
+      "level": 1,
+      "cardId": "T-03",
+      "file": "towers/ordu_pavilion_lv1.glb",
+      "tris": 550,
+      "bbox": [
+        0.78,
+        0.54758,
+        0.63775
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_pavilion_lv2.glb",
+      "assetId": "ordu_pavilion",
+      "level": 2,
+      "cardId": "T-03",
+      "file": "towers/ordu_pavilion_lv2.glb",
+      "tris": 622,
+      "bbox": [
+        0.78,
+        0.54758,
+        0.63775
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ordu_pavilion_lv3.glb",
+      "assetId": "ordu_pavilion",
+      "level": 3,
+      "cardId": "T-03",
+      "file": "towers/ordu_pavilion_lv3.glb",
+      "tris": 694,
+      "bbox": [
+        0.78,
+        0.54758,
+        0.63775
+      ],
+      "palette": [
+        "#E4D2AD",
+        "#F2C14E",
+        "#C43E2B"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_rider_lv1.glb",
+      "assetId": "chagatai_rider",
+      "level": 1,
+      "cardId": "T-04",
+      "file": "towers/chagatai_rider_lv1.glb",
+      "tris": 733,
+      "bbox": [
+        0.78,
+        0.77439,
+        0.26857
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_rider_lv2.glb",
+      "assetId": "chagatai_rider",
+      "level": 2,
+      "cardId": "T-04",
+      "file": "towers/chagatai_rider_lv2.glb",
+      "tris": 760,
+      "bbox": [
+        0.78,
+        0.77439,
+        0.26857
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_rider_lv3.glb",
+      "assetId": "chagatai_rider",
+      "level": 3,
+      "cardId": "T-04",
+      "file": "towers/chagatai_rider_lv3.glb",
+      "tris": 785,
+      "bbox": [
+        0.78,
+        0.77439,
+        0.26857
+      ],
+      "palette": [
+        "#D4A13B",
+        "#2D8A6E",
+        "#6EE7B7"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_antibeast_lv1.glb",
+      "assetId": "chagatai_antibeast",
+      "level": 1,
+      "cardId": "T-05",
+      "file": "towers/chagatai_antibeast_lv1.glb",
+      "tris": 700,
+      "bbox": [
+        0.78,
+        0.43765,
+        0.38215
+      ],
+      "palette": [
+        "#D4A13B",
+        "#F77F00",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_antibeast_lv2.glb",
+      "assetId": "chagatai_antibeast",
+      "level": 2,
+      "cardId": "T-05",
+      "file": "towers/chagatai_antibeast_lv2.glb",
+      "tris": 748,
+      "bbox": [
+        0.78,
+        0.43765,
+        0.38215
+      ],
+      "palette": [
+        "#D4A13B",
+        "#F77F00",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/chagatai_antibeast_lv3.glb",
+      "assetId": "chagatai_antibeast",
+      "level": 3,
+      "cardId": "T-05",
+      "file": "towers/chagatai_antibeast_lv3.glb",
+      "tris": 796,
+      "bbox": [
+        0.78,
+        0.43743,
+        0.38196
+      ],
+      "palette": [
+        "#D4A13B",
+        "#F77F00",
+        "#2D8A6E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_alchemy_lv1.glb",
+      "assetId": "ilkhan_alchemy",
+      "level": 1,
+      "cardId": "T-06",
+      "file": "towers/ilkhan_alchemy_lv1.glb",
+      "tris": 620,
+      "bbox": [
+        0.78,
+        0.79312,
+        0.50532
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#E85D2A",
+        "#FF9F1C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_alchemy_lv2.glb",
+      "assetId": "ilkhan_alchemy",
+      "level": 2,
+      "cardId": "T-06",
+      "file": "towers/ilkhan_alchemy_lv2.glb",
+      "tris": 684,
+      "bbox": [
+        0.78,
+        0.79796,
+        0.50532
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#E85D2A",
+        "#FF9F1C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_alchemy_lv3.glb",
+      "assetId": "ilkhan_alchemy",
+      "level": 3,
+      "cardId": "T-06",
+      "file": "towers/ilkhan_alchemy_lv3.glb",
+      "tris": 748,
+      "bbox": [
+        0.78,
+        0.8028,
+        0.50535
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#E85D2A",
+        "#FF9F1C"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_abbasid_lv1.glb",
+      "assetId": "ilkhan_abbasid",
+      "level": 1,
+      "cardId": "T-07",
+      "file": "towers/ilkhan_abbasid_lv1.glb",
+      "tris": 506,
+      "bbox": [
+        0.59977,
+        0.95,
+        0.57735
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#F2C14E",
+        "#E85D2A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_abbasid_lv2.glb",
+      "assetId": "ilkhan_abbasid",
+      "level": 2,
+      "cardId": "T-07",
+      "file": "towers/ilkhan_abbasid_lv2.glb",
+      "tris": 618,
+      "bbox": [
+        0.59713,
+        0.95,
+        0.57481
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#F2C14E",
+        "#E85D2A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/ilkhan_abbasid_lv3.glb",
+      "assetId": "ilkhan_abbasid",
+      "level": 3,
+      "cardId": "T-07",
+      "file": "towers/ilkhan_abbasid_lv3.glb",
+      "tris": 730,
+      "bbox": [
+        0.59581,
+        0.95,
+        0.57354
+      ],
+      "palette": [
+        "#1F7A8C",
+        "#F2C14E",
+        "#E85D2A"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/goldenhorde_barracks_lv1.glb",
+      "assetId": "goldenhorde_barracks",
+      "level": 1,
+      "cardId": "T-08",
+      "file": "towers/goldenhorde_barracks_lv1.glb",
+      "tris": 606,
+      "bbox": [
+        0.77821,
+        0.78236,
+        0.78
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/goldenhorde_barracks_lv2.glb",
+      "assetId": "goldenhorde_barracks",
+      "level": 2,
+      "cardId": "T-08",
+      "file": "towers/goldenhorde_barracks_lv2.glb",
+      "tris": 750,
+      "bbox": [
+        0.77821,
+        0.78236,
+        0.78
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/goldenhorde_barracks_lv3.glb",
+      "assetId": "goldenhorde_barracks",
+      "level": 3,
+      "cardId": "T-08",
+      "file": "towers/goldenhorde_barracks_lv3.glb",
+      "tris": 778,
+      "bbox": [
+        0.76626,
+        0.78236,
+        0.78
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#33302E"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/goldenhorde_court_lv1.glb",
+      "assetId": "goldenhorde_court",
+      "level": 1,
+      "cardId": "T-09",
+      "file": "towers/goldenhorde_court_lv1.glb",
+      "tris": 524,
+      "bbox": [
+        0.78,
+        0.82032,
+        0.72276
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#9B72CF"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/goldenhorde_court_lv2.glb",
+      "assetId": "goldenhorde_court",
+      "level": 2,
+      "cardId": "T-09",
+      "file": "towers/goldenhorde_court_lv2.glb",
+      "tris": 620,
+      "bbox": [
+        0.78,
+        0.88089,
+        0.72276
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#9B72CF"
+      ]
+    },
+    {
+      "kind": "tower",
+      "id": "towers/goldenhorde_court_lv3.glb",
+      "assetId": "goldenhorde_court",
+      "level": 3,
+      "cardId": "T-09",
+      "file": "towers/goldenhorde_court_lv3.glb",
+      "tris": 716,
+      "bbox": [
+        0.78,
+        0.94147,
+        0.72276
+      ],
+      "palette": [
+        "#8A99A8",
+        "#30527A",
+        "#9B72CF"
+      ]
+    }
+  ],
+  "aliases": {
+    "boss_viet_java": [
+      "boss_viet_java_tran",
+      "boss_viet_java_raden"
+    ]
+  }
+}

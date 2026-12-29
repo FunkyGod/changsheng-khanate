@@ -1,0 +1,1837 @@
+{
+  "before": {
+    "count": 143,
+    "bytes": 7694404,
+    "tris": 107152,
+    "peakTris": 3182
+  },
+  "after": {
+    "count": 143,
+    "bytes": 9912700,
+    "tris": 135079,
+    "peakTris": 3792
+  },
+  "changed": 143,
+  "totalBytes": 9975825,
+  "manifestSha256": "8b34cb67968b904db2e49a7a64c118a7e418c89f1a7c54787eb9a2be9c706b7b",
+  "glbListSha256": "ffaade4afe3b47a40a0c23eb29202f9125aa172a723c6ad65e828b5423a0431a",
+  "maxSwatchDelta": 0,
+  "categories": {
+    "T": {
+      "before": {
+        "count": 27,
+        "bytes": 1140004,
+        "tris": 16564,
+        "peakTris": 772
+      },
+      "after": {
+        "count": 27,
+        "bytes": 1307704,
+        "tris": 18602,
+        "peakTris": 796
+      }
+    },
+    "F": {
+      "before": {
+        "count": 54,
+        "bytes": 2902444,
+        "tris": 42366,
+        "peakTris": 1226
+      },
+      "after": {
+        "count": 54,
+        "bytes": 4165652,
+        "tris": 59163,
+        "peakTris": 1448
+      }
+    },
+    "S": {
+      "before": {
+        "count": 5,
+        "bytes": 202692,
+        "tris": 2942,
+        "peakTris": 770
+      },
+      "after": {
+        "count": 5,
+        "bytes": 259232,
+        "tris": 3700,
+        "peakTris": 790
+      }
+    },
+    "H": {
+      "before": {
+        "count": 13,
+        "bytes": 963912,
+        "tris": 8722,
+        "peakTris": 794
+      },
+      "after": {
+        "count": 13,
+        "bytes": 1118148,
+        "tris": 9730,
+        "peakTris": 786
+      }
+    },
+    "E": {
+      "before": {
+        "count": 26,
+        "bytes": 1119928,
+        "tris": 16346,
+        "peakTris": 1194
+      },
+      "after": {
+        "count": 26,
+        "bytes": 1279700,
+        "tris": 18404,
+        "peakTris": 1258
+      }
+    },
+    "B": {
+      "before": {
+        "count": 17,
+        "bytes": 1154048,
+        "tris": 17030,
+        "peakTris": 1320
+      },
+      "after": {
+        "count": 17,
+        "bytes": 1525072,
+        "tris": 21688,
+        "peakTris": 1470
+      }
+    },
+    "C": {
+      "before": {
+        "count": 1,
+        "bytes": 211376,
+        "tris": 3182,
+        "peakTris": 3182
+      },
+      "after": {
+        "count": 1,
+        "bytes": 257192,
+        "tris": 3792,
+        "peakTris": 3792
+      }
+    }
+  },
+  "entries": [
+    {
+      "file": "bosses/boss_jalal_p1.glb",
+      "cardId": "B-01",
+      "previous": {
+        "bytes": 64748,
+        "tris": 936,
+        "sha256": "02024e9ae44c15a04bc8fe5d8ded8199ad998f8c09e0980de8fc3a71faaa044c"
+      },
+      "bytes": 85536,
+      "tris": 1188,
+      "sha256": "fb1b313d235dbf93288d13a0877fd5890c6aafcd9c9f8ff0b1c4faa78694f92d"
+    },
+    {
+      "file": "bosses/boss_jalal_p2.glb",
+      "cardId": "B-01",
+      "previous": {
+        "bytes": 72740,
+        "tris": 1052,
+        "sha256": "e946599fa1bd79b05ffca665422d708b96254e5c238b1d4d6bad527c811157d3"
+      },
+      "bytes": 94560,
+      "tris": 1304,
+      "sha256": "54fc01f7f38fcb0597d94573e2116aa2c2de85b82b964204460143bfbdecefad"
+    },
+    {
+      "file": "bosses/boss_bahadur_p1.glb",
+      "cardId": "B-02",
+      "previous": {
+        "bytes": 81132,
+        "tris": 1234,
+        "sha256": "f3e327219a4a6bafd637132558e45855767efa716232de81f23a7c0a3b49c156"
+      },
+      "bytes": 88360,
+      "tris": 1286,
+      "sha256": "093ef2708ecd4b6f6f98d9f2747f6af37d6ff010e2d49a83e46c9cdbec9f0879"
+    },
+    {
+      "file": "bosses/boss_bahadur_p2.glb",
+      "cardId": "B-02",
+      "previous": {
+        "bytes": 86960,
+        "tris": 1320,
+        "sha256": "f84e5a4e01506d4e1a7e676508cb5b773c59b61f8b0cdc55955cfd10681e909c"
+      },
+      "bytes": 94188,
+      "tris": 1372,
+      "sha256": "d2986f36798acf42c7f117d0d48a0e888fcffb0a472347f9c067207eea3d30c3"
+    },
+    {
+      "file": "bosses/boss_baghdad_p1.glb",
+      "cardId": "B-03",
+      "previous": {
+        "bytes": 57820,
+        "tris": 826,
+        "sha256": "47f56347a23909600f4704b195f2de61c9cfe854def4cb8cadec2e54c9b255cb"
+      },
+      "bytes": 90632,
+      "tris": 1270,
+      "sha256": "eb925b9f7d61e842fa309b0674446227592ce9c0a0bd125651efd2ccebf95b9e"
+    },
+    {
+      "file": "bosses/boss_baghdad_p2.glb",
+      "cardId": "B-03",
+      "previous": {
+        "bytes": 58744,
+        "tris": 852,
+        "sha256": "ab0705b2e3bf7d45ba7a188cca075359e49896ebe17c3574331c23864e4fb9ea"
+      },
+      "bytes": 102332,
+      "tris": 1470,
+      "sha256": "2de6772665ada57b11f8f7943b4264bb635a22a90fe0b7ab17b7e76a0a9b7eb8"
+    },
+    {
+      "file": "bosses/boss_bela_p1.glb",
+      "cardId": "B-04",
+      "previous": {
+        "bytes": 45552,
+        "tris": 660,
+        "sha256": "d7867c00f0c7d3e32b5dfe510033f7dd92424543c06dc58bb9e8fadc371acd0f"
+      },
+      "bytes": 74320,
+      "tris": 1048,
+      "sha256": "1eb1cb664667b74c969dbab333ab6539a6b2c71f8e7fa8295f7b5f3505bbd56d"
+    },
+    {
+      "file": "bosses/boss_bela_p2.glb",
+      "cardId": "B-04",
+      "previous": {
+        "bytes": 52948,
+        "tris": 772,
+        "sha256": "bc93cf9f6702a01c196b349aa0f9d291863e2c5a3ce659ad66e9f352dfaeac76"
+      },
+      "bytes": 86996,
+      "tris": 1240,
+      "sha256": "b2a39f6860254a681f8e9f93f4c82c914be51c7b268cf950199c12d67a471e88"
+    },
+    {
+      "file": "bosses/boss_hojo_p1.glb",
+      "cardId": "B-05",
+      "previous": {
+        "bytes": 69552,
+        "tris": 1012,
+        "sha256": "9b0eb60b587dcdf4ef67ab9baf890821a2f1b51dcba08fc4d3de842173b8ff4f"
+      },
+      "bytes": 85940,
+      "tris": 1204,
+      "sha256": "35c95ec031711b5e54c167d455e03990f092be2703bbfe6d34c85210538e8629"
+    },
+    {
+      "file": "bosses/boss_hojo_p2.glb",
+      "cardId": "B-05",
+      "previous": {
+        "bytes": 78292,
+        "tris": 1124,
+        "sha256": "5dfdf06916ed21371895fac8bf300392fdd02d82c284a7a5e47d34f7869d7e1c"
+      },
+      "bytes": 94672,
+      "tris": 1316,
+      "sha256": "eee93bd95f46547e30a6d8b35f2b11fbb17d7dcb5ebd149638aac6dc2748e4a7"
+    },
+    {
+      "file": "bosses/boss_viet_java_raden_p1.glb",
+      "cardId": "B-06",
+      "previous": {
+        "bytes": 68224,
+        "tris": 1032,
+        "sha256": "9a793f5d3553e1a2172d7d4a06f1bd6328609e8dcd74384a4facb6b54834104c"
+      },
+      "bytes": 84160,
+      "tris": 1224,
+      "sha256": "f791d8e05ceb7f7139aaba8a2c7ef78b226be5fc0ceca4f96f8f52663c4f0038"
+    },
+    {
+      "file": "bosses/boss_viet_java_raden_p2.glb",
+      "cardId": "B-06",
+      "previous": {
+        "bytes": 73696,
+        "tris": 1112,
+        "sha256": "8c694918c4850620c7be70f73ec05bd7482cb364f05f8fff36a0f178c7e94780"
+      },
+      "bytes": 89632,
+      "tris": 1304,
+      "sha256": "6a1a7cdcc414f18c75d752ffa4e1f5d74e910eacabd84f1e042342caa4556d6e"
+    },
+    {
+      "file": "bosses/boss_viet_java_tran_p1.glb",
+      "cardId": "B-06",
+      "previous": {
+        "bytes": 40068,
+        "tris": 596,
+        "sha256": "e6054671483d6cfe683558a547b38ef02f213e5c30f3c083ef82e0bc9ebf5541"
+      },
+      "bytes": 70936,
+      "tris": 994,
+      "sha256": "ec8db2832cab3ddf9d483b9f9c8debe45bdecf4bb4430b70b2ec3485654168f8"
+    },
+    {
+      "file": "bosses/boss_viet_java_tran_p2.glb",
+      "cardId": "B-06",
+      "previous": {
+        "bytes": 58016,
+        "tris": 856,
+        "sha256": "5b9fc55b20ed42db628166ee3b6e0a24789ef36149b1d0abe4d5f044a2c5125d"
+      },
+      "bytes": 93104,
+      "tris": 1318,
+      "sha256": "f409f55211a6daffe40e549c85ee2252f5c6876e998b4a8eba33524310dca3d9"
+    },
+    {
+      "file": "bosses/boss_baibars_p1.glb",
+      "cardId": "B-07",
+      "previous": {
+        "bytes": 77440,
+        "tris": 1152,
+        "sha256": "c7a4a8a58ca2695c956ad8c8fd8aca4c94a104537afbf72c25223654baba5b69"
+      },
+      "bytes": 92156,
+      "tris": 1320,
+      "sha256": "7a36ac8116c5bc8e178088c37c3a9c6c9bd5cee1c0966b8667a0d143f3195335"
+    },
+    {
+      "file": "bosses/boss_baibars_p2.glb",
+      "cardId": "B-07",
+      "previous": {
+        "bytes": 87748,
+        "tris": 1302,
+        "sha256": "b635736b2520fee4bd45ee8f1daf9b4a235fb949b3aeb859daeb417265676d2c"
+      },
+      "bytes": 102464,
+      "tris": 1470,
+      "sha256": "c07606f7fb72502f8945eb57d3d6ecd4525b09eab3dce41c498a31eb726cbc3f"
+    },
+    {
+      "file": "bosses/boss_baibars_p3.glb",
+      "cardId": "B-07",
+      "previous": {
+        "bytes": 80368,
+        "tris": 1192,
+        "sha256": "9fad0685a5c39647843c434cb3476aa61269a463b7b0ee6024e5ab3558321e2f"
+      },
+      "bytes": 95084,
+      "tris": 1360,
+      "sha256": "77f15bd580d1b016d553e43f0edd6934e28e4e6bfff536b20f2e610d403e0913"
+    },
+    {
+      "file": "scene/ordu_main_camp.glb",
+      "cardId": "C-01",
+      "previous": {
+        "bytes": 211376,
+        "tris": 3182,
+        "sha256": "b0455f98b79ef4a032e7976ba02cc0c207aeac1edce558124479ac1b52d39b87"
+      },
+      "bytes": 257192,
+      "tris": 3792,
+      "sha256": "25900835ce1c8c5835b5802e53204526220d5a6159628ad166fdb635e868277e"
+    },
+    {
+      "file": "enemies/enemy_steppe_scout.glb",
+      "cardId": "E-01",
+      "previous": {
+        "bytes": 32456,
+        "tris": 462,
+        "sha256": "2f40420d4a4dfb6fc5c059193187ad1bd3ab956288ad6ed9f4fbce4c20c345c5"
+      },
+      "bytes": 39736,
+      "tris": 566,
+      "sha256": "2b2de3cd418c57105d27933c9160d7972c2d6c83ae1e99d76863472e3a68d6e2"
+    },
+    {
+      "file": "enemies/enemy_xiliao_foot.glb",
+      "cardId": "E-02",
+      "previous": {
+        "bytes": 26812,
+        "tris": 386,
+        "sha256": "ca2b20c895ac5b831868caeac9ed06d25f08f0b8ba2c468f9c78004f5b4cc600"
+      },
+      "bytes": 35516,
+      "tris": 522,
+      "sha256": "7d16117d05bd6d3d2a4382f960448a373d05109c6388c087c72718bf50bdde88"
+    },
+    {
+      "file": "enemies/enemy_xiliao_archer.glb",
+      "cardId": "E-03",
+      "previous": {
+        "bytes": 28904,
+        "tris": 414,
+        "sha256": "38aaa2a9252f5c6312ee21c32a18083a1eddddcb5235942c4b0dea4a90ed5a13"
+      },
+      "bytes": 36200,
+      "tris": 518,
+      "sha256": "3ba0e5c7498d78d751c15be13cdb143bee2b541ec22cc7900a3ba2dd4d99f62e"
+    },
+    {
+      "file": "enemies/enemy_khwarazm_raider.glb",
+      "cardId": "E-04",
+      "previous": {
+        "bytes": 48612,
+        "tris": 710,
+        "sha256": "82eaea04909dcb724c4fb466fa25055fe2a2bd4fec8cef6f76724f3b858fee41"
+      },
+      "bytes": 51048,
+      "tris": 730,
+      "sha256": "3d54bad854ead5b3589da1597de3c709b571706e31d7a95b4c14e07b45993b41"
+    },
+    {
+      "file": "enemies/enemy_khwarazm_heavy.glb",
+      "cardId": "E-05",
+      "previous": {
+        "bytes": 54384,
+        "tris": 798,
+        "sha256": "964862e797fc7bd7aa3310f0067d3a7088be4e11c593f397ba8aa8b7a7da6280"
+      },
+      "bytes": 54948,
+      "tris": 794,
+      "sha256": "cf0ef59dbc397f6883397da26376f656be301cc5d2164acd0c7b271d9e7f1a33"
+    },
+    {
+      "file": "enemies/enemy_desert_assassin.glb",
+      "cardId": "E-06",
+      "previous": {
+        "bytes": 33552,
+        "tris": 484,
+        "sha256": "bdc6367e05078367316bb236de8bbba330283aea4e70b676d5d72859ded4ae03"
+      },
+      "bytes": 40792,
+      "tris": 578,
+      "sha256": "05c1ef209fc40d33903922b0d9f97aa2ccf711cd4747f86cda2811eb0128ee40"
+    },
+    {
+      "file": "enemies/enemy_delhi_skirmisher.glb",
+      "cardId": "E-07",
+      "previous": {
+        "bytes": 34176,
+        "tris": 492,
+        "sha256": "dace2593e2ea527ac89dc7000b9b28ea8638203f7b7e8c6e0d7da3f51d5749fe"
+      },
+      "bytes": 41212,
+      "tris": 589,
+      "sha256": "18428a585c563dedbbdbe475fe0a62384af9b681a1c88e8db3461f6f1ae1c31b"
+    },
+    {
+      "file": "enemies/enemy_delhi_elephant.glb",
+      "cardId": "E-08",
+      "previous": {
+        "bytes": 78596,
+        "tris": 1194,
+        "sha256": "898d126122a4d97b89659821e460a780f4c37160e47d51106e2a6675221084d3"
+      },
+      "bytes": 85440,
+      "tris": 1258,
+      "sha256": "d3f1e1b4d5cdab26b7c6b43989c8bf7f300fc222ed84e694ea39615cefd3161d"
+    },
+    {
+      "file": "enemies/enemy_arab_levy.glb",
+      "cardId": "E-09",
+      "previous": {
+        "bytes": 36228,
+        "tris": 516,
+        "sha256": "45e29dc725ef5ce6a5bcec6791fa7790b9b077c24c8eeca5fe32c7d2154322db"
+      },
+      "bytes": 44908,
+      "tris": 631,
+      "sha256": "c4a7e2dba70b519c2b545711a407fa18197f80dafbf3030f3459d6dd27811426"
+    },
+    {
+      "file": "enemies/enemy_rum_ghazi.glb",
+      "cardId": "E-10",
+      "previous": {
+        "bytes": 50052,
+        "tris": 728,
+        "sha256": "a64e8364337c86aa402699e64ad5f91face76b4caf9b7be2db47869dc864157f"
+      },
+      "bytes": 52488,
+      "tris": 748,
+      "sha256": "8a1709c0be1bd3e6034a0de9173e0f3bf3c62e43da5a13ac63592650d1fa68b8"
+    },
+    {
+      "file": "enemies/enemy_abbasid_shield.glb",
+      "cardId": "E-11",
+      "previous": {
+        "bytes": 34044,
+        "tris": 502,
+        "sha256": "3c687fb993806b0b0551f2c7ee1a64d81b184d851d0c8afd9a5146917fc9a989"
+      },
+      "bytes": 39468,
+      "tris": 582,
+      "sha256": "3f682a6abed0adb15c2d9d9afee246b2688d9e29f054aca66e7adb38ee8d6154"
+    },
+    {
+      "file": "enemies/enemy_crusader_knight.glb",
+      "cardId": "E-12",
+      "previous": {
+        "bytes": 47316,
+        "tris": 686,
+        "sha256": "c4e4000d0442b1025fe9e803c9ad2f62e0f9aefe042d6e208e35ae41f27413a6"
+      },
+      "bytes": 49760,
+      "tris": 708,
+      "sha256": "bc42761b1cc8461c3d3d50404b44ae4e9fb52a0bb2914bd0ccc25cf8ac5c8387"
+    },
+    {
+      "file": "enemies/enemy_wall_catapult.glb",
+      "cardId": "E-13",
+      "previous": {
+        "bytes": 34620,
+        "tris": 502,
+        "sha256": "a78da693c90d16da74c8837f9b360c7ba6a3f0158de4c930843aa9387f66e541"
+      },
+      "bytes": 40796,
+      "tris": 590,
+      "sha256": "cdd48038f9bb4984e933b4f9957115948a238e35dc8b26bd22122702181665e6"
+    },
+    {
+      "file": "enemies/enemy_syrian_cleric.glb",
+      "cardId": "E-14",
+      "previous": {
+        "bytes": 43536,
+        "tris": 612,
+        "sha256": "0bb8a01b7a995c03ba358d9502ef1a61a5735a8efcfdae13850dde707e311364"
+      },
+      "bytes": 48540,
+      "tris": 678,
+      "sha256": "8444fa6ae0e02072f62cdf17b97c0ebb908511a3c399fba83c3147ba99d52b23"
+    },
+    {
+      "file": "enemies/enemy_rus_axeman.glb",
+      "cardId": "E-15",
+      "previous": {
+        "bytes": 29144,
+        "tris": 424,
+        "sha256": "84e19eb8a2dcd0c524d1a3e19fa860c59e6435646628bc546a8475539ca17ee8"
+      },
+      "bytes": 38724,
+      "tris": 566,
+      "sha256": "64b91405713541a493eb3137d535f54f592fdb9f2cc9acf4ca3da5b6d4de4bd2"
+    },
+    {
+      "file": "enemies/enemy_rus_druzhina.glb",
+      "cardId": "E-16",
+      "previous": {
+        "bytes": 31572,
+        "tris": 464,
+        "sha256": "006ac123b817959d2ba3236181d11a3e31d539275d39108deaff1d82b14cf349"
+      },
+      "bytes": 37864,
+      "tris": 550,
+      "sha256": "683fbf9627cf73da13e061022e3b5abce08d64373d1bd8c3be2b1587e770c4d4"
+    },
+    {
+      "file": "enemies/enemy_polish_lancer.glb",
+      "cardId": "E-17",
+      "previous": {
+        "bytes": 51464,
+        "tris": 738,
+        "sha256": "11b3af11fe878689083fea3c3ab2adb3776b7207a51d8d5f1f9574122f7c3127"
+      },
+      "bytes": 53908,
+      "tris": 760,
+      "sha256": "a326b8595d698f4cd327b7713b0d2586a2d2d81f6c3853a6adea4a8d1482db5a"
+    },
+    {
+      "file": "enemies/enemy_hungarian_xbow.glb",
+      "cardId": "E-18",
+      "previous": {
+        "bytes": 29312,
+        "tris": 418,
+        "sha256": "82a97d09869f90c9914c6a88b8020edab1648b54c19b1fcdbea271731f7316ed"
+      },
+      "bytes": 36624,
+      "tris": 524,
+      "sha256": "26c5d8aad0714ce0d7301d69dc48bdea52fdf4d0a94034ce0892eb3530ed1d64"
+    },
+    {
+      "file": "enemies/enemy_lithuanian_wolf.glb",
+      "cardId": "E-19",
+      "previous": {
+        "bytes": 52140,
+        "tris": 754,
+        "sha256": "f9e62dbb8ddcbcb56bfb014dbe8323e240c6f4fbac6d58224a51e9594665d39e"
+      },
+      "bytes": 55144,
+      "tris": 784,
+      "sha256": "004389f2753de94341c55cb19dcfb66cdb714ed1622ce9af389f0ae76a1a07f1"
+    },
+    {
+      "file": "enemies/enemy_teutonic_warden.glb",
+      "cardId": "E-20",
+      "previous": {
+        "bytes": 62028,
+        "tris": 918,
+        "sha256": "1b8f27b85c43de810f472dc7c4342867672f225f772f6d8c78a9a46339a833b8"
+      },
+      "bytes": 66112,
+      "tris": 958,
+      "sha256": "73f4ef9fd7aef138ee8627d6e5fbe4b5cb62c81e6365247b4b8de3081448520c"
+    },
+    {
+      "file": "enemies/enemy_kamikaze_samurai.glb",
+      "cardId": "E-21",
+      "previous": {
+        "bytes": 37352,
+        "tris": 540,
+        "sha256": "71232197ebd405009f4ef936e5db8248b8eb6df8ba496a33b8b8a27fe67ed5ee"
+      },
+      "bytes": 45052,
+      "tris": 640,
+      "sha256": "be083134a2390d45220430c39794e46dd764f0bf93f172016fddc1e1fb6d5352"
+    },
+    {
+      "file": "enemies/enemy_wakou_skiff.glb",
+      "cardId": "E-22",
+      "previous": {
+        "bytes": 23904,
+        "tris": 328,
+        "sha256": "c9cf191b4c697e7c7a206c1b582db33d73da6b6d61d2ec47064c840f1f915c49"
+      },
+      "bytes": 36872,
+      "tris": 502,
+      "sha256": "f423d9fd66895ad5e70f7f34875793996c6e3e4bbf2525b2432949862b659753"
+    },
+    {
+      "file": "enemies/enemy_viet_ambusher.glb",
+      "cardId": "E-23",
+      "previous": {
+        "bytes": 43392,
+        "tris": 652,
+        "sha256": "917a9790c5033ec581423ffc4bf17a511dcdb536fdcd913f0543bbb807f52608"
+      },
+      "bytes": 50724,
+      "tris": 752,
+      "sha256": "3f9264bca3e05316ce9f160e50f8933b37dab04e91fd5af45780d81bfd61b3cd"
+    },
+    {
+      "file": "enemies/enemy_java_war_elephant.glb",
+      "cardId": "E-24",
+      "previous": {
+        "bytes": 64020,
+        "tris": 972,
+        "sha256": "194a9aa8746074b41d2f22f4b306b31c73363dfb7f237cea5d67b20b628ccac9"
+      },
+      "bytes": 78996,
+      "tris": 1164,
+      "sha256": "6f63f8a3a38b8ccf16fb31060915ddc3afc91779e9f11bde439ca77f65a1764e"
+    },
+    {
+      "file": "enemies/enemy_mamluk_archer.glb",
+      "cardId": "E-25",
+      "previous": {
+        "bytes": 50000,
+        "tris": 718,
+        "sha256": "593ccfccbc3929dfbfefc12eab11ce8ce05328561e51e5dbe0da81c181015190"
+      },
+      "bytes": 52436,
+      "tris": 738,
+      "sha256": "83add419b48ec8a4b8868ed3e857b01475bf3b032841650985afe8a7f7268362"
+    },
+    {
+      "file": "enemies/enemy_mamluk_lancer.glb",
+      "cardId": "E-26",
+      "previous": {
+        "bytes": 62312,
+        "tris": 934,
+        "sha256": "34deafdd6bbc88faff524f488f2b77f9acddc4475d5b2ac1f250b56abf829131"
+      },
+      "bytes": 66392,
+      "tris": 974,
+      "sha256": "44312630eec0fa3da6a5b8e64a8a5fcca2077cbe3472cfaeb0b43295df130711"
+    },
+    {
+      "file": "towers/kesig_sharpshooter_lv4.glb",
+      "cardId": "F-01",
+      "previous": {
+        "bytes": 31092,
+        "tris": 434,
+        "sha256": "b41353c95a1825d59cfcdf1bd6ccb58b5addbaf71a761642e180fbb87ab79366"
+      },
+      "bytes": 63384,
+      "tris": 878,
+      "sha256": "0cac4747330556e9a423e0d96cb6b9088bc692b94c2b54fe0ed253d82746f1d8"
+    },
+    {
+      "file": "towers/kesig_sharpshooter_lv5.glb",
+      "cardId": "F-01",
+      "previous": {
+        "bytes": 35956,
+        "tris": 508,
+        "sha256": "f9213dba76b70fa9a1644ad85c89be21f9f073c075ae9a222309658a0fe8f4e2"
+      },
+      "bytes": 76072,
+      "tris": 1060,
+      "sha256": "1ba107b6309dcb6a39d3836474b5a296d5f18cc5d15c56abb4f03ce5fdea87aa"
+    },
+    {
+      "file": "towers/kesig_sharpshooter_lv6.glb",
+      "cardId": "F-01",
+      "previous": {
+        "bytes": 40816,
+        "tris": 582,
+        "sha256": "92951267d89a7d89b945f3e5e0369206a771f3f6e42703de40c463e0ee501dca"
+      },
+      "bytes": 88752,
+      "tris": 1242,
+      "sha256": "7e950d2aaf1e0d0d6c92cee8374f9ae978058c0a498397ecfec3d97307b69b46"
+    },
+    {
+      "file": "towers/kesig_mangudai_lv4.glb",
+      "cardId": "F-02",
+      "previous": {
+        "bytes": 66044,
+        "tris": 948,
+        "sha256": "4270534cf0167f7c71da44af110fe541f5d9e22b4bbb18797267b70b88b91551"
+      },
+      "bytes": 78484,
+      "tris": 1090,
+      "sha256": "0a4f739f73f2b44e6b357378dcd89eea566b6ccd5d77540b32a5b9af467c3cc5"
+    },
+    {
+      "file": "towers/kesig_mangudai_lv5.glb",
+      "cardId": "F-02",
+      "previous": {
+        "bytes": 68092,
+        "tris": 980,
+        "sha256": "9fae4cfbc1253931f98e94c13257be5d7f1e66edae89390ebcffc96a9e4b5d34"
+      },
+      "bytes": 82568,
+      "tris": 1152,
+      "sha256": "22ef6c117699466ef642b7529d7553e2b7f02015c7a4c14817973f00aaa2568c"
+    },
+    {
+      "file": "towers/kesig_mangudai_lv6.glb",
+      "cardId": "F-02",
+      "previous": {
+        "bytes": 75180,
+        "tris": 1084,
+        "sha256": "3411804b0f094279395591a3642db14fbb3ddbbc2653b31f198e1aa04f763bcf"
+      },
+      "bytes": 91696,
+      "tris": 1286,
+      "sha256": "8068a0c62996e6287d184af81d6ba5d4dba64ab70090d40b91973605e7c55479"
+    },
+    {
+      "file": "towers/trebuchet_counterweight_lv4.glb",
+      "cardId": "F-03",
+      "previous": {
+        "bytes": 44272,
+        "tris": 644,
+        "sha256": "9ed38fbe5e993ebef18bfed731d0b1824059149b1b931ffbf960bae85559a823"
+      },
+      "bytes": 62572,
+      "tris": 888,
+      "sha256": "4c830d3740c2919e5e52f7198dcfa1c352d6e2bac0ec264d48dcf22bccc2d029"
+    },
+    {
+      "file": "towers/trebuchet_counterweight_lv5.glb",
+      "cardId": "F-03",
+      "previous": {
+        "bytes": 46956,
+        "tris": 686,
+        "sha256": "46aeab04644e5e1027bd454d7d271672da0dec5106110c533ce51a4107bf4dcc"
+      },
+      "bytes": 66932,
+      "tris": 954,
+      "sha256": "5014fa6e815211e7302e291cb7f9dc29ff518542509463240716462ccf9f1b99"
+    },
+    {
+      "file": "towers/trebuchet_counterweight_lv6.glb",
+      "cardId": "F-03",
+      "previous": {
+        "bytes": 51676,
+        "tris": 758,
+        "sha256": "e7f0c3e0008afac5e1a920e9ec47a083d22618de3eadee1fb1a4b9d5bb2acd6e"
+      },
+      "bytes": 73336,
+      "tris": 1050,
+      "sha256": "9a22519e213ede4c891d21a23dcb96d11b6b1ac2acab9f7e83cb984e57cbac1a"
+    },
+    {
+      "file": "towers/trebuchet_thunderbomb_lv4.glb",
+      "cardId": "F-04",
+      "previous": {
+        "bytes": 39800,
+        "tris": 614,
+        "sha256": "e56846bb0063a1d933647b0df72d91a1229d6b90ac5987a7c4d8d234fdc19148"
+      },
+      "bytes": 66020,
+      "tris": 1006,
+      "sha256": "ab26924bce8bdc08f17060a8471402478320e8b13269e7f40cf1f92d3ecb48ba"
+    },
+    {
+      "file": "towers/trebuchet_thunderbomb_lv5.glb",
+      "cardId": "F-04",
+      "previous": {
+        "bytes": 46236,
+        "tris": 716,
+        "sha256": "46637664f29b1172db63cfdab721db5685570b4969dac253606cc906603e8a9c"
+      },
+      "bytes": 75816,
+      "tris": 1156,
+      "sha256": "04fbb4e7ef5e4eaf669561a185c27748f3724bab2492c3cd06f68cdf6405941a"
+    },
+    {
+      "file": "towers/trebuchet_thunderbomb_lv6.glb",
+      "cardId": "F-04",
+      "previous": {
+        "bytes": 52672,
+        "tris": 818,
+        "sha256": "bb13c50353f7ca416a8a2e9c41ed9fa947ac7af5bbeeefdf182cad5a877d0d3f"
+      },
+      "bytes": 85612,
+      "tris": 1306,
+      "sha256": "959c852579a284e9c0019b60dcfa8bd22c19fd71cd85f20583a4f3fb4318740e"
+    },
+    {
+      "file": "towers/ordu_yam_station_lv4.glb",
+      "cardId": "F-05",
+      "previous": {
+        "bytes": 52500,
+        "tris": 748,
+        "sha256": "42c1f6489da9388849f0bdfa58152aaec1b09ab1f6c410219219f2bebdb0d238"
+      },
+      "bytes": 70948,
+      "tris": 996,
+      "sha256": "a9cab60c7edba123d908a7cd63ec6163079e257116c4f6c2e82f73d7c89885f7"
+    },
+    {
+      "file": "towers/ordu_yam_station_lv5.glb",
+      "cardId": "F-05",
+      "previous": {
+        "bytes": 56456,
+        "tris": 810,
+        "sha256": "a28f0384241388d63af2b09cf17a7414b06290cdd08c3b7f876bc0c3d0d690bd"
+      },
+      "bytes": 75848,
+      "tris": 1071,
+      "sha256": "86c5141de3dab7e62069ad508ae1e3413030b2109b0226b18ff174c9640bab04"
+    },
+    {
+      "file": "towers/ordu_yam_station_lv6.glb",
+      "cardId": "F-05",
+      "previous": {
+        "bytes": 60412,
+        "tris": 872,
+        "sha256": "63426c77de87066a3381712b4c6d7b241215ba19ad422686433da59a75ddb1d3"
+      },
+      "bytes": 80744,
+      "tris": 1146,
+      "sha256": "3879ce6f1a616c82bdc0bb105b079ed32e3b19f2d7debe726c4daceeb1e1b1e5"
+    },
+    {
+      "file": "towers/ordu_pasture_lv4.glb",
+      "cardId": "F-06",
+      "previous": {
+        "bytes": 67388,
+        "tris": 980,
+        "sha256": "c14d01f4124c57243ec012d3ee9ea4aa6a1c90db53675f6d2fcf758a9b5a11f3"
+      },
+      "bytes": 84272,
+      "tris": 1202,
+      "sha256": "38d8cc0f6a9ca97671402095f5962008834bb1ffdee2754da4cf50b4f1fccfea"
+    },
+    {
+      "file": "towers/ordu_pasture_lv5.glb",
+      "cardId": "F-06",
+      "previous": {
+        "bytes": 76700,
+        "tris": 1124,
+        "sha256": "e9b605063002ec43f80722c2cb4a54b645f510037ae3efea9fcae08dc3daed1e"
+      },
+      "bytes": 93584,
+      "tris": 1346,
+      "sha256": "d27ba2201695cd9738153ae54c1a131a5623f5789960a846ab78d95c1477d3c4"
+    },
+    {
+      "file": "towers/ordu_pasture_lv6.glb",
+      "cardId": "F-06",
+      "previous": {
+        "bytes": 83136,
+        "tris": 1226,
+        "sha256": "cbd051eee7b84d616ea2e05d26828315a0b366ea43996ddf3b8e1c96ab177f13"
+      },
+      "bytes": 100024,
+      "tris": 1448,
+      "sha256": "e863e7f7bdbaf151e2e7805c9760311939680a8331844f200e4face2100dff7b"
+    },
+    {
+      "file": "towers/chagatai_composite_cav_lv4.glb",
+      "cardId": "F-07",
+      "previous": {
+        "bytes": 65436,
+        "tris": 940,
+        "sha256": "9fcc0ff781bcc90cc69cb370acce072438735f42e671cc9bafd4075baca25926"
+      },
+      "bytes": 78976,
+      "tris": 1094,
+      "sha256": "b33a532c704b9e0b56d2329ff13c2d8680c854f58eafb9852829f835538306f3"
+    },
+    {
+      "file": "towers/chagatai_composite_cav_lv5.glb",
+      "cardId": "F-07",
+      "previous": {
+        "bytes": 67484,
+        "tris": 972,
+        "sha256": "b9ac2921253041a910b2723606e9582570a5589fd8a1a4e6c6aee89ad91d991a"
+      },
+      "bytes": 83608,
+      "tris": 1162,
+      "sha256": "904a4314b1a64fb19699198117236fae741ac91e2244637668bfbac2b6bc20be"
+    },
+    {
+      "file": "towers/chagatai_composite_cav_lv6.glb",
+      "cardId": "F-07",
+      "previous": {
+        "bytes": 74572,
+        "tris": 1076,
+        "sha256": "5690d4f1d87c15e4d8ab34b35aeb360cd9f85b1e7f6d77458afcf28cd66a0ea7"
+      },
+      "bytes": 93280,
+      "tris": 1302,
+      "sha256": "ef6576002625dade24d999b896d8729092c0093298b732dd95fbb985f5682158"
+    },
+    {
+      "file": "towers/chagatai_javelin_lv4.glb",
+      "cardId": "F-08",
+      "previous": {
+        "bytes": 61120,
+        "tris": 884,
+        "sha256": "f985936bf26a0551af51f4f49d691578df9d2fa0af26dd1fed2f8b0331f3e5b8"
+      },
+      "bytes": 74660,
+      "tris": 1038,
+      "sha256": "6e79c1024c8912184343741deb6274400de4ac132b2bf0fdb035200a7d2d6c98"
+    },
+    {
+      "file": "towers/chagatai_javelin_lv5.glb",
+      "cardId": "F-08",
+      "previous": {
+        "bytes": 63168,
+        "tris": 916,
+        "sha256": "21115c28ef03e2c6d3a36f5485245084e0a123f5ee5055f9d29e158f993ca0d0"
+      },
+      "bytes": 79292,
+      "tris": 1106,
+      "sha256": "77c695508cb898c5099f151313842a08531b0067e3bbe6127b14b49bcb701e5b"
+    },
+    {
+      "file": "towers/chagatai_javelin_lv6.glb",
+      "cardId": "F-08",
+      "previous": {
+        "bytes": 70256,
+        "tris": 1020,
+        "sha256": "85e923e7686139e00bac906d31aed05a02c3083e052f5b4d4d9a538e9261c6fa"
+      },
+      "bytes": 88968,
+      "tris": 1246,
+      "sha256": "f4457ec78c96b08dbc98aded889f88d23012e6b6a0892ba3611e8b4660ed8498"
+    },
+    {
+      "file": "towers/chagatai_fireox_lv4.glb",
+      "cardId": "F-09",
+      "previous": {
+        "bytes": 56732,
+        "tris": 846,
+        "sha256": "235ba66e595fc8cbcb8f61d203916b11afc9da549fb99f4247f228c5cc343cd3"
+      },
+      "bytes": 72352,
+      "tris": 1060,
+      "sha256": "ad4955bd7f64026a88be89be0d5f84344cf5be8fb9210d9178568804393c735d"
+    },
+    {
+      "file": "towers/chagatai_fireox_lv5.glb",
+      "cardId": "F-09",
+      "previous": {
+        "bytes": 59900,
+        "tris": 894,
+        "sha256": "5eeb406a5c85df67db73eb0447cc5309ad0bd2b7574473cdd50788e79db12500"
+      },
+      "bytes": 77632,
+      "tris": 1140,
+      "sha256": "b85efb616426fb6f96bedc16fe6c514b5f7deae7dafe13c10ed800555e8865d7"
+    },
+    {
+      "file": "towers/chagatai_fireox_lv6.glb",
+      "cardId": "F-09",
+      "previous": {
+        "bytes": 63068,
+        "tris": 942,
+        "sha256": "bf47ce7151f622ee841701f7c3dbf1279804d7271ccb0615b734e47c959e0b16"
+      },
+      "bytes": 82916,
+      "tris": 1220,
+      "sha256": "7e53742595e0a3ee417444e24cdc6d674b9196e803e90d76c898e909e8c65614"
+    },
+    {
+      "file": "towers/chagatai_mahout_lv4.glb",
+      "cardId": "F-10",
+      "previous": {
+        "bytes": 71732,
+        "tris": 1074,
+        "sha256": "d353e390f2e9b789f70be9d70495809201675a86ad9f8a784e02369db0b515f6"
+      },
+      "bytes": 87936,
+      "tris": 1258,
+      "sha256": "6a2690beedd23d5d161834f6287a6aebd0543fa949ae1c9695bb49c94551a2e2"
+    },
+    {
+      "file": "towers/chagatai_mahout_lv5.glb",
+      "cardId": "F-10",
+      "previous": {
+        "bytes": 73004,
+        "tris": 1094,
+        "sha256": "7d0f1e5ab43ca2edc8c5b9bd459f158683a96df77d6224a5bcf41099a98760f8"
+      },
+      "bytes": 90896,
+      "tris": 1302,
+      "sha256": "c0ef230c5710dc40108d5d3a57b7ebd8c14d7130907b3ea44311c508fdbd073c"
+    },
+    {
+      "file": "towers/chagatai_mahout_lv6.glb",
+      "cardId": "F-10",
+      "previous": {
+        "bytes": 74276,
+        "tris": 1114,
+        "sha256": "d4019c79291f167b95fddbb31df5d777a116e6f75b4a355942d2bdc23e573319"
+      },
+      "bytes": 93852,
+      "tris": 1346,
+      "sha256": "4066af44130e522caacea1c46ea6bfc058a808ec54bc93d092e643f712fd1341"
+    },
+    {
+      "file": "towers/ilkhan_naphtha_lv4.glb",
+      "cardId": "F-11",
+      "previous": {
+        "bytes": 24680,
+        "tris": 348,
+        "sha256": "e08c9148463ed74f4fd2f214490c11d71a034078e2b73864a49f7aaf7bbf45fb"
+      },
+      "bytes": 56484,
+      "tris": 792,
+      "sha256": "14039a6a1edcf7c5db025bdc3d1635a0e754bf02e514a6742e7cdea7191a530c"
+    },
+    {
+      "file": "towers/ilkhan_naphtha_lv5.glb",
+      "cardId": "F-11",
+      "previous": {
+        "bytes": 28128,
+        "tris": 400,
+        "sha256": "d691b1c0176eeab249cb8cc94d5e919aa7d146b563679c8ed6f57496fd427e6a"
+      },
+      "bytes": 64352,
+      "tris": 908,
+      "sha256": "a14629a8bfedd3e0ec2c0cb863a8cf607e3fd2606cea063297db033187e965c0"
+    },
+    {
+      "file": "towers/ilkhan_naphtha_lv6.glb",
+      "cardId": "F-11",
+      "previous": {
+        "bytes": 31576,
+        "tris": 452,
+        "sha256": "0aaa67532e1d04b73df46170400fa69e413c4444dbef08a5cc9b330f425680e7"
+      },
+      "bytes": 72220,
+      "tris": 1024,
+      "sha256": "aaf308d3037c45167a8ed74a4eaf3ef3010f29efceef6d19378a9c0c551a668f"
+    },
+    {
+      "file": "towers/ilkhan_poison_mist_lv4.glb",
+      "cardId": "F-12",
+      "previous": {
+        "bytes": 42492,
+        "tris": 626,
+        "sha256": "3c4077ccedd04b58cf8aaab29758830a69347ed39bcb0ea1926f0e383495eb58"
+      },
+      "bytes": 68280,
+      "tris": 954,
+      "sha256": "5ae08b2dd88fd722468783bca00f8ee960ea56817fd2552b60c6801f29c869f4"
+    },
+    {
+      "file": "towers/ilkhan_poison_mist_lv5.glb",
+      "cardId": "F-12",
+      "previous": {
+        "bytes": 53024,
+        "tris": 782,
+        "sha256": "7ab3c3fe1b2b46d81a69bd3a60055429e3c0488c338da6b6ac18c414704fd1ae"
+      },
+      "bytes": 81276,
+      "tris": 1146,
+      "sha256": "6cc59737c7e171cc63574d6af75c2b17aa263eda4935939f990253f44b4f1247"
+    },
+    {
+      "file": "towers/ilkhan_poison_mist_lv6.glb",
+      "cardId": "F-12",
+      "previous": {
+        "bytes": 63560,
+        "tris": 938,
+        "sha256": "09fbe03d74b9ad523170c353f91096745b52a65523d05e9f6c2d3722ba08794e"
+      },
+      "bytes": 94272,
+      "tris": 1338,
+      "sha256": "fa0403207e9fc62ae732011fdae357b060cc63a4ffa762149489754f17100449"
+    },
+    {
+      "file": "towers/ilkhan_observatory_lv4.glb",
+      "cardId": "F-13",
+      "previous": {
+        "bytes": 39520,
+        "tris": 536,
+        "sha256": "1830cb32d7ad7a14c1d865033791f0c6b3564c84a857bd567927899cdcc9bd24"
+      },
+      "bytes": 65708,
+      "tris": 888,
+      "sha256": "4ca987aa07a7ad088be95222d904ab43e7626cf50eb6a0416bca14a011207802"
+    },
+    {
+      "file": "towers/ilkhan_observatory_lv5.glb",
+      "cardId": "F-13",
+      "previous": {
+        "bytes": 44024,
+        "tris": 604,
+        "sha256": "72a59dfcde5e97ad157c1ec601b584c558ee32232a4beed0468da5f09a9e0725"
+      },
+      "bytes": 70824,
+      "tris": 962,
+      "sha256": "7d5faee0265f1921939cefb80d54a5120a7dd8ff3332b7ee604b0c099103c7cb"
+    },
+    {
+      "file": "towers/ilkhan_observatory_lv6.glb",
+      "cardId": "F-13",
+      "previous": {
+        "bytes": 48528,
+        "tris": 672,
+        "sha256": "7ba7ed59d928b873f445e17736b0a383505d1071a826cf9dd500cc533fc8b5fc"
+      },
+      "bytes": 75940,
+      "tris": 1036,
+      "sha256": "df91b10a84641991f49a44b372aab663cd5fe644c703daa5a1d20ef4eac96934"
+    },
+    {
+      "file": "towers/ilkhan_battering_ram_lv4.glb",
+      "cardId": "F-14",
+      "previous": {
+        "bytes": 35724,
+        "tris": 522,
+        "sha256": "de04ad452fb5f1cf3545acf47c32d181510eb915eb547d054f2cc8bd40d4fab5"
+      },
+      "bytes": 68876,
+      "tris": 980,
+      "sha256": "cb082730b880c0766c3e1380f9502d1905fcc80ef885173fbc8f9ce2c83d1e7a"
+    },
+    {
+      "file": "towers/ilkhan_battering_ram_lv5.glb",
+      "cardId": "F-14",
+      "previous": {
+        "bytes": 39112,
+        "tris": 574,
+        "sha256": "e77d952dd05523bd6dde9b0e105f1f71cf06fe3547167782726c8f1394d0df6e"
+      },
+      "bytes": 72260,
+      "tris": 1032,
+      "sha256": "e876087e2cb601171ce6dac10b0e9729b2cba5fa1ace4ed95fa91045dc7ac450"
+    },
+    {
+      "file": "towers/ilkhan_battering_ram_lv6.glb",
+      "cardId": "F-14",
+      "previous": {
+        "bytes": 42496,
+        "tris": 626,
+        "sha256": "fa6b44ff5f0683e7923d2bf273cfdeb50b465ab4b9d1424ae6e51980e3f543ef"
+      },
+      "bytes": 75644,
+      "tris": 1084,
+      "sha256": "6584388ec60b2a2dedd4231cc9ba19bcdee0bdc8a5e9c5025e878255c86421a9"
+    },
+    {
+      "file": "towers/gh_heavy_lancer_lv4.glb",
+      "cardId": "F-15",
+      "previous": {
+        "bytes": 65304,
+        "tris": 952,
+        "sha256": "8a74355afce4523d866d414f3e0037c52a9ec9a3de3e365babc33c2c4bc8493e"
+      },
+      "bytes": 79924,
+      "tris": 1126,
+      "sha256": "a0d29770707ca319fec17398c0f012ee574a0f95bef8fb6314a652eed421fc51"
+    },
+    {
+      "file": "towers/gh_heavy_lancer_lv5.glb",
+      "cardId": "F-15",
+      "previous": {
+        "bytes": 66348,
+        "tris": 966,
+        "sha256": "55b1e42fb94ddd30d487ebb89151a5cf541729d606702b03b4dff87ea523c810"
+      },
+      "bytes": 83628,
+      "tris": 1178,
+      "sha256": "1329abf2567407ed86d196e84c99ab9fdf40524cfee1b08529d1e3be7971cf81"
+    },
+    {
+      "file": "towers/gh_heavy_lancer_lv6.glb",
+      "cardId": "F-15",
+      "previous": {
+        "bytes": 67392,
+        "tris": 980,
+        "sha256": "5bc20d805570a6f08e4e4fc143b2fc4695e946a3158928dc7ec7d8c1eab3ab79"
+      },
+      "bytes": 87332,
+      "tris": 1230,
+      "sha256": "6cf959b23de89eac995d54867933d38bae31400eddd5538458a766ca40479db3"
+    },
+    {
+      "file": "towers/gh_rus_infantry_lv4.glb",
+      "cardId": "F-16",
+      "previous": {
+        "bytes": 69732,
+        "tris": 1050,
+        "sha256": "693ac8c86b6890958f051b6d357529a18f67659cf6883c8b6732398c6f88ef53"
+      },
+      "bytes": 72764,
+      "tris": 1054,
+      "sha256": "f6e5905cc56d7b2273bbb134a748d039e5dd3873eb70f31b337b895d640b446b"
+    },
+    {
+      "file": "towers/gh_rus_infantry_lv5.glb",
+      "cardId": "F-16",
+      "previous": {
+        "bytes": 70012,
+        "tris": 1054,
+        "sha256": "52e703b77e17798a3d5c8db82c44c15b56af868606682b42894903b378dc8b05"
+      },
+      "bytes": 74724,
+      "tris": 1082,
+      "sha256": "7f1d3aededec40eccdf1f34738ae82106f58bf16a93fb48ab8185450e90277ea"
+    },
+    {
+      "file": "towers/gh_rus_infantry_lv6.glb",
+      "cardId": "F-16",
+      "previous": {
+        "bytes": 73652,
+        "tris": 1106,
+        "sha256": "b078c0cd30eb85aa39726a5fc2b3d662f021a07f61769a5c844d78e922a79d86"
+      },
+      "bytes": 80052,
+      "tris": 1158,
+      "sha256": "dcb7526a3d329344c0030159c5ae7d4c722fa9d5df4832b5a41e70911762f83a"
+    },
+    {
+      "file": "towers/gh_darughachi_lv4.glb",
+      "cardId": "F-17",
+      "previous": {
+        "bytes": 26464,
+        "tris": 368,
+        "sha256": "4433d8cb804aacda50512ee3af67d47d1bf39c01c4ae6c8637a82c0a76d014fd"
+      },
+      "bytes": 55956,
+      "tris": 782,
+      "sha256": "f1c63bd6b6584e1020c005a81c6773da000d080e3dc6834ec4ef10459ab9deed"
+    },
+    {
+      "file": "towers/gh_darughachi_lv5.glb",
+      "cardId": "F-17",
+      "previous": {
+        "bytes": 29288,
+        "tris": 412,
+        "sha256": "e2423696f959d962f4ce1ae9deaf5a67163a9cba839d41a8b79d0c2321a229a7"
+      },
+      "bytes": 58988,
+      "tris": 828,
+      "sha256": "f7f1fa8dbc92376d63844f74e32bef3747b1535ed73f37dc71bcdc711ff5644c"
+    },
+    {
+      "file": "towers/gh_darughachi_lv6.glb",
+      "cardId": "F-17",
+      "previous": {
+        "bytes": 32112,
+        "tris": 456,
+        "sha256": "7211f51be13b49abafec669eb45bfcd042332607637668eb85233843bc8c9387"
+      },
+      "bytes": 62016,
+      "tris": 874,
+      "sha256": "a9e1b1d69ad12773c9a5c1a609fe7e3b66d3ccdfda16047ee6a74900f4074239"
+    },
+    {
+      "file": "towers/gh_shaman_altar_lv4.glb",
+      "cardId": "F-18",
+      "previous": {
+        "bytes": 34352,
+        "tris": 498,
+        "sha256": "18100fb8b29185796b7ac1ca20e5f81c1ae60399a231783427f6622a0150bce4"
+      },
+      "bytes": 71004,
+      "tris": 1004,
+      "sha256": "cd34f71c715ecd061afa9a0f78d4b80907dc035f72959dc0db36f5bc0e5b0285"
+    },
+    {
+      "file": "towers/gh_shaman_altar_lv5.glb",
+      "cardId": "F-18",
+      "previous": {
+        "bytes": 37716,
+        "tris": 546,
+        "sha256": "28ad978b8c632ebe9df0a184d896385d40156950ab72c22a23ceb356e694962b"
+      },
+      "bytes": 74368,
+      "tris": 1052,
+      "sha256": "1f36a3fb0f7518895230b234dfd1886242422f39adec26aafeaa0fde6a1697a2"
+    },
+    {
+      "file": "towers/gh_shaman_altar_lv6.glb",
+      "cardId": "F-18",
+      "previous": {
+        "bytes": 41076,
+        "tris": 594,
+        "sha256": "53935102c5baa20977f40023fc4fd5a85db3a78401f2023a27510cdcdb436064"
+      },
+      "bytes": 77728,
+      "tris": 1100,
+      "sha256": "7e3e19cebdecce0a817154c55c767f4c15987d185ac64c77c0ab2fbeb635c537"
+    },
+    {
+      "file": "heroes/hero_genghis_piece.glb",
+      "cardId": "H-01",
+      "previous": {
+        "bytes": 80572,
+        "tris": 714,
+        "sha256": "f5f75fe2e540d5178e9f1e7e7084401977ee42b0c356ae6520950dbcd824c9b5"
+      },
+      "bytes": 87044,
+      "tris": 742,
+      "sha256": "c4442f79a8facd78d8ae752e7e5f15199dbb6d940788df25a113e408fb89a215"
+    },
+    {
+      "file": "heroes/hero_subutai_piece.glb",
+      "cardId": "H-02",
+      "previous": {
+        "bytes": 87712,
+        "tris": 794,
+        "sha256": "156ac15050c74fa916118715812b7b77188afc3a876eefa00f3419605740356e"
+      },
+      "bytes": 90116,
+      "tris": 782,
+      "sha256": "0dd3faa1b5c4ddbe40b2dd0adb84ba168fe24e49c791b6797b0cfab5851f5729"
+    },
+    {
+      "file": "heroes/hero_hulagu_piece.glb",
+      "cardId": "H-03",
+      "previous": {
+        "bytes": 80416,
+        "tris": 740,
+        "sha256": "cfe09afb2d61cd207a4866664ba44bbff200eab14a1459f9b1fe694d226e3c14"
+      },
+      "bytes": 88580,
+      "tris": 778,
+      "sha256": "210533e3ba02d77a9c5c54108da5630bd916eae8fa5da3bdb722c956f5a513dd"
+    },
+    {
+      "file": "heroes/hero_kublai_piece.glb",
+      "cardId": "H-04",
+      "previous": {
+        "bytes": 64748,
+        "tris": 590,
+        "sha256": "8ff1061bc7d46b6e0d201a72a7e21ad3edf1d1fdda811dc6a82d06d98ed564b3"
+      },
+      "bytes": 84144,
+      "tris": 750,
+      "sha256": "8e5f0348f9bad538799bcb4ba4b558ede7a5777e668fdd79e879659f77dd85a7"
+    },
+    {
+      "file": "heroes/hero_batu_piece.glb",
+      "cardId": "H-05",
+      "previous": {
+        "bytes": 69932,
+        "tris": 640,
+        "sha256": "d2ef23bc77a092d8ccbc36f5a38ee43a9f43ffd6c08b077b3a429e9dbc374161"
+      },
+      "bytes": 88256,
+      "tris": 774,
+      "sha256": "a4aff8466e5902c49c8ad0a87e20e909c38b27de35039e041bd0ca99a8ab9bcc"
+    },
+    {
+      "file": "heroes/hero_chagatai_piece.glb",
+      "cardId": "H-06",
+      "previous": {
+        "bytes": 67680,
+        "tris": 610,
+        "sha256": "5bd77c94e2d60a377559b9b106e7216a9e03a42bcbc6a51c9912a2f56a19395f"
+      },
+      "bytes": 79236,
+      "tris": 694,
+      "sha256": "d23ae467203ec79bbd76dc9ee042d3d9de7caa5308280f79eb9dfccf6d8c59f3"
+    },
+    {
+      "file": "heroes/hero_tolui_piece.glb",
+      "cardId": "H-07",
+      "previous": {
+        "bytes": 60040,
+        "tris": 534,
+        "sha256": "8f350c76694a13cbeb2111a63488a264492161527299f09629accf38465ffc1d"
+      },
+      "bytes": 79068,
+      "tris": 678,
+      "sha256": "c6b6acc56c9c0d9c0f0e97de0beab56a4793e5a7455c91aa3507739f80fc9c86"
+    },
+    {
+      "file": "heroes/hero_guokan_piece.glb",
+      "cardId": "H-08",
+      "previous": {
+        "bytes": 67816,
+        "tris": 616,
+        "sha256": "8932fad15d1e8503850b03016ec62f0f97c846146690d28e60a5b910c592fb9a"
+      },
+      "bytes": 86660,
+      "tris": 754,
+      "sha256": "8f94c214d1c4b7eb966703e0a8823e131b4b65f85cc8c5fe99135478e31c8315"
+    },
+    {
+      "file": "heroes/hero_jebe_piece.glb",
+      "cardId": "H-09",
+      "previous": {
+        "bytes": 85836,
+        "tris": 760,
+        "sha256": "1f773b547dc035ab745c80b248738775718ac0127fe516b6cad6f6f0597f90a3"
+      },
+      "bytes": 90152,
+      "tris": 764,
+      "sha256": "9fb5347602ec0a1b969596153537b93d5455ab362ce68ee6fe0677f6d753344e"
+    },
+    {
+      "file": "heroes/hero_jelme_piece.glb",
+      "cardId": "H-10",
+      "previous": {
+        "bytes": 68340,
+        "tris": 600,
+        "sha256": "8605e2560955eb82084d815ead9cf64b20cf2245eeea8cdce3b20a25ff38b2ab"
+      },
+      "bytes": 86620,
+      "tris": 742,
+      "sha256": "e263c4ccb9660236f46480a18ee5cc96e94b930fd130c8e3ed97cba57e3504ba"
+    },
+    {
+      "file": "heroes/hero_muqali_piece.glb",
+      "cardId": "H-11",
+      "previous": {
+        "bytes": 66704,
+        "tris": 604,
+        "sha256": "0adb50e6493cb2d2330cfb45645ed52a39138514dd831d74527c0f097b1b84de"
+      },
+      "bytes": 80364,
+      "tris": 704,
+      "sha256": "98e06d78dea89332f3fdc1cb2d195f4432f8dde6633c393aec087ae7c161cf75"
+    },
+    {
+      "file": "heroes/hero_uriyangkhadai_piece.glb",
+      "cardId": "H-12",
+      "previous": {
+        "bytes": 80584,
+        "tris": 748,
+        "sha256": "6f13197dfd1dd5da094e3d840e88cfc04ad490a097eedc8238bb2588af02ca94"
+      },
+      "bytes": 88888,
+      "tris": 782,
+      "sha256": "6eea885488bfd9059ddf064e7b38ad23fd6d4ae3f143700b53cba73345d139db"
+    },
+    {
+      "file": "heroes/hero_rum_sultan_piece.glb",
+      "cardId": "H-13",
+      "previous": {
+        "bytes": 83532,
+        "tris": 772,
+        "sha256": "3c0caf78bcbae5937612d8969a267a17d5148089f9aa807dc29ced04d0b547e1"
+      },
+      "bytes": 89020,
+      "tris": 786,
+      "sha256": "0dcc8a2328f87cb0a2b5c331f9141a110ef425adda5f8057cf30c1744ef1e715"
+    },
+    {
+      "file": "towers/beacon_tower_lv1.glb",
+      "cardId": "S-01",
+      "previous": {
+        "bytes": 20808,
+        "tris": 290,
+        "sha256": "7eb05d3aed9daa0d26be777ce8532d751c8a8ff98b940dd359faf46f6e2890ad"
+      },
+      "bytes": 48796,
+      "tris": 686,
+      "sha256": "e90fe0555b9be17c25dd7a6cbc5d1c3892fa006a4d9c7c30be5a0e5f17efae48"
+    },
+    {
+      "file": "towers/beacon_tower_lv2.glb",
+      "cardId": "S-01",
+      "previous": {
+        "bytes": 34080,
+        "tris": 486,
+        "sha256": "1915f95a956b301bf00255576b742e5725436f5a7ba43c4416986678780bb9d5"
+      },
+      "bytes": 54884,
+      "tris": 772,
+      "sha256": "071b070c8e7b8863ba3475717bceb5b6d1c4811d538baefb72a17c088da89738"
+    },
+    {
+      "file": "towers/rum_vassal_camp_lv1.glb",
+      "cardId": "S-02",
+      "previous": {
+        "bytes": 46100,
+        "tris": 674,
+        "sha256": "ab2473cf1f1fbb11e5180982110805797bc4a518e378ae7362e5e76b03078b72"
+      },
+      "bytes": 48956,
+      "tris": 702,
+      "sha256": "77315b4c91551d9f55cbe160f23ae5bf43cce08b5979a69c98ef086e32233884"
+    },
+    {
+      "file": "towers/rum_vassal_camp_lv2.glb",
+      "cardId": "S-02",
+      "previous": {
+        "bytes": 49268,
+        "tris": 722,
+        "sha256": "7994f70cfa0502fa10cbbcc2a7f733f90ebff29fe0534e04e2d1cecd2aed165b"
+      },
+      "bytes": 52124,
+      "tris": 750,
+      "sha256": "48e4d549b6d8da547a0245fc162be709e367cbe9790d8c0b8275db5b8fff2aa2"
+    },
+    {
+      "file": "towers/rum_vassal_camp_lv3.glb",
+      "cardId": "S-02",
+      "previous": {
+        "bytes": 52436,
+        "tris": 770,
+        "sha256": "9303920ddf7f720ff5e81da2a9662cd6f3bc6020b02efa4e04439f9bd4d39d57"
+      },
+      "bytes": 54472,
+      "tris": 790,
+      "sha256": "cdc5d2fe6c50b1b9b65d6cf70a3e846d1c2c01cde5de33f5d290750657014e5d"
+    },
+    {
+      "file": "towers/kesig_archer_lv1.glb",
+      "cardId": "T-01",
+      "previous": {
+        "bytes": 46544,
+        "tris": 664,
+        "sha256": "82812f41dfbe1e58a1fb6aa71d2a6c5c88511eed60b7d93ef02b1addc0776f7c"
+      },
+      "bytes": 46940,
+      "tris": 656,
+      "sha256": "43f81495872b99bb7839ce323a219b79d599a8ef3716e073ea07466ddb3d0ddb"
+    },
+    {
+      "file": "towers/kesig_archer_lv2.glb",
+      "cardId": "T-01",
+      "previous": {
+        "bytes": 50072,
+        "tris": 718,
+        "sha256": "9bc90f2372775dfd2518b9a0c41fa3878b80ed1c17e2fed4c6caa37ecc5c3f89"
+      },
+      "bytes": 51156,
+      "tris": 718,
+      "sha256": "3af7d2a20644b3d4c1081fe1bc2f4de650013791a51670bfabe409ea5e024926"
+    },
+    {
+      "file": "towers/kesig_archer_lv3.glb",
+      "cardId": "T-01",
+      "previous": {
+        "bytes": 53596,
+        "tris": 772,
+        "sha256": "5f9a5093d3e75427c0018ccf04d94732dc91f4e8ff075ac1c9de8e2f7323a562"
+      },
+      "bytes": 55368,
+      "tris": 780,
+      "sha256": "a46fb8d43fc579bd7ff5cc52f4c3ff27add1505200efd4b98bc1c5a979f08186"
+    },
+    {
+      "file": "towers/siege_trebuchet_lv1.glb",
+      "cardId": "T-02",
+      "previous": {
+        "bytes": 35632,
+        "tris": 520,
+        "sha256": "40d04fbc10abd7ae0186f553b4e16ab9909a84442a806c3131fb44fdbdd1f1b0"
+      },
+      "bytes": 46256,
+      "tris": 668,
+      "sha256": "d420287a7bf2ed6a264da7032a5bebcc3bbb77b12682b7db52d2da30a4f4610d"
+    },
+    {
+      "file": "towers/siege_trebuchet_lv2.glb",
+      "cardId": "T-02",
+      "previous": {
+        "bytes": 38324,
+        "tris": 562,
+        "sha256": "10f73968169a85c4647226de96e99c37c4b82e87099a48c3204dd127466497a2"
+      },
+      "bytes": 48940,
+      "tris": 710,
+      "sha256": "497645ddad2b5a53ba9b167657bd64c939ecad7354f99d7c7d29dfd8b59ac354"
+    },
+    {
+      "file": "towers/siege_trebuchet_lv3.glb",
+      "cardId": "T-02",
+      "previous": {
+        "bytes": 43044,
+        "tris": 634,
+        "sha256": "d729e75095013d1bc70dd03e6fd68ddb34f33a732d726df4293659c99f97763b"
+      },
+      "bytes": 53660,
+      "tris": 782,
+      "sha256": "444c86a26858987fbc344bd6053ec5c8f21488a51140b3423dd490aae2e9c3b6"
+    },
+    {
+      "file": "towers/ordu_pavilion_lv1.glb",
+      "cardId": "T-03",
+      "previous": {
+        "bytes": 31240,
+        "tris": 460,
+        "sha256": "58d9629c8d3ecff11d9f2175ecc1b5324908cd38e4c062f8bf99ca34246b3b5c"
+      },
+      "bytes": 38500,
+      "tris": 550,
+      "sha256": "b72577e72d1e0776330d8e99a61f7d04ac96e65c86840cd3dc7d1f7894c2e39d"
+    },
+    {
+      "file": "towers/ordu_pavilion_lv2.glb",
+      "cardId": "T-03",
+      "previous": {
+        "bytes": 33376,
+        "tris": 496,
+        "sha256": "c440b625cbdf2c17f7697a1deed537488e6d19669339388052299c899cba7c11"
+      },
+      "bytes": 43156,
+      "tris": 622,
+      "sha256": "4dad5ed9da30f1ea1b9b53a8638e7c21070f826b8d0b894fe68be6c54065e671"
+    },
+    {
+      "file": "towers/ordu_pavilion_lv3.glb",
+      "cardId": "T-03",
+      "previous": {
+        "bytes": 35512,
+        "tris": 532,
+        "sha256": "4b4a481582eb3c9bc1ff73e740b4ca30aa14d4b660696f71a8f01b51c4d698cf"
+      },
+      "bytes": 47816,
+      "tris": 694,
+      "sha256": "8752f959dc6f8dbe4c61a22817cdb8392778d087a9d3f8ebc40f0c2ad0210595"
+    },
+    {
+      "file": "towers/chagatai_rider_lv1.glb",
+      "cardId": "T-04",
+      "previous": {
+        "bytes": 51068,
+        "tris": 734,
+        "sha256": "981cdf173c0469a4c1b4d96b9f962d9b3661210fd52dbaa466b8e17da7d335ff"
+      },
+      "bytes": 51988,
+      "tris": 733,
+      "sha256": "fb8bd8f5f7411de8dc6c8158ef52c922b7da6d1a65b82dae77e5e18997aafa11"
+    },
+    {
+      "file": "towers/chagatai_rider_lv2.glb",
+      "cardId": "T-04",
+      "previous": {
+        "bytes": 52404,
+        "tris": 754,
+        "sha256": "f7382994270ae12c8a2f6e721a168453be9968ace861ec3f3d0f4fa10fc810d3"
+      },
+      "bytes": 53780,
+      "tris": 760,
+      "sha256": "761c1f934c52b6e93968da9d83ddc33fc7fba9c5d58700dafa6629471403941b"
+    },
+    {
+      "file": "towers/chagatai_rider_lv3.glb",
+      "cardId": "T-04",
+      "previous": {
+        "bytes": 53600,
+        "tris": 772,
+        "sha256": "8edc02c96f3ab35cde32726c7a9ae81b9cdfb335f986e884e995a6d2131b55a3"
+      },
+      "bytes": 55436,
+      "tris": 785,
+      "sha256": "590632fdbde069d3daca24bf3753f0d6ce72a6dc899274f0d1941125ec7d46cf"
+    },
+    {
+      "file": "towers/chagatai_antibeast_lv1.glb",
+      "cardId": "T-05",
+      "previous": {
+        "bytes": 40652,
+        "tris": 598,
+        "sha256": "9adb3c75678f26ed4b675c6b72d2be7f41ace05141831e17ebd11c8bb384a90d"
+      },
+      "bytes": 47736,
+      "tris": 700,
+      "sha256": "8e91312c4e40e3d23ee17d27fd13752dd983e2b7d78233f42848871a820a5190"
+    },
+    {
+      "file": "towers/chagatai_antibeast_lv2.glb",
+      "cardId": "T-05",
+      "previous": {
+        "bytes": 43824,
+        "tris": 646,
+        "sha256": "4818dfc98b17d6b5d3e1a79431564f938871a7accd13ea4efc24ee13794c16c0"
+      },
+      "bytes": 50904,
+      "tris": 748,
+      "sha256": "f9bdf63735c94c8e330828e76dc0af74bd1072c847b163e18e5ca8b6b7e1d0f8"
+    },
+    {
+      "file": "towers/chagatai_antibeast_lv3.glb",
+      "cardId": "T-05",
+      "previous": {
+        "bytes": 46996,
+        "tris": 694,
+        "sha256": "9044e4c46009d8210dc09dd806cd9044639fcd6778f02b41910e4ac99f2a4400"
+      },
+      "bytes": 54072,
+      "tris": 796,
+      "sha256": "4e7a413840012dc7d074c5550e3ea9ed9978f633d8b17268ed6087fa8af2bba3"
+    },
+    {
+      "file": "towers/ilkhan_alchemy_lv1.glb",
+      "cardId": "T-06",
+      "previous": {
+        "bytes": 40144,
+        "tris": 600,
+        "sha256": "dc403e19edf06f50a4891f12812ccbdbc3085d3fc02de35e3c654aa909fd2548"
+      },
+      "bytes": 43220,
+      "tris": 620,
+      "sha256": "74598ea0d3a24395d1084a6f94c4d4d8bbd760633bf0a9b805794d99e6a93e21"
+    },
+    {
+      "file": "towers/ilkhan_alchemy_lv2.glb",
+      "cardId": "T-06",
+      "previous": {
+        "bytes": 44308,
+        "tris": 664,
+        "sha256": "4b4eac69dcc4409af1284065be4f1aebac0e4b64588d469c4c58bfba180e8378"
+      },
+      "bytes": 47392,
+      "tris": 684,
+      "sha256": "2e01e44ae4e27a70d063931160ea18eff613fb1f823dc10847ba3cd25a2b0620"
+    },
+    {
+      "file": "towers/ilkhan_alchemy_lv3.glb",
+      "cardId": "T-06",
+      "previous": {
+        "bytes": 48468,
+        "tris": 728,
+        "sha256": "59e9b7617be7b64d3e7b1d79dc0810c989eba54c8034f5281d9121fdab6be39f"
+      },
+      "bytes": 51552,
+      "tris": 748,
+      "sha256": "a159bf5ff5b814c7cacf90c164ac4c56424de3a79f142eb932e2e8b902dc86a3"
+    },
+    {
+      "file": "towers/ilkhan_abbasid_lv1.glb",
+      "cardId": "T-07",
+      "previous": {
+        "bytes": 27600,
+        "tris": 366,
+        "sha256": "656a039201ce74b947b9d8b2b435b1298186f4a92f856b0981facdb551b0c645"
+      },
+      "bytes": 38312,
+      "tris": 506,
+      "sha256": "96f95f9a2ab182944475e7b5a199d051ac9b9d593816d1d42c70cdde3427489d"
+    },
+    {
+      "file": "towers/ilkhan_abbasid_lv2.glb",
+      "cardId": "T-07",
+      "previous": {
+        "bytes": 35664,
+        "tris": 472,
+        "sha256": "ab6018829fcb069cbeb946a6d6c2f1f4395847668318602b83a72b541826ce1f"
+      },
+      "bytes": 46984,
+      "tris": 618,
+      "sha256": "18c98b68b8413b76e850ccf231879c389fb6b2ea4e3884dd179f594e212a2b69"
+    },
+    {
+      "file": "towers/ilkhan_abbasid_lv3.glb",
+      "cardId": "T-07",
+      "previous": {
+        "bytes": 43728,
+        "tris": 578,
+        "sha256": "6549a0434f3b4bea9efa5da1eebe2897580082ba3d1bc1055237c519779f8678"
+      },
+      "bytes": 55660,
+      "tris": 730,
+      "sha256": "23f2007c77699c4ce577a164ab478c1651136f570482107713925bad1c2e821b"
+    },
+    {
+      "file": "towers/goldenhorde_barracks_lv1.glb",
+      "cardId": "T-08",
+      "previous": {
+        "bytes": 39772,
+        "tris": 578,
+        "sha256": "94f504fd4531dd51a3effb8012f2127e247b5670ed44e986d708829d62f7df1a"
+      },
+      "bytes": 42628,
+      "tris": 606,
+      "sha256": "9ff632923dccd6c0c9dc8133b0bf116131bf89f58a3f21f9789ab5b900254941"
+    },
+    {
+      "file": "towers/goldenhorde_barracks_lv2.glb",
+      "cardId": "T-08",
+      "previous": {
+        "bytes": 49088,
+        "tris": 722,
+        "sha256": "0fa696b14aa17876fa9d3eac7eb36a88cbb98c2cb0384276ba89495604010d23"
+      },
+      "bytes": 51940,
+      "tris": 750,
+      "sha256": "ee743c635456b62952942b14b646dad1d7dc7572fb363e2f6b418f2ac8f760e9"
+    },
+    {
+      "file": "towers/goldenhorde_barracks_lv3.glb",
+      "cardId": "T-08",
+      "previous": {
+        "bytes": 51224,
+        "tris": 758,
+        "sha256": "db3759a1ebf61092784c31d951cd2c87b0341dacd497f4f8285b3684ff52dbcb"
+      },
+      "bytes": 53260,
+      "tris": 778,
+      "sha256": "8f6b1ad4d48487032a89e024ed44499cd1ebf244902e99b9e56f9daab807c0c0"
+    },
+    {
+      "file": "towers/goldenhorde_court_lv1.glb",
+      "cardId": "T-09",
+      "previous": {
+        "bytes": 28752,
+        "tris": 418,
+        "sha256": "e62858c92cae3f5a08494bd8070894f2b074d1e06dd0ef7d885ee70646bbc215"
+      },
+      "bytes": 37728,
+      "tris": 524,
+      "sha256": "9d87b1b547ac8a84e3ea2b50a3eff7870407f486e7716efa20339c94877f6aad"
+    },
+    {
+      "file": "towers/goldenhorde_court_lv2.glb",
+      "cardId": "T-09",
+      "previous": {
+        "bytes": 34708,
+        "tris": 514,
+        "sha256": "b4bb5f46c2440f8d57ae65641dc0ab447b66c12deaaf524e1fd7bcde82b8d2ee"
+      },
+      "bytes": 43684,
+      "tris": 620,
+      "sha256": "f265f2d07b8974cb4b950861834e417031a5c82be035f98626f20650fe231673"
+    },
+    {
+      "file": "towers/goldenhorde_court_lv3.glb",
+      "cardId": "T-09",
+      "previous": {
+        "bytes": 40664,
+        "tris": 610,
+        "sha256": "820fc77d7f8170cc24621d015a0f6eb7c62b199e5f1eb7a508d3c075a5fc3d02"
+      },
+      "bytes": 49636,
+      "tris": 716,
+      "sha256": "5b74581a957e966a4686ef3503912acd1d07a996116e48f66ddc31336a0c792b"
+    }
+  ]
+}

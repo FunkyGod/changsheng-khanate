@@ -1,0 +1,25 @@
+# 依赖与构建产物
+node_modules/
+game/node_modules/
+tests/node_modules/
+dist/
+game/dist/
+publish/
+# 测试大体积证据 / 临时产物
+tests/fixtures/
+tests/screenshots/
+tests/reports/
+tests/douyin_actions/
+tests/douyin_actions_full/
+tests/douyin_preview/
+tests/douyin_preview_detail/
+tests/web_screenshots/
+*.log
+# 体积较大的原始分件图（成品原画/模型/评审板已包含）
+assets/concept_art/source/
+# 发布过程临时目录
+.tmp/
+# CLI 过程产物
+.douyin-interact-bridge-cli/
+.dy/
+assets/.model-staging/

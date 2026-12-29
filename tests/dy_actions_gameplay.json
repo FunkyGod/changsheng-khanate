@@ -1,0 +1,8 @@
+{ "steps": [
+ { "id": "enter", "name": "点击自绘入口进入详情", "scene": "feed", "canvas_point": { "x": 0.5, "y": 0.80 }, "gesture": { "type": "tap" }, "expect": { "scene": "detail" } },
+ { "id": "start1", "name": "继续征程进入第1关", "scene": "detail", "canvas_point": { "x": 0.5, "y": 0.629 }, "gesture": { "type": "tap" }, "expect": { "scene": "detail" } },
+ { "id": "build", "name": "选择弓营并点基座建造", "scene": "detail", "canvas_point": { "x": 0.133, "y": 0.823 }, "gesture": { "type": "tap" }, "expect": { "scene": "detail" } },
+ { "id": "slot", "name": "在高地/塔位建造", "scene": "detail", "canvas_point": { "x": 0.227, "y": 0.236 }, "gesture": { "type": "tap" }, "expect": { "scene": "detail" } },
+ { "id": "wave", "name": "提前开波", "scene": "detail", "canvas_point": { "x": 0.5, "y": 0.524 }, "gesture": { "type": "tap" }, "expect": { "scene": "detail" } },
+ { "id": "return", "name": "返回 Feed 后再次点击自绘入口", "scene": "feed-return", "canvas_point": { "x": 0.5, "y": 0.80 }, "gesture": { "type": "tap" }, "expect": { "scene": "detail" } }
+] }

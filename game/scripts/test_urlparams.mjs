@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', args: ['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist'] });
+const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
+const errs = []; page.on('pageerror', e => errs.push(e.message)); page.on('console', m => { if (m.type()==='error') errs.push(m.text()); });
+await page.goto('http://localhost:5177/?reset=1&node=4&speed=3&gold=9999&wave=12&autostart=1', { waitUntil: 'load' });
+await page.waitForTimeout(1600);
+const st = await page.evaluate(() => { const T = window.__gameTest; return { screen: window.__game.screen, battle: T.battle && { phase: T.battle.phase, wave: T.battle.wave, gold: T.battle.gold, speed: T.battle.speed, enemies: T.battle.enemies, render: T.getRenderInfo() } }; });
+console.log(JSON.stringify({ st, errs }));
+await page.screenshot({ path: '../tests/web_screenshots/web_boss_wave.png' });
+await browser.close();

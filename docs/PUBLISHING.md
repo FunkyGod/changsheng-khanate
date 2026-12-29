@@ -126,3 +126,10 @@
 - 抖音小站：task `7724538277298080546` 仍处理成功/已投稿（0.0.1）。
 - TapTap 开发者平台 app `1230622` 仍 draft「未发布」；广告变现仍 `inactive/NOT_ENABLED`、`ad_spaces=[]`（激励计划未签约，需用户本人签约）。
 - TapTap Play、Cloudflare Pages（changsheng.funkygod.vip）、GitHub 均 HTTP 200。
+
+
+### 2026-12-29 21:00（北京时间）回查：第三次驳回后再次修正重提（去除逗号/统一封面）
+
+- 小红书小工具：appId `6b3386538eb436001658c5ab`（名称「布阵小英雄」，简介「点一点，布阵守住营地」，英雄原画图标，沿用旧封面）再次未通过（`status=3`），rejectReason「名称、简介或图标审核不通过」。
+- 再次修正：名称保留「布阵小英雄」，简介改为无标点「点一下布阵守营地」（8/14）；图标沿用英雄原画（512×512，`LFLAVZVMDexUiGPX86FUnX4L2VmipuDiKyjDNsG4_0hWHes.png`）；**新做与名称一致的封面** `publish/materials/cover-xhs-600x800-v2.jpg`（600×800，原画+「布阵小英雄」标题，fileId `red_skill_tool_image/WMO6z3SLcvimUBPAVJLb4cF6Vu6jYjWxw9T9Oxaqvz_J-ms.jpg`）；包体沿用（md5 13cdf146…）；保持免费 `payMode=0` 与非强制自愿赞赏 `rewardEnabled=true`。已按授权直接 `submit --confirm` → 新 appId `6b33af798eb436001658c9c1`，v1.0.0，status=1「审核中」，rejectReason 空（`submit-v5.json`）。
+- 其余平台无变化：TapTap Play/Cloudflare/GitHub 正常；抖音 task `7724538277298080546` 已投稿；TapTap 开发者 app `1230622` 仍 draft（额度拒绝 + 激励计划未签约，广告 ad-config inactive/NOT_ENABLED）。

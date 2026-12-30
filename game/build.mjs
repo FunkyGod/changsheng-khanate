@@ -148,3 +148,22 @@ if (!isXhs && !isTapTapPlay) {
   copyDir(DIST_GAME, DIST_ROOT);
 }
 console.log('[build] done. size: %.2f MB (%s)', (dirSize(OUT) / 1024 / 1024).toFixed(2), OUT);
+
+// [adsense-google] Website-only Google AdSense + sitemap assets
+{
+  const __adsSite = "https://changsheng.funkygod.vip";
+  const __adsWrite = (__dir) => {
+    fs.mkdirSync(__dir, { recursive: true });
+    fs.writeFileSync(path.join(__dir, 'ads.txt'), "google.com, pub-2318476626046237, DIRECT, f08c47fec0942fa0\n");
+    fs.writeFileSync(path.join(__dir, 'sitemap.xml'), "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://changsheng.funkygod.vip/</loc></url>\n</urlset>\n");
+    const __idx = path.join(__dir, 'index.html');
+    if (fs.existsSync(__idx)) {
+      let h = fs.readFileSync(__idx, 'utf8');
+      if (!h.includes('pub-2318476626046237')) {
+        h = h.replace(/<head([^>]*)>/i, '<head$1>\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2318476626046237" crossorigin="anonymous"></script>');
+        fs.writeFileSync(__idx, h);
+      }
+    }
+  };
+  if (!isXhs && !isTapTapPlay) { __adsWrite(DIST_GAME); __adsWrite(DIST_ROOT); }
+}

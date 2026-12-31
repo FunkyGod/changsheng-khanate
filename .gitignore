@@ -35,3 +35,6 @@ assets/refactor_v2/studio/
 deliverables/
 *.bak
 **/_tmp_*.mjs
+
+# 发布工具目录（不应被 publish/ 规则忽略）
+!tools/publish/

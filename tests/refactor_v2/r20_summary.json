@@ -10,16 +10,16 @@
  },
  "packages": {
   "TapTap-H5候选.zip": {
-   "bytes": 16215981,
+   "bytes": 16210187,
    "mb": 15.46,
-   "files": 406,
-   "sha256": "199e275bd347637ae196b691526064b3afbebaed0b915d9a5969411a06669398"
+   "files": 405,
+   "sha256": "addd652cce1ed70f05bb06078ab866729f07645c51bf10b01d3ca83f66b3d7be"
   },
   "TapTap-H5上传包.zip": {
-   "bytes": 16231409,
+   "bytes": 16225577,
    "mb": 15.48,
-   "files": 406,
-   "sha256": "7a31069bfaf8135639b39916eaf679f288b5147db23be9d288215badc264284a"
+   "files": 405,
+   "sha256": "3e5ec8c076fc34c1a6b2ef619eaccdca8460b4e894eff2f7185c4ec06e60adab"
   },
   "小红书小工具候选.zip": {
    "bytes": 3020092,

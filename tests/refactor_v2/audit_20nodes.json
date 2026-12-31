@@ -1,0 +1,421 @@
+{
+  "timestamp": "2026-12-29T11:44:57.227Z",
+  "scope": "static recompute from final wave lists; NOT simulator/product evidence",
+  "rows": [
+    {
+      "file": "level_01_苍狼原.json",
+      "id": "v2_lv01",
+      "waves": 8,
+      "startGold": 240,
+      "killTotal": 1024,
+      "waveBonusTotal": 375,
+      "normalBudget": 1639,
+      "earlyCapSum": 85,
+      "withEarlyMax": 1724,
+      "noW1Max": 1709,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 1639,
+        "withEarly": 85,
+        "kill": 1024
+      }
+    },
+    {
+      "file": "level_02_金帐王庭.json",
+      "id": "v2_lv02",
+      "waves": 10,
+      "startGold": 310,
+      "killTotal": 535,
+      "waveBonusTotal": 730,
+      "normalBudget": 1575,
+      "earlyCapSum": 108,
+      "withEarlyMax": 1683,
+      "noW1Max": 1665,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 1575,
+        "withEarly": 108,
+        "kill": 535
+      }
+    },
+    {
+      "file": "level_03_碎叶七川.json",
+      "id": "v2_lv03",
+      "waves": 12,
+      "startGold": 400,
+      "killTotal": 1183,
+      "waveBonusTotal": 996,
+      "normalBudget": 2579,
+      "earlyCapSum": 129,
+      "withEarlyMax": 2708,
+      "noW1Max": 2689,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 2579,
+        "withEarly": 129,
+        "kill": 1183
+      }
+    },
+    {
+      "file": "level_04_黄金谷·撒兰.json",
+      "id": "v2_lv04",
+      "waves": 12,
+      "startGold": 500,
+      "killTotal": 1270,
+      "waveBonusTotal": 1140,
+      "normalBudget": 2910,
+      "earlyCapSum": 130,
+      "withEarlyMax": 3040,
+      "noW1Max": 3020,
+      "prepMissing": 0,
+      "bossWaves": [
+        12
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 2910,
+        "withEarly": 130,
+        "kill": 1270
+      }
+    },
+    {
+      "file": "level_05_赤沙荒漠.json",
+      "id": "v2_lv05",
+      "waves": 12,
+      "startGold": 570,
+      "killTotal": 1283,
+      "waveBonusTotal": 1044,
+      "normalBudget": 2897,
+      "earlyCapSum": 130,
+      "withEarlyMax": 3027,
+      "noW1Max": 3007,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 2897,
+        "withEarly": 130,
+        "kill": 1283
+      }
+    },
+    {
+      "file": "level_06_雪脊山口.json",
+      "id": "v2_lv06",
+      "waves": 12,
+      "startGold": 660,
+      "killTotal": 1312,
+      "waveBonusTotal": 1068,
+      "normalBudget": 3040,
+      "earlyCapSum": 130,
+      "withEarlyMax": 3170,
+      "noW1Max": 3150,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 3040,
+        "withEarly": 130,
+        "kill": 1312
+      }
+    },
+    {
+      "file": "level_07_五河边境.json",
+      "id": "v2_lv07",
+      "waves": 14,
+      "startGold": 760,
+      "killTotal": 2050,
+      "waveBonusTotal": 1492,
+      "normalBudget": 4302,
+      "earlyCapSum": 150,
+      "withEarlyMax": 4452,
+      "noW1Max": 4432,
+      "prepMissing": 0,
+      "bossWaves": [
+        14
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 4302,
+        "withEarly": 150,
+        "kill": 2050
+      }
+    },
+    {
+      "file": "level_08_星焰高原.json",
+      "id": "v2_lv08",
+      "waves": 12,
+      "startGold": 870,
+      "killTotal": 1827,
+      "waveBonusTotal": 1104,
+      "normalBudget": 3801,
+      "earlyCapSum": 130,
+      "withEarlyMax": 3931,
+      "noW1Max": 3911,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 3801,
+        "withEarly": 130,
+        "kill": 1827
+      }
+    },
+    {
+      "file": "level_09_孔雀绿洲.json",
+      "id": "v2_lv09",
+      "waves": 12,
+      "startGold": 980,
+      "killTotal": 1862,
+      "waveBonusTotal": 1128,
+      "normalBudget": 3970,
+      "earlyCapSum": 130,
+      "withEarlyMax": 4100,
+      "noW1Max": 4080,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 3970,
+        "withEarly": 130,
+        "kill": 1862
+      }
+    },
+    {
+      "file": "level_10_千塔之城·围城.json",
+      "id": "v2_lv10",
+      "waves": 14,
+      "startGold": 1140,
+      "killTotal": 2995,
+      "waveBonusTotal": 1576,
+      "normalBudget": 5711,
+      "earlyCapSum": 150,
+      "withEarlyMax": 5861,
+      "noW1Max": 5841,
+      "prepMissing": 0,
+      "bossWaves": [
+        14
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 5711,
+        "withEarly": 150,
+        "kill": 2995
+      }
+    },
+    {
+      "file": "level_11_双鹰原.json",
+      "id": "v2_lv11",
+      "waves": 12,
+      "startGold": 1240,
+      "killTotal": 2002,
+      "waveBonusTotal": 1164,
+      "normalBudget": 4406,
+      "earlyCapSum": 130,
+      "withEarlyMax": 4536,
+      "noW1Max": 4516,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 4406,
+        "withEarly": 130,
+        "kill": 2002
+      }
+    },
+    {
+      "file": "level_12_玫瑰绿洲·双城.json",
+      "id": "v2_lv12",
+      "waves": 14,
+      "startGold": 1350,
+      "killTotal": 3121,
+      "waveBonusTotal": 1498,
+      "normalBudget": 5969,
+      "earlyCapSum": 150,
+      "withEarlyMax": 6119,
+      "noW1Max": 6099,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 5969,
+        "withEarly": 150,
+        "kill": 3121
+      }
+    },
+    {
+      "file": "level_13_长河草原.json",
+      "id": "v2_lv13",
+      "waves": 12,
+      "startGold": 1480,
+      "killTotal": 2521,
+      "waveBonusTotal": 1200,
+      "normalBudget": 5201,
+      "earlyCapSum": 130,
+      "withEarlyMax": 5331,
+      "noW1Max": 5311,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 5201,
+        "withEarly": 130,
+        "kill": 2521
+      }
+    },
+    {
+      "file": "level_14_黑土平原.json",
+      "id": "v2_lv14",
+      "waves": 12,
+      "startGold": 1620,
+      "killTotal": 2561,
+      "waveBonusTotal": 1224,
+      "normalBudget": 5405,
+      "earlyCapSum": 130,
+      "withEarlyMax": 5535,
+      "noW1Max": 5515,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 5405,
+        "withEarly": 130,
+        "kill": 2561
+      }
+    },
+    {
+      "file": "level_15_黑鹰原野.json",
+      "id": "v2_lv15",
+      "waves": 14,
+      "startGold": 1790,
+      "killTotal": 3746,
+      "waveBonusTotal": 1568,
+      "normalBudget": 7104,
+      "earlyCapSum": 150,
+      "withEarlyMax": 7254,
+      "noW1Max": 7234,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 7104,
+        "withEarly": 150,
+        "kill": 3746
+      }
+    },
+    {
+      "file": "level_16_冰河渡口.json",
+      "id": "v2_lv16",
+      "waves": 15,
+      "startGold": 2000,
+      "killTotal": 4723,
+      "waveBonusTotal": 1890,
+      "normalBudget": 8613,
+      "earlyCapSum": 160,
+      "withEarlyMax": 8773,
+      "noW1Max": 8753,
+      "prepMissing": 0,
+      "bossWaves": [
+        15
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 8613,
+        "withEarly": 160,
+        "kill": 4723
+      }
+    },
+    {
+      "file": "level_17_碧海归帆.json",
+      "id": "v2_lv17",
+      "waves": 15,
+      "startGold": 2230,
+      "killTotal": 4875,
+      "waveBonusTotal": 1800,
+      "normalBudget": 8905,
+      "earlyCapSum": 160,
+      "withEarlyMax": 9065,
+      "noW1Max": 9045,
+      "prepMissing": 0,
+      "bossWaves": [],
+      "finalHasBoss": false,
+      "declared": {
+        "normal": 8905,
+        "withEarly": 160,
+        "kill": 4875
+      }
+    },
+    {
+      "file": "level_18_东溟风暴湾.json",
+      "id": "v2_lv18",
+      "waves": 15,
+      "startGold": 2530,
+      "killTotal": 6287,
+      "waveBonusTotal": 1965,
+      "normalBudget": 10782,
+      "earlyCapSum": 160,
+      "withEarlyMax": 10942,
+      "noW1Max": 10922,
+      "prepMissing": 0,
+      "bossWaves": [
+        15
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 10782,
+        "withEarly": 160,
+        "kill": 6287
+      }
+    },
+    {
+      "file": "level_19_藤江迷雾泽.json",
+      "id": "v2_lv19",
+      "waves": 15,
+      "startGold": 2820,
+      "killTotal": 7950,
+      "waveBonusTotal": 1995,
+      "normalBudget": 12765,
+      "earlyCapSum": 160,
+      "withEarlyMax": 12925,
+      "noW1Max": 12905,
+      "prepMissing": 0,
+      "bossWaves": [
+        15
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 12765,
+        "withEarly": 160,
+        "kill": 7950
+      }
+    },
+    {
+      "file": "level_20_狮王之谷·决战.json",
+      "id": "v2_lv20",
+      "waves": 18,
+      "startGold": 3330,
+      "killTotal": 11616,
+      "waveBonusTotal": 2640,
+      "normalBudget": 17586,
+      "earlyCapSum": 190,
+      "withEarlyMax": 17776,
+      "noW1Max": 17756,
+      "prepMissing": 0,
+      "bossWaves": [
+        18
+      ],
+      "finalHasBoss": true,
+      "declared": {
+        "normal": 17586,
+        "withEarly": 190,
+        "kill": 11616
+      }
+    }
+  ],
+  "problems": []
+}

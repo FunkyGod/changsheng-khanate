@@ -1,0 +1,47 @@
+[
+  {
+    "assetId": "enemy_xiliao_foot",
+    "level": 1,
+    "file": "enemy_xiliao_foot.png",
+    "map": "enemy_xiliao_foot.json",
+    "sha256": "ced7eb83809e8710252b08b7fd2d759df1479e98286118dd6994d2baafb5c9ae",
+    "bytes": 433844,
+    "count": 224
+  },
+  {
+    "assetId": "siege_trebuchet",
+    "level": 1,
+    "file": "siege_trebuchet_lv1.png",
+    "map": "siege_trebuchet_lv1.json",
+    "sha256": "e3510aebeaf57549320878803f9cbcc3918280ddcc514e51e88abc9da05973a9",
+    "bytes": 95980,
+    "count": 112
+  },
+  {
+    "assetId": "siege_trebuchet",
+    "level": 2,
+    "file": "siege_trebuchet_lv2.png",
+    "map": "siege_trebuchet_lv2.json",
+    "sha256": "2605c9081a9c972c350bc234d427b17d2fb1065a56f4da1e60d7082d4dc85bec",
+    "bytes": 96049,
+    "count": 112
+  },
+  {
+    "assetId": "siege_trebuchet",
+    "level": 3,
+    "file": "siege_trebuchet_lv3.png",
+    "map": "siege_trebuchet_lv3.json",
+    "sha256": "0793a1ee9a9f82dd6c6bda739e453a7d164c966e2b655ee61df572f82535dc26",
+    "bytes": 95358,
+    "count": 112
+  },
+  {
+    "assetId": "enemy_xiliao_archer",
+    "level": 1,
+    "file": "enemy_xiliao_archer.png",
+    "map": "enemy_xiliao_archer.json",
+    "sha256": "11f2660d25ea930e581cbcc348d82f219fadb288a4ac0fd28aa77d6813c35f85",
+    "bytes": 412223,
+    "count": 224
+  }
+]

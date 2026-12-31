@@ -25,7 +25,7 @@ const srv = http.createServer((req, res) => {
 });
 await new Promise((r) => srv.listen(0, '127.0.0.1', r));
 const port = srv.address().port;
-const chromePath = process.env.CHROME_PATH || 'C:/Users/11316/AppData/Local/ms-playwright/chromium-1255/chrome-win64/chrome.exe';
+const chromePath = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const browser = await chromium.launch({ executablePath: chromePath, args: ['--enable-unsafe-swiftshader'] });
 
 const results = [];

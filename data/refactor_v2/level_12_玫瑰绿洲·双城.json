@@ -1,0 +1,751 @@
+{
+  "$schema": "refactor_v2/level_contract@1.2 — 竖屏塔防关卡契约（N01 冻结样板推广；坐标 x:0-100/y:0-178，9:16）",
+  "level": {
+    "id": "v2_lv12",
+    "name": "玫瑰绿洲·双城",
+    "env": "siege_wall",
+    "act": 2,
+    "parTimeSec": 240,
+    "castleHp": 20,
+    "startGold": 1350,
+    "commandCap": 12,
+    "waveCount": 14,
+    "boss": null,
+    "win": "守住 14 波且城防 > 0",
+    "lose": "城防降至 0"
+  },
+  "world": {
+    "w": 100.0,
+    "h": 178.0,
+    "aspect": "9:16",
+    "roadWidth": 6.0,
+    "viewport": {
+      "battlefieldShareMin": 0.78
+    },
+    "fit": {
+      "base": "scale = min(屏宽/100, 屏高×0.78/178)；首关默认稳定全图视角",
+      "touch": "触控热区独立于模型几何且 ≥44px；塔位中心投影间距 ≥44px（min_gap 16u 保证）"
+    }
+  },
+  "road": {
+    "entry": {
+      "x": 14,
+      "y": 2,
+      "dir": "down",
+      "note": "敌营入口（模板路型自动生成）"
+    },
+    "castleGate": {
+      "x": 50,
+      "y": 170
+    },
+    "waypoints": [
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        82,
+        46
+      ],
+      [
+        82,
+        62
+      ],
+      [
+        90,
+        74
+      ],
+      [
+        72,
+        88
+      ],
+      [
+        88,
+        102
+      ],
+      [
+        60,
+        108
+      ],
+      [
+        50,
+        76
+      ],
+      [
+        28,
+        90
+      ],
+      [
+        28,
+        108
+      ],
+      [
+        46,
+        124
+      ],
+      [
+        68,
+        138
+      ],
+      [
+        68,
+        152
+      ],
+      [
+        50,
+        162
+      ],
+      [
+        50,
+        170
+      ]
+    ],
+    "routes": null,
+    "multiRoute": false,
+    "moveRule": "多路图敌人按组分配路线（routes 顺序轮转）；沿中心线行进，不可穿越禁建区/塔位"
+  },
+  "castle": {
+    "x": 50,
+    "y": 174,
+    "w": 22,
+    "h": 8,
+    "hp": 20
+  },
+  "noBuildZones": [
+    {
+      "id": "rock_0",
+      "shape": "circle",
+      "x": 8,
+      "y": 20,
+      "r": 5,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "rock_1",
+      "shape": "circle",
+      "x": 31,
+      "y": 57,
+      "r": 6,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "rock_2",
+      "shape": "circle",
+      "x": 54,
+      "y": 94,
+      "r": 7,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    }
+  ],
+  "pads": [
+    {
+      "id": "P01",
+      "x": 42.6,
+      "y": 95.9,
+      "role": "straight",
+      "distToRoad": 12.8,
+      "coverageLen@range22": 95.0,
+      "coversSegments": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P02",
+      "x": 53,
+      "y": 115,
+      "role": "focus",
+      "distToRoad": 9.9,
+      "coverageLen@range22": 69.0,
+      "coversSegments": [
+        8,
+        9,
+        12,
+        13
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P03",
+      "x": 50.0,
+      "y": 142.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 68.5,
+      "coversSegments": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P04",
+      "x": 65,
+      "y": 81,
+      "role": "focus",
+      "distToRoad": 9.9,
+      "coverageLen@range22": 66.5,
+      "coversSegments": [
+        6,
+        7,
+        9,
+        10
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P05",
+      "x": 72,
+      "y": 62,
+      "role": "focus",
+      "distToRoad": 10.0,
+      "coverageLen@range22": 55.5,
+      "coversSegments": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P06",
+      "x": 95,
+      "y": 95,
+      "role": "focus",
+      "distToRoad": 9.9,
+      "coverageLen@range22": 51.5,
+      "coversSegments": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P07",
+      "x": 30.2,
+      "y": 15.2,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 51.0,
+      "coversSegments": [
+        0,
+        1,
+        2
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P08",
+      "x": 76.7,
+      "y": 117.7,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 47.0,
+      "coversSegments": [
+        7,
+        8,
+        9,
+        13
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P09",
+      "x": 95.0,
+      "y": 54.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 40.0,
+      "coversSegments": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P10",
+      "x": 48.0,
+      "y": 45.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 38.5,
+      "coversSegments": [
+        1,
+        2,
+        3
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P11",
+      "x": 48.0,
+      "y": 19.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 38.0,
+      "coversSegments": [
+        1,
+        2,
+        3
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    }
+  ],
+  "units_v2_ref": "combat_schema_v2.json#verifiedBaseline.units（基线数值唯一来源）",
+  "balanceRef": "combat_schema_v2.json @1.1",
+  "waves": [
+    {
+      "n": 1,
+      "prepareSeconds": 10,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 5,
+          "interval": 2.4
+        }
+      ],
+      "bossId": null,
+      "bonus": 55
+    },
+    {
+      "n": 2,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 7,
+          "interval": 1.6
+        },
+        {
+          "enemy": "enemy_rum_ghazi",
+          "count": 2,
+          "interval": 1.6
+        }
+      ],
+      "bossId": null,
+      "bonus": 63
+    },
+    {
+      "n": 3,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rum_ghazi",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_wall_catapult",
+          "count": 2,
+          "interval": 2.2
+        }
+      ],
+      "bossId": null,
+      "bonus": 71
+    },
+    {
+      "n": 4,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 8,
+          "interval": 1.0
+        },
+        {
+          "enemy": "enemy_crusader_knight",
+          "count": 1,
+          "interval": 1.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 79
+    },
+    {
+      "n": 5,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 5,
+          "interval": 1.4
+        },
+        {
+          "enemy": "enemy_rum_ghazi",
+          "count": 5,
+          "interval": 1.1
+        }
+      ],
+      "bossId": null,
+      "bonus": 87
+    },
+    {
+      "n": 6,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_crusader_knight",
+          "count": 2,
+          "interval": 2.4
+        },
+        {
+          "enemy": "enemy_wall_catapult",
+          "count": 5,
+          "interval": 1.4
+        }
+      ],
+      "bossId": null,
+      "bonus": 95
+    },
+    {
+      "n": 7,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 10,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 3,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 5,
+          "interval": 1.3
+        }
+      ],
+      "bossId": null,
+      "bonus": 103
+    },
+    {
+      "n": 8,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 12,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_crusader_knight",
+          "count": 3,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_rum_ghazi",
+          "count": 8,
+          "interval": 0.9
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 1,
+          "interval": 5.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 111
+    },
+    {
+      "n": 9,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 14,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 4,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 6,
+          "interval": 1.3
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 1,
+          "interval": 5.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 119
+    },
+    {
+      "n": 10,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 16,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_crusader_knight",
+          "count": 4,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_rum_ghazi",
+          "count": 9,
+          "interval": 0.9
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 1,
+          "interval": 5.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 127
+    },
+    {
+      "n": 11,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_arab_levy",
+          "count": 18,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 5,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 6,
+          "interval": 1.3
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 2,
+          "interval": 5.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 135
+    },
+    {
+      "n": 12,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_crusader_knight",
+          "count": 4,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_wall_catapult",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 1,
+          "interval": 6.0
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 2,
+          "interval": 4.5
+        }
+      ],
+      "bossId": null,
+      "bonus": 143
+    },
+    {
+      "n": 13,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 1,
+          "interval": 6.0
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 2,
+          "interval": 4.5
+        }
+      ],
+      "bossId": null,
+      "bonus": 151
+    },
+    {
+      "n": 14,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_crusader_knight",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_rum_ghazi",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 1,
+          "interval": 6.0
+        },
+        {
+          "enemy": "enemy_syrian_cleric",
+          "count": 2,
+          "interval": 4.5
+        }
+      ],
+      "bossId": null,
+      "bonus": 159
+    }
+  ],
+  "economy_v2": {
+    "killGoldTable": {
+      "enemy_desert_assassin": 14,
+      "enemy_arab_levy": 9,
+      "enemy_rum_ghazi": 12,
+      "enemy_abbasid_shield": 20,
+      "enemy_crusader_knight": 24,
+      "enemy_wall_catapult": 30,
+      "enemy_syrian_cleric": 23
+    },
+    "killCoefficientK": 0.678,
+    "earlyWaveBonus": {
+      "formula": "floor(min(prepareSeconds×2, 波奖×50%, 40))",
+      "trigger": "玩家真正按下「提前开波」按钮，每波限 1 次",
+      "perWaveCapTable": {
+        "W1": 20,
+        "W2": 10,
+        "W3": 10,
+        "W4": 10,
+        "W5": 10,
+        "W6": 10,
+        "W7": 10,
+        "W8": 10,
+        "W9": 10,
+        "W10": 10,
+        "W11": 10,
+        "W12": 10,
+        "W13": 10,
+        "W14": 10
+      },
+      "perWavePrepareSeconds": {
+        "W1": 10,
+        "W2": 5,
+        "W3": 5,
+        "W4": 5,
+        "W5": 5,
+        "W6": 5,
+        "W7": 5,
+        "W8": 5,
+        "W9": 5,
+        "W10": 5,
+        "W11": 5,
+        "W12": 5,
+        "W13": 5,
+        "W14": 5
+      },
+      "auditRule": "发放次数==提前开波次数；金额≤floor(min(prepareSeconds×2,波奖×50%,40))"
+    },
+    "budgetExact": {
+      "startGold": 1350,
+      "killGoldTotal": 3121,
+      "waveBonusTotal": 1498,
+      "normalBudget": 5969,
+      "earlyRewardMaxAll": 150,
+      "theoreticalMax": 6119,
+      "reconcileNote": "k=0.678 使 v2 总收入 == 旧版闭环预算 6462G 口径"
+    },
+    "sellRefund": 0.75
+  },
+  "envMechanic": "siege_wall",
+  "uiContract": {
+    "hud": [
+      "城防 20/20",
+      "倒计时",
+      "金币",
+      "第n/N波",
+      "暂停/倍速"
+    ],
+    "buildBar": "底部 5 格建造栏",
+    "waveBanner": "波次标题+提示居中 2.5s"
+  }
+}

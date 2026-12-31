@@ -1,0 +1,413 @@
+{
+  "world": [
+    100,
+    178
+  ],
+  "bleed": [
+    16,
+    0,
+    16,
+    0
+  ],
+  "sprites": [
+    {
+      "id": "royal_yurt",
+      "x": 21,
+      "y": 10,
+      "width": 277,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "stockade",
+      "x": 330,
+      "y": 78,
+      "width": 300,
+      "height": 232,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "wood_beacon",
+      "x": 713,
+      "y": 10,
+      "width": 174,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "tug",
+      "x": 984,
+      "y": 10,
+      "width": 271,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "lapis_gate",
+      "x": 10,
+      "y": 391,
+      "width": 300,
+      "height": 239,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "adobe_beacon",
+      "x": 353,
+      "y": 330,
+      "width": 253,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "sandstone",
+      "x": 650,
+      "y": 364,
+      "width": 300,
+      "height": 266,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "palms",
+      "x": 970,
+      "y": 341,
+      "width": 300,
+      "height": 289,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "ice_pines",
+      "x": 22,
+      "y": 650,
+      "width": 275,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "dome",
+      "x": 346,
+      "y": 650,
+      "width": 268,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "sail",
+      "x": 663,
+      "y": 650,
+      "width": 274,
+      "height": 300,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    },
+    {
+      "id": "mangrove",
+      "x": 970,
+      "y": 662,
+      "width": 300,
+      "height": 288,
+      "foot": [
+        0.5,
+        0.96
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "court.webp",
+      "width": 1320,
+      "height": 1780,
+      "sha256": "ae647d8083fb38e839c019779f7396fb4e6e8a471bceaca6e95df417ddf7a7aa",
+      "bytes": 262756
+    },
+    {
+      "file": "red_sands.webp",
+      "width": 1320,
+      "height": 1780,
+      "sha256": "39c62b113ce6591686a15e044f938871d82121e90092c7f3d3d8d69d6f49f400",
+      "bytes": 201458
+    },
+    {
+      "file": "frost.webp",
+      "width": 1320,
+      "height": 1780,
+      "sha256": "0627e4c1879157e17211c10381fd9cd4959fc83e442587f4f441e1b999c58894",
+      "bytes": 259992
+    },
+    {
+      "file": "jungle.webp",
+      "width": 1320,
+      "height": 1780,
+      "sha256": "b7590f3cb7fa1cc7cf31c17124ec57cb23488243d3616945f27176b8ff542479",
+      "bytes": 291356
+    },
+    {
+      "file": "props.png",
+      "width": 1280,
+      "height": 960,
+      "sha256": "775acee5335ad874d3b0fb8e14fcb71462b3bfce01d2ccf522d6cfe4bbf97e23",
+      "bytes": 1990367
+    }
+  ],
+  "routes": [
+    {
+      "id": "v2_lv02",
+      "name": "金帐王庭",
+      "act": 0,
+      "env": "clear",
+      "ground": "court.webp",
+      "allow": [
+        "royal_yurt",
+        "stockade",
+        "wood_beacon",
+        "tug"
+      ]
+    },
+    {
+      "id": "v2_lv03",
+      "name": "碎叶七川",
+      "act": 1,
+      "env": "sandstorm",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "adobe_beacon",
+        "sandstone",
+        "palms"
+      ]
+    },
+    {
+      "id": "v2_lv04",
+      "name": "黄金谷·撒兰",
+      "act": 1,
+      "env": "sandstorm",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "adobe_beacon",
+        "sandstone",
+        "dome"
+      ]
+    },
+    {
+      "id": "v2_lv05",
+      "name": "赤沙荒漠",
+      "act": 1,
+      "env": "sandstorm",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "adobe_beacon",
+        "sandstone"
+      ]
+    },
+    {
+      "id": "v2_lv06",
+      "name": "雪脊山口",
+      "act": 1,
+      "env": "sandstorm",
+      "ground": "frost.webp",
+      "allow": [
+        "adobe_beacon",
+        "sandstone",
+        "ice_pines"
+      ]
+    },
+    {
+      "id": "v2_lv07",
+      "name": "五河边境",
+      "act": 1,
+      "env": "sandstorm",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "sandstone",
+        "palms"
+      ]
+    },
+    {
+      "id": "v2_lv08",
+      "name": "星焰高原",
+      "act": 2,
+      "env": "siege_wall",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "adobe_beacon",
+        "dome"
+      ]
+    },
+    {
+      "id": "v2_lv09",
+      "name": "孔雀绿洲",
+      "act": 2,
+      "env": "siege_wall",
+      "ground": "jungle.webp",
+      "allow": [
+        "lapis_gate",
+        "palms",
+        "dome"
+      ]
+    },
+    {
+      "id": "v2_lv10",
+      "name": "千塔之城·围城",
+      "act": 2,
+      "env": "siege_wall",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "adobe_beacon",
+        "dome"
+      ]
+    },
+    {
+      "id": "v2_lv11",
+      "name": "双鹰原",
+      "act": 2,
+      "env": "siege_wall",
+      "ground": "court.webp",
+      "allow": [
+        "stockade",
+        "tug",
+        "dome"
+      ]
+    },
+    {
+      "id": "v2_lv12",
+      "name": "玫瑰绿洲·双城",
+      "act": 2,
+      "env": "siege_wall",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "palms",
+        "dome"
+      ]
+    },
+    {
+      "id": "v2_lv13",
+      "name": "长河草原",
+      "act": 3,
+      "env": "ice_river",
+      "ground": "court.webp",
+      "allow": [
+        "stockade",
+        "tug",
+        "ice_pines"
+      ]
+    },
+    {
+      "id": "v2_lv14",
+      "name": "黑土平原",
+      "act": 3,
+      "env": "ice_river",
+      "ground": "frost.webp",
+      "allow": [
+        "stockade",
+        "wood_beacon",
+        "ice_pines"
+      ]
+    },
+    {
+      "id": "v2_lv15",
+      "name": "黑鹰原野",
+      "act": 3,
+      "env": "ice_river",
+      "ground": "frost.webp",
+      "allow": [
+        "stockade",
+        "tug",
+        "ice_pines"
+      ]
+    },
+    {
+      "id": "v2_lv16",
+      "name": "冰河渡口",
+      "act": 3,
+      "env": "ice_river",
+      "ground": "frost.webp",
+      "allow": [
+        "stockade",
+        "ice_pines"
+      ]
+    },
+    {
+      "id": "v2_lv17",
+      "name": "碧海归帆",
+      "act": 3,
+      "env": "ice_river",
+      "ground": "frost.webp",
+      "allow": [
+        "ice_pines",
+        "sail"
+      ]
+    },
+    {
+      "id": "v2_lv18",
+      "name": "东溟风暴湾",
+      "act": 4,
+      "env": "typhoon",
+      "ground": "jungle.webp",
+      "allow": [
+        "sail",
+        "mangrove"
+      ]
+    },
+    {
+      "id": "v2_lv19",
+      "name": "藤江迷雾泽",
+      "act": 4,
+      "env": "jungle_mud",
+      "ground": "jungle.webp",
+      "allow": [
+        "mangrove",
+        "tug"
+      ]
+    },
+    {
+      "id": "v2_lv20",
+      "name": "狮王之谷·决战",
+      "act": 4,
+      "env": "feigned_retreat",
+      "ground": "red_sands.webp",
+      "allow": [
+        "lapis_gate",
+        "adobe_beacon",
+        "sandstone",
+        "tug"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "r10_before": {
+    "9": [
+      [
+        "enemy_viet_ambusher",
+        10,
+        1.17
+      ],
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.9
+      ],
+      [
+        "enemy_viet_ambusher",
+        4,
+        1.79
+      ]
+    ],
+    "12": [
+      [
+        "enemy_delhi_skirmisher",
+        14,
+        1.17
+      ],
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.9
+      ],
+      [
+        "enemy_viet_ambusher",
+        7,
+        1.24
+      ]
+    ],
+    "13": [
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.48
+      ],
+      [
+        "enemy_viet_ambusher",
+        4,
+        1.66
+      ],
+      [
+        "enemy_java_war_elephant",
+        1,
+        8.28
+      ]
+    ],
+    "14": [
+      [
+        "enemy_java_war_elephant",
+        5,
+        1.8
+      ],
+      [
+        "enemy_viet_ambusher",
+        6,
+        1.2
+      ],
+      [
+        "enemy_java_war_elephant",
+        2,
+        6.0
+      ]
+    ]
+  },
+  "budget": {
+    "killGoldTotal": {
+      "r10": 6583,
+      "r11": 6459
+    },
+    "normalBudget": {
+      "r10": 11398,
+      "r11": 11274
+    },
+    "theoreticalMax": 11434
+  }
+}

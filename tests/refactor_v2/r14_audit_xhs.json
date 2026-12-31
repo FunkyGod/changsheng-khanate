@@ -1,0 +1,218 @@
+{
+  "suite": "platform_xhs",
+  "startedAt": "2026-12-30T11:39:10.749Z",
+  "finishedAt": "2026-12-30T11:39:11.263Z",
+  "summary": {
+    "PASS": 25,
+    "FAIL": 4,
+    "WARN": 2,
+    "PENDING": 0,
+    "INFO": 3
+  },
+  "results": [
+    {
+      "status": "INFO",
+      "section": "小红书小工具 zip 审计",
+      "name": "审计对象",
+      "detail": "dist\\refactor-v2-candidate-r14\\xhs.zip sha256=886451464797eabd7d11bc3078895992a39db54a520c276f6ecc2fbd999fc6ad"
+    },
+    {
+      "status": "PASS",
+      "section": "小红书小工具 zip 审计",
+      "name": "zip 可读取",
+      "detail": "文件数=140, 体积=4.96 MiB"
+    },
+    {
+      "status": "PASS",
+      "section": "小红书小工具 zip 审计",
+      "name": "Skill 硬限：zip ≤10 MiB",
+      "detail": ""
+    },
+    {
+      "status": "WARN",
+      "section": "小红书小工具 zip 审计",
+      "name": "zip 超过建议目标 2 MiB",
+      "detail": "4.96 MiB"
+    },
+    {
+      "status": "PASS",
+      "section": "小红书小工具 zip 审计",
+      "name": "Skill audit_artifact.py 通过",
+      "detail": "WARN: xhs.zip: zip is 4.96 MiB; recommended target is 2 MiB\r | PASS: 140 file(s), 1 warning(s)"
+    },
+    {
+      "status": "PASS",
+      "section": "小红书小工具 zip 审计",
+      "name": "zip 根目录存在 index.html（无多套一层目录）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "小红书小工具 zip 审计",
+      "name": "无禁止文件（node_modules/.git/.DS_Store/*.map/构建配置）",
+      "detail": ""
+    },
+    {
+      "status": "FAIL",
+      "section": "小红书小工具 zip 审计",
+      "name": "仅含 zip-artifact-spec §2 支持的文件类型",
+      "detail": "不支持: README.md, assets/fidelity/boss_baghdad_p1.glb, assets/fidelity/boss_baghdad_p2.glb, assets/fidelity/boss_bahadur_p1.glb, assets/fidelity/boss_bahadur_p2.glb, assets/fidelity/boss_baibars_p2.glb, assets/fidelity/boss_baibars_p3.glb, assets/fidelity/boss_bela_p1.glb, assets/fidelity/boss_bela_p2.glb, assets/fidelity/boss_hojo_p1.glb"
+    },
+    {
+      "status": "PASS",
+      "section": "小红书小工具 zip 审计",
+      "name": "仅有一个入口 index.html",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "含 <!DOCTYPE html>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "html lang=\"zh-CN\"",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "charset=UTF-8",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "viewport 含 width=device-width / viewport-fit=cover",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无 <base href>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无 iframe/object",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "未自建 CSP meta",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无 <a download>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无 target=\"_blank\"",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "index.html 无外部域名资源引用",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "index.html 资源均非以 / 开头的绝对路径",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无内联 <script> 内容（容器 CSP 禁止 unsafe-inline）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "脚本均为经典脚本（无 type=\"module\"）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无行内事件属性（onclick 等）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "无 javascript: URI",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "index.html 与容器 CSP 检查",
+      "name": "index.html 引用的本地资源均在包内",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "JS 兼容性与禁用能力扫描",
+      "name": "包内含 JS 脚本",
+      "detail": ""
+    },
+    {
+      "status": "FAIL",
+      "section": "JS 兼容性与禁用能力扫描",
+      "name": "JS 均为可解析的 ES2017 经典脚本（Chrome 61 基线）",
+      "detail": "assets/fidelity/jelme-draw.js: 'import' and 'export' may appear only with 'sourceType: module' (3:0) @3:0; assets/fidelity/trebuchet09.js: 'import' and 'export' may appear only with 'sourceType: module' (2:0) @2:0; assets/regions/terrain08.js: 'import' and 'export' may appear only with 'sourceType: module' (3:0) @3:0; assets/v2.js: Unexpected token (3710:7214) @3710:7214; jelme-draw-shim.js: 'import' and 'export' may appear only with 'sourceType: module' (2:0) @2:0; terrain08-shim.js: 'import' and 'export' may appear only with 'sourceType: module' (3:0) @3:0; trebuchet09-shim.js: 'import' and 'export' may appear only with 'sourceType: module' (2:0) @2:0"
+    },
+    {
+      "status": "WARN",
+      "section": "JS 兼容性与禁用能力扫描",
+      "name": "JS 兼容性提示（可能为误报/需转译确认）",
+      "detail": "assets/fidelity/jelme-draw.js ES export; assets/fidelity/trebuchet09.js ES export; assets/regions/terrain08.js ES export; assets/v2.js Array.at (ES2022 运行时 API，需核实是否业务方法); jelme-draw-shim.js ES export; terrain08-shim.js ES export; trebuchet09-shim.js ES export"
+    },
+    {
+      "status": "FAIL",
+      "section": "JS 兼容性与禁用能力扫描",
+      "name": "未使用容器禁用 Web API（fetch/Worker/WASM/eval 等）",
+      "detail": "assets/v2.js:1 fetch() 网络请求"
+    },
+    {
+      "status": "PASS",
+      "section": "CSS / 图片 / Base64 体积",
+      "name": "CSS 无外链/缺失资源",
+      "detail": ""
+    },
+    {
+      "status": "FAIL",
+      "section": "CSS / 图片 / Base64 体积",
+      "name": "CSS 兼容 Chrome 61 基线：未使用 inset 简写（Chrome 87+）",
+      "detail": "命中 6 处（如 inset:0, inset:0, inset:0）；缺少 top/right/bottom/left 回退，旧 WebView 定位会失效"
+    },
+    {
+      "status": "PASS",
+      "section": "CSS / 图片 / Base64 体积",
+      "name": "无单条 Base64 >1 MiB",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "section": "CSS / 图片 / Base64 体积",
+      "name": "最大文本文件",
+      "detail": "assets/v2.js=586KB, data/fidelity-overrides.json=114KB, data/balance_ref.json=30KB, data/content_manifest.json=27KB, data/runtime_mechanics.json=23KB"
+    },
+    {
+      "status": "INFO",
+      "section": "CSS / 图片 / Base64 体积",
+      "name": "未验证项",
+      "detail": "真机/模拟器运行、GPU 性能、平台在线文档能力校验未在本脚本内执行（不登录/不上传）"
+    }
+  ]
+}

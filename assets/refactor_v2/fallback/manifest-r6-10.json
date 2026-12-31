@@ -1,0 +1,80 @@
+[
+  {
+    "assetId": "chagatai_fireox",
+    "level": 1,
+    "modelLevel": 4,
+    "phase": null,
+    "file": "r6_chagatai_fireox_lv4.png",
+    "map": "r6_chagatai_fireox_lv4.json",
+    "sha256": "455bbb6a447d51d3ea6fc443ce28a6bacc313ce3a8cf16f7aff53ec2523223f2",
+    "bytes": 466486,
+    "count": 224,
+    "mapSha256": "eb9aa850949ebbf801f7db9cae495e72f916fc32289602b4443560e3209b8ada",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "chagatai_fireox",
+    "level": 2,
+    "modelLevel": 5,
+    "phase": null,
+    "file": "r6_chagatai_fireox_lv5.png",
+    "map": "r6_chagatai_fireox_lv5.json",
+    "sha256": "b4eff4f11c738bb277a751a8debf3c4e7f57a2ba18e50d478da2ffbbb51405ee",
+    "bytes": 482839,
+    "count": 224,
+    "mapSha256": "f538a7dfa056ef437f954b00ce368733f12035b82f7e32801f36633b2e329719",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "chagatai_fireox",
+    "level": 3,
+    "modelLevel": 6,
+    "phase": null,
+    "file": "r6_chagatai_fireox_lv6.png",
+    "map": "r6_chagatai_fireox_lv6.json",
+    "sha256": "ca7112254553053d394914aeba321c383583f93a0ceb8f7786d60124654869db",
+    "bytes": 504229,
+    "count": 224,
+    "mapSha256": "fe451cbefd83fc7603221eda94f481519d19672c468c38b55a8989597affb8f3",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "rum_vassal_camp",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_rum_vassal_camp_lv1.png",
+    "map": "r6_rum_vassal_camp_lv1.json",
+    "sha256": "6565e95bebde9cff78ddc2e65288aae6d9c3c27a08779f02a167d06e445770f3",
+    "bytes": 495652,
+    "count": 224,
+    "mapSha256": "ad65aa6b5f738b9ac8f3e914a59152bc2a61c14e1d2bc118c0fd02111ce22137",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "rum_vassal_camp",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": null,
+    "file": "r6_rum_vassal_camp_lv2.png",
+    "map": "r6_rum_vassal_camp_lv2.json",
+    "sha256": "8bbce8721c7980e34d02e51aa6725baca8379ccda7bcb6ab1a90c8bfabb9e17c",
+    "bytes": 609871,
+    "count": 224,
+    "mapSha256": "531eff27031f3f655d46b0d3539e2b1d03fbf302a53a892d8599b0d613f84cf4",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "rum_vassal_camp",
+    "level": 3,
+    "modelLevel": 3,
+    "phase": null,
+    "file": "r6_rum_vassal_camp_lv3.png",
+    "map": "r6_rum_vassal_camp_lv3.json",
+    "sha256": "bb21521e258df1ce7ea818bc4905009dc5309f2f37cb9a318e9c08e089657104",
+    "bytes": 543229,
+    "count": 224,
+    "mapSha256": "1924ebffe439ab94f173786b5558c14557cd50112fdff342fddbc1af4fff9e06",
+    "releaseTime": 0.32
+  }
+]

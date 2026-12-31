@@ -92,7 +92,7 @@ export const Platform = {
         });
         return true;
       }
-      if (this.dy && typeof this.dy.createRewardedVideoAd === 'function') {
+      if (!__NO_AD_SDK__ && this.dy && typeof this.dy.createRewardedVideoAd === 'function') {
         const ad = this.dy.createRewardedVideoAd({ adUnitId: slot });
         const close = (res) => {
           if (handled) return; handled = true;

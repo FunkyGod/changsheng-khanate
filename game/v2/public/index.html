@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>长生天之弓·汗国纪元</title>
+<link rel="icon" type="image/png" href="./assets/ui/favicon.png">
+<link rel="stylesheet" href="./assets/v2.css">
+<link rel="stylesheet" href="./assets/ui/clarity.css">
+</head>
+<body>
+<div id="app">
+  <!-- 首页 -->
+  <div id="screen-home" class="screen">
+    <div id="home-art"></div>
+    <img id="home-title" src="./assets/ui/title.png" alt="长生天之弓·汗国纪元">
+    <div id="home-zone">序&nbsp;&nbsp;章&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;苍 狼 原</div>
+    <div id="home-main">
+      <button id="btn-start" class="plaque primary" data-t="start"><span class="ui-icon" style="width:24px;height:24px;background-size:288px 24px;background-position:-120px 0"></span>出 征 守 城</button>
+      <button id="btn-continue" class="plaque hidden">继 续 战 斗</button>
+      <div class="home-row">
+        <button class="plaque" id="btn-roster" data-t="roster"><span class="ui-icon" style="width:20px;height:20px;background-size:240px 20px;background-position:-140px 0"></span>名将图鉴</button>
+        <button class="plaque" id="btn-realm" data-t="realm">汗国经营</button>
+        <button class="plaque" id="btn-guide" data-t="guide"><span class="ui-icon" style="width:20px;height:20px;background-size:240px 20px;background-position:-120px 0"></span>军阵要略</button>
+      </div>
+      <div id="home-record"></div>
+    </div>
+    <button id="btn-settings-home" class="gear" aria-label="设置"><span class="ui-icon" style="width:24px;height:24px;background-size:288px 24px;background-position:-96px 0;margin:auto"></span></button>
+  </div>
+
+  <!-- 选关（首关样板：单关 + 占位） -->
+  <div id="screen-select" class="screen hidden">
+    <div class="sel-head safe-top">
+      <button class="icon-btn" id="btn-select-back" aria-label="返回">‹</button>
+      <b>汗国舆图 · 选择战场</b>
+    </div>
+    <div class="sel-list" id="select-list"></div>
+  </div>
+
+  <!-- 战斗 -->
+  <div id="screen-battle" class="screen hidden">
+    <div id="battle-hud" class="safe-top">
+      <div class="hud-left">
+        <span class="ui-icon" style="width:18px;height:18px;background-size:216px 18px;background-position:0 0"></span><span class="hud-label">城防</span>
+        <b id="hud-hp">20/20</b>
+        <div id="hud-hpbar"><i id="hud-hpfill"></i></div>
+      </div>
+      <div class="hud-mid">
+        <b id="hud-timer">03:00</b>
+        <span id="hud-wave">布防阶段</span>
+      </div>
+      <div class="hud-right">
+        <span class="ui-icon" style="width:18px;height:18px;background-size:216px 18px;background-position:-18px 0"></span><b id="hud-gold">240</b>
+        <button id="btn-speed" class="hud-btn" aria-label="倍速">1×</button>
+        <button id="btn-pause" class="hud-btn" aria-label="暂停">Ⅱ</button>
+      </div>
+    </div>
+    <div id="stage">
+      <canvas id="scene"></canvas>
+      <canvas id="units3d"></canvas>
+      <canvas id="unit-fx" aria-hidden="true"></canvas>
+      
+      <div id="elite-tag" class="hidden"></div>
+    </div>
+    <div id="battle-bottom">
+      <div id="bottom-info"><div id="hint-stack"><div id="banner" role="status" class="hidden"><div id="banner-kicker"></div><div id="banner-title"></div><div id="banner-tip"></div></div><span id="build-hint">点选路边的 + 布防</span></div><div id="hero-bar"></div><button id="btn-early" class="plaque primary small">提前出兵</button></div>
+      <div id="build-bar"></div>
+    </div>
+    <div id="tower-panel" class="hidden"></div>
+    <div id="coach-bar" class="hidden"><span id="coach-text"></span><button id="coach-ok">知道了</button></div>
+    <div id="result" class="hidden"></div>
+    <div id="pause-overlay" class="hidden"><div class="pause-card">
+      <b>已暂停</b>
+      <button class="plaque primary" id="btn-resume">继 续</button>
+      <button class="plaque" id="btn-restart">重 新 开 始</button>
+      <button class="plaque" id="btn-quit">返 回 首 页</button>
+      <div class="pause-opts">
+        <label><input type="checkbox" id="opt-sound"> 音效</label>
+        <label><input type="checkbox" id="opt-lowfx"> 低画质</label>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- 通用弹窗 -->
+  <div id="modal-root"></div>
+</div>
+<script src="./assets/v2.js"></script>
+</body>
+</html>

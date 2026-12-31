@@ -1,0 +1,6 @@
+{
+ "base": "r6",
+ "change": "level.hpBase 52(computed)->38 override; waves identical to r6 w14-17 revised",
+ "r12_sha": "e56cf4aec397f236106d95a8e9297d417a78041f589efc4fedb69a599482a4be",
+ "hpBase": 38
+}

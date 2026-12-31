@@ -1,0 +1,50 @@
+{
+  "suite": "platform_douyin",
+  "startedAt": "2026-12-30T14:36:57.458Z",
+  "finishedAt": "2026-12-30T14:37:07.664Z",
+  "summary": {
+    "PASS": 2,
+    "FAIL": 2,
+    "WARN": 0,
+    "PENDING": 0,
+    "INFO": 2
+  },
+  "results": [
+    {
+      "status": "PASS",
+      "section": "抖音小站 CLI 环境",
+      "name": "抖音小站CLI 可用",
+      "detail": "version=1.3.3"
+    },
+    {
+      "status": "INFO",
+      "section": "工程定位",
+      "name": "工程目录",
+      "detail": "dist\\refactor-v2-candidate-r18\\douyin"
+    },
+    {
+      "status": "PASS",
+      "section": "dist/douyin 最终包核验",
+      "name": "dist/douyin 最终 zip 存在",
+      "detail": "dist\\douyin\\changsheng_khanate_douyin.zip 374.8KB sha256=22dd11464fe1f0c1218f9fa4f3d640be04df713555432277823abd65df50d07a"
+    },
+    {
+      "status": "FAIL",
+      "section": "check 校验",
+      "name": "douyin check 未通过",
+      "detail": "exit=3 errors=0 [] 自动更新：本机的 skill C:\\Users\\11316\\.claude\\skills\\douyin-interact-bridge-skill（1.3.1）、C:\\Users\\11316\\.agents\\skills\\douyin-interact-bridge-skill（1.3.1） 不是最新版本 1.3.3，下载替换…\n"
+    },
+    {
+      "status": "FAIL",
+      "section": "pack 打包",
+      "name": "douyin pack 未通过",
+      "detail": "exit=5 [{\"rule\":\"h5.convert\",\"file\":\"openplay.json\",\"line\":0,\"message\":\"需要从 HTML 的模块脚本动态导入分包入口\",\"fix\":\"\"}]"
+    },
+    {
+      "status": "INFO",
+      "section": "pack 打包",
+      "name": "未验证项",
+      "detail": "未登录、未上传、未生成真机二维码、未提交投稿；按流程需用户在抖音小站模拟器/真机确认"
+    }
+  ]
+}

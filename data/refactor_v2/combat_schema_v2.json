@@ -1,0 +1,1075 @@
+{
+  "$schema": "refactor_v2/combat_schema@1.1",
+  "version": "1.1",
+  "baseline": {
+    "package": "dist/refactor-v2/assets/v2.js",
+    "sha256": "6c044303cc2d799380d02fc536d48c175e388012715263559a932ccc5e526e40",
+    "verifiedAt": "2026-12-29",
+    "note": "仅本块为已核实基线；proposals 块是显式提案，须 JS 回放标定后升级进基线"
+  },
+  "verifiedBaseline": {
+    "HP_BASE": {
+      "value": 70,
+      "where": "var HP_BASE = 70"
+    },
+    "waveHpMult": {
+      "algorithm": "linear_wave",
+      "params": {
+        "base": 1.0,
+        "perWave": 0.09
+      },
+      "where": "const waveHpMult = 1 + 0.09 * (waveN - 1)"
+    },
+    "enemyHp": {
+      "algorithm": "mul_round",
+      "params": {
+        "factors": [
+          "HP_BASE",
+          "enemy.hpMult",
+          "waveHpMult"
+        ]
+      },
+      "where": "Math.round(HP_BASE * base.hpMult * waveHpMult)"
+    },
+    "SPEED_SCALE": {
+      "value": 4.5,
+      "where": "var SPEED_SCALE = 4.5"
+    },
+    "enemySpeed": {
+      "algorithm": "mul_round2",
+      "params": {
+        "factor": "SPEED_SCALE",
+        "decimals": 2
+      },
+      "where": "Math.round(base.speed * SPEED_SCALE * 100) / 100"
+    },
+    "killGoldSource": {
+      "order": [
+        "level.economy_v2.killGold",
+        "enemy.gold"
+      ],
+      "where": "enemyStats(): LEVEL.economy_v2.killGold[id] ?? base.gold"
+    },
+    "killGoldFieldAdaptation": {
+      "frozenLevel01": "首关（SHA 7e4138aa… 冻结版及其基线包）保留旧字段 killGold——不改冻结档防漂移",
+      "levels02_20": "level_02-20 用新字段 killGoldTable",
+      "loaderNormalization": "加载器显式归一化：读 killGold ?? killGoldTable，两字段语义等价（敌人ID→单价）；禁止读侧自动写档"
+    },
+    "earlyReward": {
+      "algorithm": "early_click_remaining",
+      "params": {
+        "ratePerSec": 2,
+        "waveBonusShare": 0.5,
+        "capAbsolute": 40,
+        "secondsSource": "prepRemain_at_click"
+      },
+      "where": "Math.floor(Math.min(this.prepRemain * 2, w.bonus * 0.5, 40))；每波 earlyPaid 一次，earlyStart 按钮唯一触发"
+    },
+    "units": {
+      "v2_crossbow": {
+        "attackType": "direct_single",
+        "dps": 13,
+        "range": 15,
+        "interval": 0.8,
+        "shotDmgByLv": [
+          10,
+          15,
+          21
+        ],
+        "derivation": "round(dps×interval)=[10]; round(dps×1.55×0.75)≈15; round(dps×2.35×0.7)≈21",
+        "verified": "unitDefs() in v2.js"
+      },
+      "v2_sapper": {
+        "attackType": "parabolic_aoe",
+        "dps": 18,
+        "range": 18,
+        "interval": 2.2,
+        "aoeRadius": 4,
+        "shotDmgByLv": [
+          40,
+          59,
+          85
+        ],
+        "derivation": "round(dps×2.2)=40; round(dps×1.55×2.1)≈59; round(dps×2.35×2)=85",
+        "verified": "unitDefs() in v2.js"
+      },
+      "v2_drum": {
+        "auraRange": 18,
+        "auraAtkSpeedBonus": 0.18,
+        "verified": "level_01 契约 units_v2"
+      }
+    },
+    "hero": {
+      "id": "hero_jelme",
+      "ultTargets": 6,
+      "cd": 26,
+      "unlockWave": 3,
+      "ultDmg_source": "game_balance_config.json hero_jelme.ultDmg",
+      "verified": "heroDef() in v2.js + 契约"
+    },
+    "armorRes": {
+      "storedOnEnemy": true,
+      "mitigationAlgorithm": "UNVERIFIED_IN_V2_BUILD",
+      "note": "v2 基线包中减免算法未独立核实，保持 UNVERIFIED 边界；待开发输出同一算法实现后回填"
+    },
+    "metaPower": {
+      "presentInV2Engine": false,
+      "note": "v2.js 全文检索 metaPower 无命中：v2 引擎当前不应用旧版节点养成乘区；难度仅由波次编成承载"
+    },
+    "boss": {
+      "presentInV2Engine": false,
+      "note": "基线包仅首关，无 Boss 代码；Boss 公式见 proposals"
+    }
+  },
+  "algorithms": {
+    "linear_wave": {
+      "desc": "mult = base + perWave × (waveN - 1)"
+    },
+    "mul_round": {
+      "desc": "round(∏ factors)，四舍五入取整"
+    },
+    "mul_round2": {
+      "desc": "round(x × 100) / 100，保留 2 位小数"
+    },
+    "early_click_remaining": {
+      "desc": "floor(min(点击时剩余秒 × ratePerSec, 波奖 × waveBonusShare, capAbsolute))，每波一次"
+    }
+  },
+  "proposals": {
+    "_note": "以下为显式提案（非现状），须与开发用同一 JS 引擎回放标定后逐项升级进 verifiedBaseline；首关基线保持可回归",
+    "range_buff": {
+      "target": [
+        "v2_crossbow.range 15→22",
+        "v2_sapper.range 18→26"
+      ],
+      "reason": "草案模拟发现旧射程覆盖分数过低（几何死区）",
+      "status": "proposal"
+    },
+    "meta_reintroduction": {
+      "target": "v2 引入受控养成乘区（如 metaPower 上限钳制 1.0-1.6）",
+      "reason": "N02-N20 需要节点成长区分度；当前引擎无该乘区",
+      "status": "proposal"
+    },
+    "node_hp_scaling": {
+      "target": "N02-N20 波次 HP 在 0.09 曲线上加节点系数（草案 kHp 表 2.198→0.14 作废，重新标定）",
+      "reason": "后期节点难度递进",
+      "status": "proposal",
+      "supersedes": "waves[].hpScale 草案字段（已删）"
+    },
+    "boss_formula": {
+      "target": {
+        "algorithm": "mul_round",
+        "params": {
+          "factors": [
+            "HP_BASE",
+            "node.difficulty",
+            "boss.hpMult",
+            "waveCountFactor"
+          ],
+          "waveCountFactor": {
+            "algorithm": "linear_wave",
+            "params": {
+              "base": 1.0,
+              "perWave": 0.08,
+              "offsetWave": 10
+            }
+          }
+        }
+      },
+      "status": "proposal"
+    },
+    "armor_mitigation": {
+      "target": {
+        "algorithm": "k_over_k_plus",
+        "params": {
+          "k": 100,
+          "flatPenSupport": true
+        }
+      },
+      "reason": "沿用旧版公式，待 JS 实现并核实后转基线",
+      "status": "proposal"
+    }
+  },
+  "enemyRegistry": [
+    {
+      "id": "enemy_steppe_scout",
+      "hpMult": 0.7,
+      "armor": 5,
+      "res": 0,
+      "speed": 1.35,
+      "leak": 1,
+      "gold": 8
+    },
+    {
+      "id": "enemy_xiliao_foot",
+      "hpMult": 1.0,
+      "armor": 18,
+      "res": 5,
+      "speed": 0.95,
+      "leak": 1,
+      "gold": 10
+    },
+    {
+      "id": "enemy_xiliao_archer",
+      "hpMult": 0.85,
+      "armor": 12,
+      "res": 10,
+      "speed": 0.9,
+      "leak": 1,
+      "gold": 12
+    },
+    {
+      "id": "enemy_khwarazm_raider",
+      "hpMult": 1.25,
+      "armor": 20,
+      "res": 5,
+      "speed": 1.55,
+      "leak": 1,
+      "gold": 15
+    },
+    {
+      "id": "enemy_khwarazm_heavy",
+      "hpMult": 2.8,
+      "armor": 85,
+      "res": 15,
+      "speed": 0.88,
+      "leak": 2,
+      "gold": 28
+    },
+    {
+      "id": "enemy_desert_assassin",
+      "hpMult": 1.15,
+      "armor": 15,
+      "res": 10,
+      "speed": 1.4,
+      "leak": 1,
+      "gold": 20
+    },
+    {
+      "id": "enemy_delhi_skirmisher",
+      "hpMult": 1.3,
+      "armor": 25,
+      "res": 10,
+      "speed": 1.05,
+      "leak": 1,
+      "gold": 14
+    },
+    {
+      "id": "enemy_delhi_elephant",
+      "hpMult": 9.5,
+      "armor": 75,
+      "res": 35,
+      "speed": 0.62,
+      "leak": 3,
+      "gold": 75
+    },
+    {
+      "id": "enemy_arab_levy",
+      "hpMult": 1.2,
+      "armor": 20,
+      "res": 15,
+      "speed": 1.0,
+      "leak": 1,
+      "gold": 13
+    },
+    {
+      "id": "enemy_rum_ghazi",
+      "hpMult": 1.5,
+      "armor": 30,
+      "res": 15,
+      "speed": 1.45,
+      "leak": 1,
+      "gold": 18
+    },
+    {
+      "id": "enemy_abbasid_shield",
+      "hpMult": 2.6,
+      "armor": 65,
+      "res": 25,
+      "speed": 0.82,
+      "leak": 2,
+      "gold": 30
+    },
+    {
+      "id": "enemy_crusader_knight",
+      "hpMult": 3.4,
+      "armor": 115,
+      "res": 20,
+      "speed": 0.85,
+      "leak": 2,
+      "gold": 36
+    },
+    {
+      "id": "enemy_wall_catapult",
+      "hpMult": 4.2,
+      "armor": 80,
+      "res": 30,
+      "speed": 0.48,
+      "leak": 2,
+      "gold": 44
+    },
+    {
+      "id": "enemy_syrian_cleric",
+      "hpMult": 2.2,
+      "armor": 30,
+      "res": 50,
+      "speed": 0.88,
+      "leak": 2,
+      "gold": 34
+    },
+    {
+      "id": "enemy_rus_axeman",
+      "hpMult": 1.55,
+      "armor": 35,
+      "res": 15,
+      "speed": 0.95,
+      "leak": 1,
+      "gold": 15
+    },
+    {
+      "id": "enemy_rus_druzhina",
+      "hpMult": 3.2,
+      "armor": 95,
+      "res": 25,
+      "speed": 0.8,
+      "leak": 2,
+      "gold": 32
+    },
+    {
+      "id": "enemy_polish_lancer",
+      "hpMult": 2.9,
+      "armor": 70,
+      "res": 15,
+      "speed": 1.42,
+      "leak": 2,
+      "gold": 35
+    },
+    {
+      "id": "enemy_hungarian_xbow",
+      "hpMult": 1.8,
+      "armor": 45,
+      "res": 20,
+      "speed": 0.88,
+      "leak": 1,
+      "gold": 22
+    },
+    {
+      "id": "enemy_lithuanian_wolf",
+      "hpMult": 2.1,
+      "armor": 35,
+      "res": 25,
+      "speed": 1.5,
+      "leak": 1,
+      "gold": 28
+    },
+    {
+      "id": "enemy_teutonic_warden",
+      "hpMult": 7.5,
+      "armor": 135,
+      "res": 35,
+      "speed": 0.76,
+      "leak": 3,
+      "gold": 80
+    },
+    {
+      "id": "enemy_kamikaze_samurai",
+      "hpMult": 3.0,
+      "armor": 65,
+      "res": 25,
+      "speed": 1.12,
+      "leak": 2,
+      "gold": 34
+    },
+    {
+      "id": "enemy_wakou_skiff",
+      "hpMult": 2.4,
+      "armor": 30,
+      "res": 15,
+      "speed": 1.38,
+      "leak": 2,
+      "gold": 30
+    },
+    {
+      "id": "enemy_viet_ambusher",
+      "hpMult": 2.3,
+      "armor": 35,
+      "res": 65,
+      "speed": 1.18,
+      "leak": 2,
+      "gold": 30
+    },
+    {
+      "id": "enemy_java_war_elephant",
+      "hpMult": 11.0,
+      "armor": 85,
+      "res": 60,
+      "speed": 0.68,
+      "leak": 3,
+      "gold": 95
+    },
+    {
+      "id": "enemy_mamluk_archer",
+      "hpMult": 3.1,
+      "armor": 55,
+      "res": 35,
+      "speed": 1.42,
+      "leak": 2,
+      "gold": 38
+    },
+    {
+      "id": "enemy_mamluk_lancer",
+      "hpMult": 6.2,
+      "armor": 125,
+      "res": 45,
+      "speed": 1.22,
+      "leak": 3,
+      "gold": 78
+    }
+  ],
+  "unitRegistry": {
+    "unitRegistryRef": "content_manifest.json@2.0#unitsRegistry",
+    "note": "单位白名单单一来源在 content_manifest，本 schema 不另建（勿回退成两套）；verifiedBaseline.units 仅承载 3 基线实测战斗数值"
+  },
+  "levelRegistry": [
+    {
+      "file": "level_01_苍狼原.json",
+      "id": "v2_lv01",
+      "name": "苍狼原·河源营地",
+      "startGold": 240,
+      "waveCount": 8,
+      "commandCap": 10,
+      "bossId": null,
+      "env": "clear",
+      "pads": 10,
+      "killGoldField": "killGold",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme"
+      ],
+      "heroSlots": 1,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_02_金帐王庭.json",
+      "id": "v2_lv02",
+      "name": "金帐王庭",
+      "startGold": 310,
+      "waveCount": 10,
+      "commandCap": 10,
+      "bossId": null,
+      "env": "clear",
+      "pads": 10,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 1,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_03_碎叶七川.json",
+      "id": "v2_lv03",
+      "name": "碎叶七川",
+      "startGold": 400,
+      "waveCount": 12,
+      "commandCap": 10,
+      "bossId": null,
+      "env": "sandstorm",
+      "pads": 10,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 1,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_04_黄金谷·撒兰.json",
+      "id": "v2_lv04",
+      "name": "黄金谷·撒兰",
+      "startGold": 500,
+      "waveCount": 12,
+      "commandCap": 10,
+      "bossId": "boss_jalal",
+      "env": "sandstorm",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 2,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_05_赤沙荒漠.json",
+      "id": "v2_lv05",
+      "name": "赤沙荒漠",
+      "startGold": 570,
+      "waveCount": 12,
+      "commandCap": 10,
+      "bossId": null,
+      "env": "sandstorm",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 2,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_06_雪脊山口.json",
+      "id": "v2_lv06",
+      "name": "雪脊山口",
+      "startGold": 660,
+      "waveCount": 12,
+      "commandCap": 11,
+      "bossId": null,
+      "env": "sandstorm",
+      "pads": 10,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai"
+      ],
+      "heroSlots": 2,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_07_五河边境.json",
+      "id": "v2_lv07",
+      "name": "五河边境",
+      "startGold": 760,
+      "waveCount": 14,
+      "commandCap": 11,
+      "bossId": "boss_bahadur",
+      "env": "sandstorm",
+      "pads": 12,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai"
+      ],
+      "heroSlots": 2,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_08_星焰高原.json",
+      "id": "v2_lv08",
+      "name": "星焰高原",
+      "startGold": 870,
+      "waveCount": 12,
+      "commandCap": 11,
+      "bossId": null,
+      "env": "siege_wall",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 2,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_09_孔雀绿洲.json",
+      "id": "v2_lv09",
+      "name": "孔雀绿洲",
+      "startGold": 980,
+      "waveCount": 12,
+      "commandCap": 11,
+      "bossId": null,
+      "env": "siege_wall",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 2,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_10_千塔之城·围城.json",
+      "id": "v2_lv10",
+      "name": "千塔之城·围城",
+      "startGold": 1140,
+      "waveCount": 14,
+      "commandCap": 11,
+      "bossId": "boss_baghdad",
+      "env": "siege_wall",
+      "pads": 12,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_11_双鹰原.json",
+      "id": "v2_lv11",
+      "name": "双鹰原",
+      "startGold": 1240,
+      "waveCount": 12,
+      "commandCap": 11,
+      "bossId": null,
+      "env": "siege_wall",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_12_玫瑰绿洲·双城.json",
+      "id": "v2_lv12",
+      "name": "玫瑰绿洲·双城",
+      "startGold": 1350,
+      "waveCount": 14,
+      "commandCap": 12,
+      "bossId": null,
+      "env": "siege_wall",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_13_长河草原.json",
+      "id": "v2_lv13",
+      "name": "长河草原",
+      "startGold": 1480,
+      "waveCount": 12,
+      "commandCap": 12,
+      "bossId": null,
+      "env": "ice_river",
+      "pads": 10,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_14_黑土平原.json",
+      "id": "v2_lv14",
+      "name": "黑土平原",
+      "startGold": 1620,
+      "waveCount": 12,
+      "commandCap": 12,
+      "bossId": null,
+      "env": "ice_river",
+      "pads": 10,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_15_黑鹰原野.json",
+      "id": "v2_lv15",
+      "name": "黑鹰原野",
+      "startGold": 1790,
+      "waveCount": 14,
+      "commandCap": 12,
+      "bossId": null,
+      "env": "ice_river",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_16_冰河渡口.json",
+      "id": "v2_lv16",
+      "name": "冰河渡口",
+      "startGold": 2000,
+      "waveCount": 15,
+      "commandCap": 12,
+      "bossId": "boss_bela",
+      "env": "ice_river",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_17_碧海归帆.json",
+      "id": "v2_lv17",
+      "name": "碧海归帆",
+      "startGold": 2230,
+      "waveCount": 15,
+      "commandCap": 12,
+      "bossId": null,
+      "env": "ice_river",
+      "pads": 11,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_18_东溟风暴湾.json",
+      "id": "v2_lv18",
+      "name": "东溟风暴湾",
+      "startGold": 2530,
+      "waveCount": 15,
+      "commandCap": 13,
+      "bossId": "boss_hojo",
+      "env": "typhoon",
+      "pads": 9,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai",
+        "hero_genghis"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_19_藤江迷雾泽.json",
+      "id": "v2_lv19",
+      "name": "藤江迷雾泽",
+      "startGold": 2820,
+      "waveCount": 15,
+      "commandCap": 13,
+      "bossId": "boss_viet_java",
+      "env": "jungle_mud",
+      "pads": 10,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai",
+        "hero_genghis",
+        "hero_kublai",
+        "hero_hulagu"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    },
+    {
+      "file": "level_20_狮王之谷·决战.json",
+      "id": "v2_lv20",
+      "name": "狮王之谷·决战",
+      "startGold": 3330,
+      "waveCount": 18,
+      "commandCap": 13,
+      "bossId": "boss_baibars",
+      "env": "feigned_retreat",
+      "pads": 9,
+      "killGoldField": "killGoldTable",
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai",
+        "hero_genghis",
+        "hero_kublai",
+        "hero_hulagu",
+        "hero_rum_sultan"
+      ],
+      "heroSlots": 3,
+      "contentSource": "content_manifest.json@2.0#unitsRegistry+heroes.schedule"
+    }
+  ],
+  "replayInterface": {
+    "status": "desiredInterface/browserAutomation——以下为期望接口定义，实际无 DOM 引擎待开发实现后再验，不得当作已实现",
+    "engineLoader": "engine 读取 levelRegistry.file 任意关契约 + 本 schema 的 verifiedBaseline 计算波次 HP/速度；killGold 两字段归一化；unitsAvailable 控制建造栏（由 content_manifest@2.0 同源生成）",
+    "testHook": "window.__gameTest（浏览器内自动化，非无 DOM；当前基线包已具备 advance/build/upgrade/early，无 DOM 运行能力未实现）",
+    "flow": "startBattle -> 逐波 advance -> 记录 goldIn/goldOut/kills/leaks -> victory/defeat"
+  },
+  "fieldCompatibility": {
+    "killGold": "legacy 冻结首关（7e4138aa）保留 killGold；canonical level_02-20 用 killGoldTable；加载器显式归一化两字段（见 verifiedBaseline.killGoldFieldAdaptation），不要求改冻结档",
+    "hpScaleInWaves": "已删除：引擎唯一来源为 verifiedBaseline.waveHpMult；契约 waves[] 不再携带 hpScale/kHp 草案值"
+  },
+  "validation": {
+    "method": "浏览器内自动化（window.__gameTest：advance/build/upgrade/early 等）驱动真实 JS 引擎回放；不是无 DOM 环境",
+    "pending": [
+      "参考构筑+错误构筑多策略标定（与开发同引擎）",
+      "N02-N20 节点系数重标定",
+      "Boss/环境机制实装后补基线"
+    ]
+  }
+}

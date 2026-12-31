@@ -1,0 +1,900 @@
+{
+  "level": "../../data/refactor_v2/level_01_苍狼原.json",
+  "sha256": "7e4138aaa9a343cdaa2e1c32a794d679d82d601801cbb2121b20205af3451afd",
+  "roadGeometry": {
+    "w": 100,
+    "h": 178,
+    "roadWidth": 6,
+    "waypoints": [
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        82,
+        46
+      ],
+      [
+        82,
+        62
+      ],
+      [
+        50,
+        76
+      ],
+      [
+        28,
+        90
+      ],
+      [
+        28,
+        108
+      ],
+      [
+        46,
+        124
+      ],
+      [
+        68,
+        138
+      ],
+      [
+        68,
+        152
+      ],
+      [
+        50,
+        162
+      ],
+      [
+        50,
+        170
+      ]
+    ]
+  },
+  "roadGeometrySha256": "5a35449b01c1c3fc93d8429277e9f2a00e989dabd54ec94889bd3d64e28a9747",
+  "viewports": [
+    {
+      "w": 360,
+      "h": 640,
+      "top": 51.2,
+      "height": 499.20000000000005,
+      "left": 39.77528089887639,
+      "scale": 2.8044943820224724,
+      "roadSpanPx": 465.5460674157304,
+      "roadShare": 72.7,
+      "share": 78,
+      "padDiameter": 31.68,
+      "minPadSpacing": 45.22,
+      "maxHitOffset": 12.9,
+      "roadOnlyOffset": 2.669468346265762,
+      "alternateOffset": 2.669468346265762,
+      "hit": [
+        {
+          "id": "P01",
+          "x": 112.62171382503585,
+          "y": 90.42747281669774,
+          "r": 22
+        },
+        {
+          "id": "P02",
+          "x": 152.02547718620008,
+          "y": 110.2303370786517,
+          "r": 22
+        },
+        {
+          "id": "P03",
+          "x": 236.08988764044946,
+          "y": 199.83820224719102,
+          "r": 22
+        },
+        {
+          "id": "P04",
+          "x": 300.4573033707866,
+          "y": 199.83820224719102,
+          "r": 22
+        },
+        {
+          "id": "P05",
+          "x": 196.2309347485052,
+          "y": 223.71629387138273,
+          "r": 22
+        },
+        {
+          "id": "P06",
+          "x": 191.95119601787698,
+          "y": 293.1412506946941,
+          "r": 22
+        },
+        {
+          "id": "P07",
+          "x": 87.5876404494382,
+          "y": 328.8449438202247,
+          "r": 22
+        },
+        {
+          "id": "P08",
+          "x": 183.10549848489876,
+          "y": 370.5960251437194,
+          "r": 22
+        },
+        {
+          "id": "P09",
+          "x": 223.1980011133312,
+          "y": 397.1806691975102,
+          "r": 22
+        },
+        {
+          "id": "P10",
+          "x": 261.1943820224719,
+          "y": 452.2426966292135,
+          "r": 22
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "top": 67.52,
+      "height": 658.32,
+      "left": 10.078651685393254,
+      "scale": 3.698426966292135,
+      "roadSpanPx": 613.9388764044944,
+      "roadShare": 72.7,
+      "share": 78,
+      "padDiameter": 38.4,
+      "minPadSpacing": 59.64,
+      "maxHitOffset": 0,
+      "roadOnlyOffset": 0,
+      "alternateOffset": 0,
+      "hit": [
+        {
+          "id": "P01",
+          "x": 106.23775280898877,
+          "y": 119.29797752808989,
+          "r": 22
+        },
+        {
+          "id": "P02",
+          "x": 158.01573033707865,
+          "y": 148.88539325842697,
+          "r": 22
+        },
+        {
+          "id": "P03",
+          "x": 268.9685393258427,
+          "y": 263.53662921348314,
+          "r": 22
+        },
+        {
+          "id": "P04",
+          "x": 350.3339325842697,
+          "y": 263.53662921348314,
+          "r": 22
+        },
+        {
+          "id": "P05",
+          "x": 217.19056179775282,
+          "y": 296.82247191011237,
+          "r": 22
+        },
+        {
+          "id": "P06",
+          "x": 195,
+          "y": 392.9815730337079,
+          "r": 22
+        },
+        {
+          "id": "P07",
+          "x": 76.65033707865169,
+          "y": 433.66426966292136,
+          "r": 22
+        },
+        {
+          "id": "P08",
+          "x": 195,
+          "y": 489.1406741573034,
+          "r": 22
+        },
+        {
+          "id": "P09",
+          "x": 250.47640449438205,
+          "y": 526.1249438202248,
+          "r": 22
+        },
+        {
+          "id": "P10",
+          "x": 298.5559550561798,
+          "y": 596.3950561797753,
+          "r": 22
+        }
+      ]
+    },
+    {
+      "w": 412,
+      "h": 915,
+      "top": 73.2,
+      "height": 713.7,
+      "left": 5.52247191011233,
+      "scale": 4.009550561797753,
+      "roadSpanPx": 665.5853932584271,
+      "roadShare": 72.7,
+      "share": 78,
+      "padDiameter": 41.64,
+      "minPadSpacing": 64.65,
+      "maxHitOffset": 0,
+      "roadOnlyOffset": 2.842170943040401e-14,
+      "alternateOffset": 2.842170943040401e-14,
+      "hit": [
+        {
+          "id": "P01",
+          "x": 109.77078651685392,
+          "y": 129.33370786516855,
+          "r": 22
+        },
+        {
+          "id": "P02",
+          "x": 165.90449438202245,
+          "y": 161.41011235955057,
+          "r": 22
+        },
+        {
+          "id": "P03",
+          "x": 286.1910112359551,
+          "y": 285.70617977528093,
+          "r": 22
+        },
+        {
+          "id": "P04",
+          "x": 374.4011235955056,
+          "y": 285.70617977528093,
+          "r": 22
+        },
+        {
+          "id": "P05",
+          "x": 230.0573033707865,
+          "y": 321.7921348314607,
+          "r": 22
+        },
+        {
+          "id": "P06",
+          "x": 206,
+          "y": 426.04044943820224,
+          "r": 22
+        },
+        {
+          "id": "P07",
+          "x": 77.69438202247188,
+          "y": 470.14550561797756,
+          "r": 22
+        },
+        {
+          "id": "P08",
+          "x": 206,
+          "y": 530.2887640449438,
+          "r": 22
+        },
+        {
+          "id": "P09",
+          "x": 266.1432584269663,
+          "y": 570.3842696629214,
+          "r": 22
+        },
+        {
+          "id": "P10",
+          "x": 318.2674157303371,
+          "y": 646.5657303370788,
+          "r": 22
+        }
+      ]
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "top": 74.56,
+      "height": 726.96,
+      "left": 10.797752808988747,
+      "scale": 4.084044943820225,
+      "roadSpanPx": 677.9514606741574,
+      "roadShare": 72.7,
+      "share": 78,
+      "padDiameter": 42.41,
+      "minPadSpacing": 65.85,
+      "maxHitOffset": 0,
+      "roadOnlyOffset": 1.1368683772161603e-13,
+      "alternateOffset": 1.1368683772161603e-13,
+      "hit": [
+        {
+          "id": "P01",
+          "x": 116.9829213483146,
+          "y": 131.73662921348316,
+          "r": 22
+        },
+        {
+          "id": "P02",
+          "x": 174.15955056179774,
+          "y": 164.40898876404495,
+          "r": 22
+        },
+        {
+          "id": "P03",
+          "x": 296.6808988764045,
+          "y": 291.0143820224719,
+          "r": 22
+        },
+        {
+          "id": "P04",
+          "x": 386.5298876404495,
+          "y": 291.0143820224719,
+          "r": 22
+        },
+        {
+          "id": "P05",
+          "x": 239.50426966292136,
+          "y": 327.77078651685395,
+          "r": 22
+        },
+        {
+          "id": "P06",
+          "x": 215,
+          "y": 433.9559550561798,
+          "r": 22
+        },
+        {
+          "id": "P07",
+          "x": 84.3105617977528,
+          "y": 478.8804494382023,
+          "r": 22
+        },
+        {
+          "id": "P08",
+          "x": 215,
+          "y": 540.1411235955056,
+          "r": 22
+        },
+        {
+          "id": "P09",
+          "x": 276.26067415730336,
+          "y": 580.981573033708,
+          "r": 22
+        },
+        {
+          "id": "P10",
+          "x": 329.35325842696625,
+          "y": 658.5784269662922,
+          "r": 22
+        }
+      ]
+    },
+    {
+      "w": 360,
+      "h": 800,
+      "top": 64,
+      "height": 624,
+      "left": 4.719101123595493,
+      "scale": 3.50561797752809,
+      "roadSpanPx": 581.9325842696629,
+      "roadShare": 72.7,
+      "share": 78,
+      "padDiameter": 36.4,
+      "minPadSpacing": 56.53,
+      "maxHitOffset": 0.59,
+      "roadOnlyOffset": 2.842170943040401e-14,
+      "alternateOffset": 2.842170943040401e-14,
+      "hit": [
+        {
+          "id": "P01",
+          "x": 95.86516853932584,
+          "y": 113.07865168539325,
+          "r": 22
+        },
+        {
+          "id": "P02",
+          "x": 144.9438202247191,
+          "y": 141.12359550561797,
+          "r": 22
+        },
+        {
+          "id": "P03",
+          "x": 250.1123595505618,
+          "y": 249.79775280898878,
+          "r": 22
+        },
+        {
+          "id": "P04",
+          "x": 327.2359550561798,
+          "y": 249.79775280898878,
+          "r": 22
+        },
+        {
+          "id": "P05",
+          "x": 201.03370786516854,
+          "y": 281.3483146067416,
+          "r": 22
+        },
+        {
+          "id": "P06",
+          "x": 179.90365816456682,
+          "y": 371.9163310098728,
+          "r": 22
+        },
+        {
+          "id": "P07",
+          "x": 67.8202247191011,
+          "y": 411.0561797752809,
+          "r": 22
+        },
+        {
+          "id": "P08",
+          "x": 180,
+          "y": 463.64044943820227,
+          "r": 22
+        },
+        {
+          "id": "P09",
+          "x": 232.58426966292134,
+          "y": 498.69662921348316,
+          "r": 22
+        },
+        {
+          "id": "P10",
+          "x": 278.1573033707865,
+          "y": 565.3033707865169,
+          "r": 22
+        }
+      ]
+    }
+  ],
+  "pads": [
+    {
+      "x": 26,
+      "y": 14,
+      "id": "P01"
+    },
+    {
+      "x": 40,
+      "y": 22,
+      "id": "P02"
+    },
+    {
+      "x": 70,
+      "y": 53,
+      "id": "P03"
+    },
+    {
+      "x": 92,
+      "y": 53,
+      "id": "P04"
+    },
+    {
+      "x": 56,
+      "y": 62,
+      "id": "P05"
+    },
+    {
+      "x": 50,
+      "y": 88,
+      "id": "P06"
+    },
+    {
+      "x": 18,
+      "y": 99,
+      "id": "P07"
+    },
+    {
+      "x": 50,
+      "y": 114,
+      "id": "P08"
+    },
+    {
+      "x": 65,
+      "y": 124,
+      "id": "P09"
+    },
+    {
+      "x": 78,
+      "y": 143,
+      "id": "P10"
+    }
+  ],
+  "waypoints": [
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      20
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      64,
+      32
+    ],
+    [
+      82,
+      46
+    ],
+    [
+      82,
+      62
+    ],
+    [
+      50,
+      76
+    ],
+    [
+      28,
+      90
+    ],
+    [
+      28,
+      108
+    ],
+    [
+      46,
+      124
+    ],
+    [
+      68,
+      138
+    ],
+    [
+      68,
+      152
+    ],
+    [
+      50,
+      162
+    ],
+    [
+      50,
+      170
+    ]
+  ],
+  "images": [
+    {
+      "file": "art/field_01.webp",
+      "width": 1000,
+      "height": 1780,
+      "bytes": 394344,
+      "sha256": "92ee109957f1394127cd55af82eeb33231614b65cdd95b43fed4ba5c3868e17b"
+    },
+    {
+      "file": "art/field_01_bleed.webp",
+      "width": 1320,
+      "height": 1780,
+      "bytes": 545290,
+      "sha256": "c543035e50cad7e6516da604d13878a88122a8a7aeffae2942fb9a3eb9939b43"
+    },
+    {
+      "file": "art/home.webp",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 390308,
+      "sha256": "28bf0e4717791697b7aa4fccd610371b20c01d592896eb92dd7d2dcd3e5837ff"
+    },
+    {
+      "file": "art/props.png",
+      "width": 768,
+      "height": 512,
+      "bytes": 454398,
+      "sha256": "43fbbfaad21234e6f29a0c0a57e4c779e12b90cf4c5f11263f635aa0b809290a"
+    },
+    {
+      "file": "art/road_01.png",
+      "width": 1000,
+      "height": 1780,
+      "bytes": 153975,
+      "sha256": "5beca123e8fc895f2c204d4017616158ff749f9bd82b304d2c1b8f881a1977a8"
+    },
+    {
+      "file": "art/steppe.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 212354,
+      "sha256": "07f1f65df6bd1624c1f156d33de9889c1006a2cec1cfb7cb67f38c54895b4eb6"
+    },
+    {
+      "file": "art/valley.webp",
+      "width": 1320,
+      "height": 1780,
+      "bytes": 476028,
+      "sha256": "0291287b49b0556d63d0547e26b8f33ace104cca4c76b065fb535cfcf898678a"
+    },
+    {
+      "file": "fx/battle.png",
+      "width": 1280,
+      "height": 1600,
+      "bytes": 573597,
+      "sha256": "5889ad351e4668e1e8e0402595229d0516bed707e38061dd89ed708bfc1a813c"
+    },
+    {
+      "file": "fx/core.png",
+      "width": 480,
+      "height": 192,
+      "bytes": 69237,
+      "sha256": "670914a0da98b8a6b71bc693d198a718c027f3f9dd546b36bac5b497c0b24bd9"
+    },
+    {
+      "file": "ui/actions.png",
+      "width": 768,
+      "height": 300,
+      "bytes": 14812,
+      "sha256": "cb259daf25b9a7fc3a846ffece26c55d2ccc5360119cf263512bdc09c028d324"
+    },
+    {
+      "file": "ui/icons.png",
+      "width": 1152,
+      "height": 96,
+      "bytes": 11907,
+      "sha256": "e86c1dce486557da3280d2d0872b579a380e83da2d9f8a3919e4a546e22a488e"
+    },
+    {
+      "file": "ui/pads.png",
+      "width": 768,
+      "height": 192,
+      "bytes": 38375,
+      "sha256": "3c78cac7fb33b897d00304f709b18a7355f72844b50783d94c476b336f41a39c"
+    },
+    {
+      "file": "ui/roster.png",
+      "width": 800,
+      "height": 160,
+      "bytes": 134853,
+      "sha256": "e4ee6fd4a49e589d0a19fafdd811289514a19fe38f5dae19e9628f240be9fe18"
+    },
+    {
+      "file": "ui/title.png",
+      "width": 1080,
+      "height": 387,
+      "bytes": 192293,
+      "sha256": "54bb553eac002e23fe9a47631b4e5b2c00504d6229357eab3f4bd020181d06f5"
+    }
+  ],
+  "models": [
+    {
+      "assetId": "enemy_steppe_scout",
+      "level": 1,
+      "file": "enemy_steppe_scout.glb",
+      "tris": 720,
+      "releaseTime": 0.52,
+      "parts": [
+        "Arrow",
+        "Body",
+        "Bow",
+        "CordHigh",
+        "CordLow",
+        "ForeL",
+        "ForeR",
+        "Head",
+        "Leg-1",
+        "Leg1",
+        "UpperL",
+        "UpperR",
+        "ReleasePoint"
+      ],
+      "clips": {
+        "March": 0.64,
+        "Attack": 0.9,
+        "Hit": 0.32,
+        "Fall": 0.54
+      },
+      "sha256": "d4438e14ca5d20b5fac8f8905ba8a3535fdd40072df456b74826af5e86cda493",
+      "bytes": 116312
+    },
+    {
+      "assetId": "enemy_xiliao_foot",
+      "level": 1,
+      "file": "enemy_xiliao_foot.glb",
+      "tris": 666,
+      "releaseTime": 0.52,
+      "parts": [
+        "Body",
+        "ForeL",
+        "ForeR",
+        "Head",
+        "Leg-1",
+        "Leg1",
+        "Shield",
+        "Spear",
+        "UpperL",
+        "UpperR",
+        "ReleasePoint"
+      ],
+      "clips": {
+        "March": 0.64,
+        "Attack": 0.9,
+        "Hit": 0.32,
+        "Fall": 0.54
+      },
+      "sha256": "13d4fd0759ec83dffe10cd1f423ca26fb14f43dc8c119bb3e5e75e30cb731117",
+      "bytes": 99484
+    },
+    {
+      "assetId": "siege_trebuchet",
+      "level": 1,
+      "file": "siege_trebuchet_lv1.glb",
+      "tris": 668,
+      "releaseTime": 0.62,
+      "parts": [
+        "Carriage",
+        "Rock",
+        "Sling",
+        "ThrowArm",
+        "ReleasePoint"
+      ],
+      "clips": {
+        "Attack": 1.18,
+        "Hit": 0.32
+      },
+      "sha256": "764788fe83da746c84e8fafdfefba2a10ea596289df33b9d3ddd1660d1999fdf",
+      "bytes": 57216
+    },
+    {
+      "assetId": "siege_trebuchet",
+      "level": 2,
+      "file": "siege_trebuchet_lv2.glb",
+      "tris": 710,
+      "releaseTime": 0.62,
+      "parts": [
+        "Carriage",
+        "Rock",
+        "Sling",
+        "ThrowArm",
+        "ReleasePoint"
+      ],
+      "clips": {
+        "Attack": 1.18,
+        "Hit": 0.32
+      },
+      "sha256": "97779b7390b8bea4bd9b41d45623349d75355794748c96088d53cabac9a4d30a",
+      "bytes": 59924
+    },
+    {
+      "assetId": "siege_trebuchet",
+      "level": 3,
+      "file": "siege_trebuchet_lv3.glb",
+      "tris": 782,
+      "releaseTime": 0.62,
+      "parts": [
+        "Carriage",
+        "Rock",
+        "Sling",
+        "ThrowArm",
+        "ReleasePoint"
+      ],
+      "clips": {
+        "Attack": 1.18,
+        "Hit": 0.32
+      },
+      "sha256": "0b89f0e2e310e26291a1beda19bb5135d932b08b59cb9cf0fa7729502581b43e",
+      "bytes": 64632
+    },
+    {
+      "assetId": "npc_mongol_blue",
+      "level": 1,
+      "file": "npc_mongol_blue.glb",
+      "tris": 2384,
+      "releaseTime": null,
+      "parts": [
+        "BowHand",
+        "Bridle",
+        "Face",
+        "ForeL",
+        "ForeR",
+        "HindL",
+        "HindR",
+        "Mount",
+        "Rider",
+        "Sash",
+        "Tail"
+      ],
+      "clips": {
+        "Idle": 2.4,
+        "March": 0.66,
+        "Signal": 1.32
+      },
+      "role": "npc",
+      "name": "蓝衣蒙古骑兵",
+      "loop": [
+        "Idle",
+        "March"
+      ],
+      "sha256": "e17830f8d61e525334e35154622f2e90420953f5932a771d9a039d0db476c30f",
+      "bytes": 201640
+    },
+    {
+      "assetId": "npc_mongol_blue_lod1",
+      "level": 1,
+      "file": "npc_mongol_blue_lod1.glb",
+      "tris": 1300,
+      "releaseTime": null,
+      "parts": [
+        "BowHand",
+        "Bridle",
+        "Face",
+        "ForeL",
+        "ForeR",
+        "HindL",
+        "HindR",
+        "Mount",
+        "Rider",
+        "Sash",
+        "Tail"
+      ],
+      "clips": {
+        "Idle": 2.4,
+        "March": 0.66,
+        "Signal": 1.32
+      },
+      "role": "npc",
+      "name": "蓝衣蒙古骑兵",
+      "loop": [
+        "Idle",
+        "March"
+      ],
+      "lodOf": "npc_mongol_blue",
+      "sha256": "9c2e645dbb1e9d3f6afe19a4d57b67b77166d39616139bf232ef7e854b4ee19b",
+      "bytes": 166560
+    },
+    {
+      "assetId": "enemy_xiliao_archer",
+      "level": 1,
+      "file": "enemy_xiliao_archer.glb",
+      "tris": 724,
+      "releaseTime": 0.52,
+      "parts": [
+        "Arrow",
+        "Body",
+        "Bow",
+        "CordHigh",
+        "CordLow",
+        "ForeL",
+        "ForeR",
+        "Head",
+        "Leg-1",
+        "Leg1",
+        "UpperL",
+        "UpperR",
+        "ReleasePoint"
+      ],
+      "clips": {
+        "March": 0.64,
+        "Attack": 0.9,
+        "Hit": 0.32,
+        "Fall": 0.54
+      },
+      "sha256": "2160d78439d51e3aa42cf08f41474fde0e9661c395de0f6f07de65a1be5be140",
+      "bytes": 115748
+    }
+  ],
+  "coreFrames": [
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    4,
+    2,
+    4,
+    3
+  ],
+  "safeProof": "review/safe-targets.json"
+}

@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "operation": "replace",
+  "key": "enemy_khwarazm_heavy:1",
+  "supersedes": {
+    "manifest": "manifest-r2.json",
+    "assetId": "enemy_khwarazm_heavy",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_khwarazm_heavy.png",
+    "map": "enemy_khwarazm_heavy.json",
+    "sha256": "5e6b106c5abd2a4b3593f82d28941d41d28b79f86def7dbaedbe7bb21f1b8f79",
+    "bytes": 452061,
+    "count": 224,
+    "mapSha256": "27105f0cb5b9d0ed65e063425481a51e7a049677f8066a9b76280a9af4c53f96",
+    "releaseTime": 0.44
+  },
+  "replacement": {
+    "assetId": "enemy_khwarazm_heavy",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "enemy_khwarazm_heavy_blade_v2.png",
+    "map": "enemy_khwarazm_heavy_blade_v2.json",
+    "sha256": "e42625ff62d821ff3936f7e079e27dc3835fd572efa8338bb651e03556cfda1b",
+    "bytes": 570448,
+    "count": 224,
+    "mapSha256": "5074d00cd1bf688fe4631e52656bfad4d98e5a8785bfba70790e1e8df650cdaf",
+    "releaseTime": 0.44
+  }
+}

@@ -1,0 +1,193 @@
+{
+ "level": 20,
+ "seed": 20261229,
+ "contract": "r12",
+ "contractFile": "level_20_狮王之谷·决战.r12.json",
+ "result": {
+  "win": true,
+  "stars": 1,
+  "hp": 4
+ },
+ "stats": {
+  "kills": 302,
+  "leaked": 4,
+  "built": 8,
+  "goldEarned": 12404,
+  "goldSpent": 2605,
+  "refunds": 0,
+  "earlyTaken": 18,
+  "earlyAmount": 172
+ },
+ "time": 718.7333333330083,
+ "waveStats": [
+  {
+   "kills": 5,
+   "spawned": 5,
+   "leaked": 0,
+   "early": 19,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 10,
+   "spawned": 10,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 18,
+   "spawned": 18,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 17,
+   "spawned": 17,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 18,
+   "spawned": 18,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 21,
+   "spawned": 21,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 22,
+   "spawned": 22,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 26,
+   "spawned": 26,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 30,
+   "spawned": 30,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 29,
+   "spawned": 29,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 29,
+   "spawned": 29,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 12,
+   "spawned": 12,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 13,
+   "spawned": 13,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 20,
+   "spawned": 12,
+   "leaked": 4,
+   "early": 9,
+   "earlyPaid": true
+  }
+ ],
+ "towers": [
+  {
+   "pad": "P01",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P02",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P03",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P04",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P05",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P06",
+   "level": 3,
+   "hp": 260
+  },
+  {
+   "pad": "P08",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P09",
+   "level": 3,
+   "hp": 300
+  }
+ ],
+ "eventCount": 4847
+}

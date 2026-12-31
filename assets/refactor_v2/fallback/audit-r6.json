@@ -1,0 +1,3278 @@
+{
+  "sourceHashes": {
+    "content_manifest.json": "6b89357f95c6f718f793f1ce0b0503df78c29d4b5bf2d67a132da23b2c7a40dc",
+    "runtime_mechanics.json": "cc906caddce3170f09f1a00d5f7db75efb9c73e1dafbc5de03448b2b2f267d99",
+    "level_01_苍狼原.json": "7e4138aaa9a343cdaa2e1c32a794d679d82d601801cbb2121b20205af3451afd",
+    "level_02_金帐王庭.json": "915212632526759b93c86181ef3e0eda460796348175e7593d20cccd70f9fde3",
+    "level_03_碎叶七川.json": "c11ef501e73591855494d10a186d9d5e5b3769043ef2d6572a5a5a55f00cdce7",
+    "level_04_黄金谷·撒兰.json": "daa356e573d61284dd5d98a3b7dfc8b381bbcbc95326d1cc513cd8f1d6dab1be",
+    "level_05_赤沙荒漠.json": "a8ab60d9856a395e2c4831228ccabbce7ee436e4508ebe9254326ed650e25aea",
+    "level_06_雪脊山口.json": "77e3b188d9e22bca39f0b25e98fcd352592e8642b29520f36c6d958bc498eb48",
+    "level_07_五河边境.json": "ccb4e0c1c6db6b210857c28887a20f904f97e131e539920a82aa3ff3baa6ed36",
+    "level_08_星焰高原.json": "2b26863cf77fac3005bad44c1d94c00a2e9a64c111984ae4b51b22f81d1792c8",
+    "level_09_孔雀绿洲.json": "d6897332de159bdf27d5bf660dbf4a77d8fe029a22eb9b1f37a6e5a536fc23bd",
+    "level_10_千塔之城·围城.json": "0c3b82e77a0872a74222fabc75b6987557abc08d270419bcee6820c60d8a272b",
+    "level_11_双鹰原.json": "d27e0f399a31a4a01dd7992648fbd9383f00f82f514b43a760dd91e8b106aa10",
+    "level_12_玫瑰绿洲·双城.json": "799b3e7a6ed4c8e4e27f4ffcf02c753fa07c7b5c2bc3da20ed934fa81dc32e3b",
+    "level_13_长河草原.json": "dbc06f4445959993eb74532d624b33800f98488dc654f4c4dc44068e8c6f125a",
+    "level_14_黑土平原.json": "7172129d78b7ac747685be174db34322ec54c2d36c73bd825decf8f206fbe4fb",
+    "level_15_黑鹰原野.json": "c07da4b1802e8b67c42848e1144244de3aed8661d46b270b8104ee39afb77c23",
+    "level_16_冰河渡口.json": "95f8d5a6fa9d8c8066d212c7290ef2dda1d2f1e11678a3bc79f0dabd3fec3a7f",
+    "level_17_碧海归帆.json": "94eaf17ce23ffb13e15aa2d71fc41490b008a022f4107603831aa6681ee21e3f",
+    "level_18_东溟风暴湾.json": "adc5c6b9f5192b4994b255eba0ff4d7ae67f0d90e8843546aec3f4f3c42f340e",
+    "level_19_藤江迷雾泽.json": "3fd09d45ed1c7b3a9a72745944f75db6d9f658fc2214d3301e19ff427099868c",
+    "level_20_狮王之谷·决战.json": "0db12ac288f2b7c56ae990e435c75b8a847a7d8976ba7404da03297d9570e57d"
+  },
+  "frozen": {
+    "manifest.json": "dcd83520b415f5d9b3c8cf1720b312a0e2f622d3bbd574c90a30045cf4f7c965",
+    "manifest-r2.json": "3a77eb6af87b6e199079da90c23ab4ad9320e9caef841dedcdf3f714297f74fa",
+    "manifest-r2-towers.json": "d1933ac5e74dd081344829a3ebc0bef6b2765028d692391703a5c3e728da16ca",
+    "override-heavy-v2.json": "8e3b300a6afaf1fa425e99fca531e8d0dd04ae72ef66b0e1adedec642bc1765d",
+    "sample.mjs": "8fdcd25f953bbd390d6aaf01cd701b75baa48ff20ceb32b8737bf1d38c311940",
+    "r2.mjs": "d7333cfbca8d13cf63504f5e68866de041ae3db27ed15cd1dc70a17f941b290f"
+  },
+  "summary": {
+    "boss": 13,
+    "tower": 18,
+    "enemy": 18,
+    "hero": 11
+  },
+  "levels": [
+    {
+      "n": 1,
+      "name": "苍狼原·河源营地",
+      "needed": [
+        "enemy_steppe_scout:1",
+        "enemy_xiliao_foot:1",
+        "enemy_khwarazm_raider:1",
+        "enemy_xiliao_archer:1",
+        "enemy_delhi_skirmisher:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_delhi_elephant:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "hero_jelme:1"
+      ],
+      "missing": []
+    },
+    {
+      "n": 2,
+      "name": "金帐王庭",
+      "needed": [
+        "enemy_steppe_scout:1",
+        "enemy_xiliao_foot:1",
+        "enemy_xiliao_archer:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_desert_assassin:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "hero_jelme:1",
+        "hero_muqali:1"
+      ],
+      "missing": []
+    },
+    {
+      "n": 3,
+      "name": "碎叶七川",
+      "needed": [
+        "enemy_xiliao_foot:1",
+        "enemy_delhi_skirmisher:1",
+        "enemy_khwarazm_raider:1",
+        "enemy_xiliao_archer:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_desert_assassin:1",
+        "enemy_delhi_elephant:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "hero_jelme:1",
+        "hero_muqali:1"
+      ],
+      "missing": []
+    },
+    {
+      "n": 4,
+      "name": "黄金谷·撒兰",
+      "needed": [
+        "enemy_xiliao_foot:1",
+        "enemy_delhi_skirmisher:1",
+        "enemy_khwarazm_raider:1",
+        "enemy_xiliao_archer:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_desert_assassin:1",
+        "enemy_delhi_elephant:1",
+        "boss_jalal:1",
+        "boss_jalal:2",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "hero_jelme:1",
+        "hero_muqali:1"
+      ],
+      "missing": []
+    },
+    {
+      "n": 5,
+      "name": "赤沙荒漠",
+      "needed": [
+        "enemy_xiliao_foot:1",
+        "enemy_delhi_skirmisher:1",
+        "enemy_khwarazm_raider:1",
+        "enemy_xiliao_archer:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_desert_assassin:1",
+        "enemy_delhi_elephant:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "hero_jelme:1",
+        "hero_muqali:1"
+      ],
+      "missing": []
+    },
+    {
+      "n": 6,
+      "name": "雪脊山口",
+      "needed": [
+        "enemy_xiliao_foot:1",
+        "enemy_delhi_skirmisher:1",
+        "enemy_khwarazm_raider:1",
+        "enemy_xiliao_archer:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_desert_assassin:1",
+        "enemy_delhi_elephant:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1"
+      ],
+      "missing": [
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "hero_uriyangkhadai:1"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "五河边境",
+      "needed": [
+        "enemy_xiliao_foot:1",
+        "enemy_delhi_skirmisher:1",
+        "enemy_khwarazm_raider:1",
+        "enemy_xiliao_archer:1",
+        "enemy_khwarazm_heavy:1",
+        "enemy_desert_assassin:1",
+        "enemy_delhi_elephant:1",
+        "boss_bahadur:1",
+        "boss_bahadur:2",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1"
+      ],
+      "missing": [
+        "boss_bahadur:1",
+        "boss_bahadur:2",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "hero_uriyangkhadai:1"
+      ]
+    },
+    {
+      "n": 8,
+      "name": "星焰高原",
+      "needed": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_desert_assassin:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ],
+      "missing": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ]
+    },
+    {
+      "n": 9,
+      "name": "孔雀绿洲",
+      "needed": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_desert_assassin:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ],
+      "missing": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ]
+    },
+    {
+      "n": 10,
+      "name": "千塔之城·围城",
+      "needed": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_desert_assassin:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "boss_baghdad:1",
+        "boss_baghdad:2",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ],
+      "missing": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "boss_baghdad:1",
+        "boss_baghdad:2",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ]
+    },
+    {
+      "n": 11,
+      "name": "双鹰原",
+      "needed": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_desert_assassin:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ],
+      "missing": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1"
+      ]
+    },
+    {
+      "n": 12,
+      "name": "玫瑰绿洲·双城",
+      "needed": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_desert_assassin:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1"
+      ],
+      "missing": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_wall_catapult:1",
+        "enemy_crusader_knight:1",
+        "enemy_abbasid_shield:1",
+        "enemy_syrian_cleric:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1"
+      ]
+    },
+    {
+      "n": 13,
+      "name": "长河草原",
+      "needed": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1"
+      ],
+      "missing": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1"
+      ]
+    },
+    {
+      "n": 14,
+      "name": "黑土平原",
+      "needed": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1"
+      ],
+      "missing": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1"
+      ]
+    },
+    {
+      "n": 15,
+      "name": "黑鹰原野",
+      "needed": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1"
+      ],
+      "missing": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1"
+      ]
+    },
+    {
+      "n": 16,
+      "name": "冰河渡口",
+      "needed": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "boss_bela:1",
+        "boss_bela:2",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1"
+      ],
+      "missing": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "boss_bela:1",
+        "boss_bela:2",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1"
+      ]
+    },
+    {
+      "n": 17,
+      "name": "碧海归帆",
+      "needed": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1"
+      ],
+      "missing": [
+        "enemy_rus_axeman:1",
+        "enemy_polish_lancer:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_rus_druzhina:1",
+        "enemy_lithuanian_wolf:1",
+        "enemy_teutonic_warden:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1"
+      ]
+    },
+    {
+      "n": 18,
+      "name": "东溟风暴湾",
+      "needed": [
+        "enemy_kamikaze_samurai:1",
+        "enemy_wakou_skiff:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_abbasid_shield:1",
+        "enemy_desert_assassin:1",
+        "boss_hojo:1",
+        "boss_hojo:2",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1",
+        "hero_genghis:1"
+      ],
+      "missing": [
+        "enemy_kamikaze_samurai:1",
+        "enemy_wakou_skiff:1",
+        "enemy_hungarian_xbow:1",
+        "enemy_abbasid_shield:1",
+        "boss_hojo:1",
+        "boss_hojo:2",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1",
+        "hero_genghis:1"
+      ]
+    },
+    {
+      "n": 19,
+      "name": "藤江迷雾泽",
+      "needed": [
+        "enemy_delhi_skirmisher:1",
+        "enemy_viet_ambusher:1",
+        "enemy_arab_levy:1",
+        "enemy_java_war_elephant:1",
+        "boss_viet_java_tran:1",
+        "boss_viet_java_raden:1",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1",
+        "hero_genghis:1",
+        "hero_kublai:1",
+        "hero_hulagu:1"
+      ],
+      "missing": [
+        "enemy_viet_ambusher:1",
+        "enemy_arab_levy:1",
+        "enemy_java_war_elephant:1",
+        "boss_viet_java_tran:1",
+        "boss_viet_java_raden:1",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1",
+        "hero_genghis:1",
+        "hero_kublai:1",
+        "hero_hulagu:1"
+      ]
+    },
+    {
+      "n": 20,
+      "name": "狮王之谷·决战",
+      "needed": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_mamluk_archer:1",
+        "enemy_mamluk_lancer:1",
+        "enemy_desert_assassin:1",
+        "enemy_syrian_cleric:1",
+        "boss_baibars:1",
+        "boss_baibars:2",
+        "boss_baibars:3",
+        "kesig_archer:1",
+        "kesig_archer:2",
+        "kesig_archer:3",
+        "siege_trebuchet:1",
+        "siege_trebuchet:2",
+        "siege_trebuchet:3",
+        "ordu_pavilion:1",
+        "ordu_pavilion:2",
+        "ordu_pavilion:3",
+        "ilkhan_alchemy:1",
+        "ilkhan_alchemy:2",
+        "ilkhan_alchemy:3",
+        "kesig_sharpshooter:1",
+        "kesig_sharpshooter:2",
+        "kesig_sharpshooter:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_jelme:1",
+        "hero_muqali:1",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1",
+        "hero_genghis:1",
+        "hero_kublai:1",
+        "hero_hulagu:1",
+        "hero_rum_sultan:1"
+      ],
+      "missing": [
+        "enemy_arab_levy:1",
+        "enemy_rum_ghazi:1",
+        "enemy_mamluk_archer:1",
+        "enemy_mamluk_lancer:1",
+        "enemy_syrian_cleric:1",
+        "boss_baibars:1",
+        "boss_baibars:2",
+        "boss_baibars:3",
+        "chagatai_rider:1",
+        "chagatai_rider:2",
+        "chagatai_rider:3",
+        "gh_rus_infantry:1",
+        "gh_rus_infantry:2",
+        "gh_rus_infantry:3",
+        "chagatai_fireox:1",
+        "chagatai_fireox:2",
+        "chagatai_fireox:3",
+        "ilkhan_battering_ram:1",
+        "ilkhan_battering_ram:2",
+        "ilkhan_battering_ram:3",
+        "gh_darughachi:1",
+        "gh_darughachi:2",
+        "gh_darughachi:3",
+        "rum_vassal_camp:1",
+        "rum_vassal_camp:2",
+        "rum_vassal_camp:3",
+        "hero_uriyangkhadai:1",
+        "hero_guokan:1",
+        "hero_jebe:1",
+        "hero_batu:1",
+        "hero_tolui:1",
+        "hero_subutai:1",
+        "hero_chagatai:1",
+        "hero_genghis:1",
+        "hero_kublai:1",
+        "hero_hulagu:1",
+        "hero_rum_sultan:1"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "assetId": "enemy_steppe_scout",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_steppe_scout.glb",
+      "levels": [
+        1,
+        2
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_xiliao_foot",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_xiliao_foot.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_khwarazm_raider",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_khwarazm_raider.glb",
+      "levels": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_xiliao_archer",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_xiliao_archer.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_delhi_skirmisher",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_delhi_skirmisher.glb",
+      "levels": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        19
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_khwarazm_heavy",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_khwarazm_heavy.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_delhi_elephant",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_delhi_elephant.glb",
+      "levels": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "kesig_archer",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "towers/kesig_archer_lv1.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_crossbow"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "kesig_archer",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 2,
+      "phase": null,
+      "source": "towers/kesig_archer_lv2.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_crossbow"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "kesig_archer",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 3,
+      "phase": null,
+      "source": "towers/kesig_archer_lv3.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_crossbow"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "siege_trebuchet",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "towers/siege_trebuchet_lv1.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_sapper"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "siege_trebuchet",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 2,
+      "phase": null,
+      "source": "towers/siege_trebuchet_lv2.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_sapper"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "siege_trebuchet",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 3,
+      "phase": null,
+      "source": "towers/siege_trebuchet_lv3.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_sapper"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "ordu_pavilion",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "towers/ordu_pavilion_lv1.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_drum"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "ordu_pavilion",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 2,
+      "phase": null,
+      "source": "towers/ordu_pavilion_lv2.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_drum"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "ordu_pavilion",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 3,
+      "phase": null,
+      "source": "towers/ordu_pavilion_lv3.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_drum"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "hero_jelme",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_jelme_piece.glb",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "enemy_desert_assassin",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_desert_assassin.glb",
+      "levels": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        18,
+        20
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "ilkhan_alchemy",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "towers/ilkhan_alchemy_lv1.glb",
+      "levels": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_fire"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "ilkhan_alchemy",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 2,
+      "phase": null,
+      "source": "towers/ilkhan_alchemy_lv2.glb",
+      "levels": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_fire"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "ilkhan_alchemy",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 3,
+      "phase": null,
+      "source": "towers/ilkhan_alchemy_lv3.glb",
+      "levels": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_fire"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "hero_muqali",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_muqali_piece.glb",
+      "levels": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "boss_jalal",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_jalal_p1.glb",
+      "levels": [
+        4
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "boss_jalal",
+      "level": 2,
+      "kind": "boss",
+      "modelLevel": 2,
+      "phase": 2,
+      "source": "bosses/boss_jalal_p2.glb",
+      "levels": [
+        4
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "kesig_sharpshooter",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 4,
+      "phase": null,
+      "source": "towers/kesig_sharpshooter_lv4.glb",
+      "levels": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_bolt"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "kesig_sharpshooter",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 5,
+      "phase": null,
+      "source": "towers/kesig_sharpshooter_lv5.glb",
+      "levels": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_bolt"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "kesig_sharpshooter",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 6,
+      "phase": null,
+      "source": "towers/kesig_sharpshooter_lv6.glb",
+      "levels": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_bolt"
+      ],
+      "covered": true
+    },
+    {
+      "assetId": "chagatai_rider",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "towers/chagatai_rider_lv1.glb",
+      "levels": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_rider"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "chagatai_rider",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 2,
+      "phase": null,
+      "source": "towers/chagatai_rider_lv2.glb",
+      "levels": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_rider"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "chagatai_rider",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 3,
+      "phase": null,
+      "source": "towers/chagatai_rider_lv3.glb",
+      "levels": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_rider"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_uriyangkhadai",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_uriyangkhadai_piece.glb",
+      "levels": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_bahadur",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_bahadur_p1.glb",
+      "levels": [
+        7
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_bahadur",
+      "level": 2,
+      "kind": "boss",
+      "modelLevel": 2,
+      "phase": 2,
+      "source": "bosses/boss_bahadur_p2.glb",
+      "levels": [
+        7
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_arab_levy",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_arab_levy.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        19,
+        20
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_rum_ghazi",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_rum_ghazi.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        20
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_wall_catapult",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_wall_catapult.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_crusader_knight",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_crusader_knight.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_abbasid_shield",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_abbasid_shield.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        18
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_syrian_cleric",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_syrian_cleric.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        20
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "gh_rus_infantry",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 4,
+      "phase": null,
+      "source": "towers/gh_rus_infantry_lv4.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_guard"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "gh_rus_infantry",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 5,
+      "phase": null,
+      "source": "towers/gh_rus_infantry_lv5.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_guard"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "gh_rus_infantry",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 6,
+      "phase": null,
+      "source": "towers/gh_rus_infantry_lv6.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_guard"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_guokan",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_guokan_piece.glb",
+      "levels": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_baghdad",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_baghdad_p1.glb",
+      "levels": [
+        10
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_baghdad",
+      "level": 2,
+      "kind": "boss",
+      "modelLevel": 2,
+      "phase": 2,
+      "source": "bosses/boss_baghdad_p2.glb",
+      "levels": [
+        10
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "chagatai_fireox",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 4,
+      "phase": null,
+      "source": "towers/chagatai_fireox_lv4.glb",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_beast"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "chagatai_fireox",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 5,
+      "phase": null,
+      "source": "towers/chagatai_fireox_lv5.glb",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_beast"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "chagatai_fireox",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 6,
+      "phase": null,
+      "source": "towers/chagatai_fireox_lv6.glb",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_beast"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "rum_vassal_camp",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "towers/rum_vassal_camp_lv1.glb",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_vassal"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "rum_vassal_camp",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 2,
+      "phase": null,
+      "source": "towers/rum_vassal_camp_lv2.glb",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_vassal"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "rum_vassal_camp",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 3,
+      "phase": null,
+      "source": "towers/rum_vassal_camp_lv3.glb",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_vassal"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_jebe",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_jebe_piece.glb",
+      "levels": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_rus_axeman",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_rus_axeman.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_polish_lancer",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_polish_lancer.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_hungarian_xbow",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_hungarian_xbow.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_rus_druzhina",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_rus_druzhina.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_lithuanian_wolf",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_lithuanian_wolf.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_teutonic_warden",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_teutonic_warden.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "ilkhan_battering_ram",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 4,
+      "phase": null,
+      "source": "towers/ilkhan_battering_ram_lv4.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_siege"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "ilkhan_battering_ram",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 5,
+      "phase": null,
+      "source": "towers/ilkhan_battering_ram_lv5.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_siege"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "ilkhan_battering_ram",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 6,
+      "phase": null,
+      "source": "towers/ilkhan_battering_ram_lv6.glb",
+      "levels": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_siege"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_batu",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_batu_piece.glb",
+      "levels": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_tolui",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_tolui_piece.glb",
+      "levels": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_bela",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_bela_p1.glb",
+      "levels": [
+        16
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_bela",
+      "level": 2,
+      "kind": "boss",
+      "modelLevel": 2,
+      "phase": 2,
+      "source": "bosses/boss_bela_p2.glb",
+      "levels": [
+        16
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "gh_darughachi",
+      "level": 1,
+      "kind": "tower",
+      "modelLevel": 4,
+      "phase": null,
+      "source": "towers/gh_darughachi_lv4.glb",
+      "levels": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_court"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "gh_darughachi",
+      "level": 2,
+      "kind": "tower",
+      "modelLevel": 5,
+      "phase": null,
+      "source": "towers/gh_darughachi_lv5.glb",
+      "levels": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_court"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "gh_darughachi",
+      "level": 3,
+      "kind": "tower",
+      "modelLevel": 6,
+      "phase": null,
+      "source": "towers/gh_darughachi_lv6.glb",
+      "levels": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "v2_court"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_subutai",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_subutai_piece.glb",
+      "levels": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_chagatai",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_chagatai_piece.glb",
+      "levels": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_kamikaze_samurai",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_kamikaze_samurai.glb",
+      "levels": [
+        18
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_wakou_skiff",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_wakou_skiff.glb",
+      "levels": [
+        18
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_hojo",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_hojo_p1.glb",
+      "levels": [
+        18
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_hojo",
+      "level": 2,
+      "kind": "boss",
+      "modelLevel": 2,
+      "phase": 2,
+      "source": "bosses/boss_hojo_p2.glb",
+      "levels": [
+        18
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_genghis",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_genghis_piece.glb",
+      "levels": [
+        18,
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_viet_ambusher",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_viet_ambusher.glb",
+      "levels": [
+        19
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_java_war_elephant",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_java_war_elephant.glb",
+      "levels": [
+        19
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_viet_java_tran",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_viet_java_tran_p1.glb",
+      "levels": [
+        19
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_viet_java_raden",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_viet_java_raden_p1.glb",
+      "levels": [
+        19
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_kublai",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_kublai_piece.glb",
+      "levels": [
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_hulagu",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_hulagu_piece.glb",
+      "levels": [
+        19,
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_mamluk_archer",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_mamluk_archer.glb",
+      "levels": [
+        20
+      ],
+      "via": [
+        "wave",
+        "bossRef"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "enemy_mamluk_lancer",
+      "level": 1,
+      "kind": "enemy",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "enemies/enemy_mamluk_lancer.glb",
+      "levels": [
+        20
+      ],
+      "via": [
+        "wave"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_baibars",
+      "level": 1,
+      "kind": "boss",
+      "modelLevel": 1,
+      "phase": 1,
+      "source": "bosses/boss_baibars_p1.glb",
+      "levels": [
+        20
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_baibars",
+      "level": 2,
+      "kind": "boss",
+      "modelLevel": 2,
+      "phase": 2,
+      "source": "bosses/boss_baibars_p2.glb",
+      "levels": [
+        20
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "boss_baibars",
+      "level": 3,
+      "kind": "boss",
+      "modelLevel": 3,
+      "phase": 3,
+      "source": "bosses/boss_baibars_p3.glb",
+      "levels": [
+        20
+      ],
+      "via": [
+        "boss"
+      ],
+      "covered": false
+    },
+    {
+      "assetId": "hero_rum_sultan",
+      "level": 1,
+      "kind": "hero",
+      "modelLevel": 1,
+      "phase": null,
+      "source": "heroes/hero_rum_sultan_piece.glb",
+      "levels": [
+        20
+      ],
+      "via": [
+        "station"
+      ],
+      "covered": false
+    }
+  ],
+  "batches": [
+    [
+      "boss_baghdad:1",
+      "boss_baghdad:2",
+      "boss_bela:1",
+      "boss_bela:2",
+      "boss_hojo:1",
+      "boss_hojo:2"
+    ],
+    [
+      "boss_viet_java_tran:1",
+      "boss_viet_java_raden:1",
+      "boss_baibars:1",
+      "boss_baibars:2",
+      "boss_baibars:3"
+    ],
+    [
+      "boss_bahadur:1",
+      "boss_bahadur:2",
+      "enemy_arab_levy:1",
+      "enemy_rum_ghazi:1",
+      "enemy_wall_catapult:1"
+    ],
+    [
+      "enemy_crusader_knight:1",
+      "enemy_abbasid_shield:1",
+      "enemy_syrian_cleric:1",
+      "enemy_rus_axeman:1",
+      "enemy_polish_lancer:1"
+    ],
+    [
+      "enemy_hungarian_xbow:1",
+      "enemy_rus_druzhina:1",
+      "enemy_lithuanian_wolf:1",
+      "enemy_teutonic_warden:1",
+      "enemy_kamikaze_samurai:1"
+    ],
+    [
+      "enemy_wakou_skiff:1",
+      "enemy_viet_ambusher:1",
+      "enemy_java_war_elephant:1",
+      "enemy_mamluk_archer:1",
+      "enemy_mamluk_lancer:1"
+    ],
+    [
+      "hero_uriyangkhadai:1",
+      "hero_guokan:1",
+      "hero_jebe:1",
+      "hero_batu:1",
+      "hero_tolui:1",
+      "hero_subutai:1"
+    ],
+    [
+      "hero_chagatai:1",
+      "hero_genghis:1",
+      "hero_kublai:1",
+      "hero_hulagu:1",
+      "hero_rum_sultan:1"
+    ],
+    [
+      "chagatai_rider:1",
+      "chagatai_rider:2",
+      "chagatai_rider:3",
+      "gh_rus_infantry:1",
+      "gh_rus_infantry:2",
+      "gh_rus_infantry:3"
+    ],
+    [
+      "chagatai_fireox:1",
+      "chagatai_fireox:2",
+      "chagatai_fireox:3",
+      "rum_vassal_camp:1",
+      "rum_vassal_camp:2",
+      "rum_vassal_camp:3"
+    ],
+    [
+      "ilkhan_battering_ram:1",
+      "ilkhan_battering_ram:2",
+      "ilkhan_battering_ram:3",
+      "gh_darughachi:1",
+      "gh_darughachi:2",
+      "gh_darughachi:3"
+    ]
+  ]
+}

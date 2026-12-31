@@ -1,0 +1,297 @@
+{
+ "seed": 7,
+ "noEarly": false,
+ "result": {
+  "win": false,
+  "stars": 0,
+  "hp": 0,
+  "wave": 15
+ },
+ "time": 696,
+ "stats": {
+  "kills": 167,
+  "leaked": 5,
+  "built": 10,
+  "goldEarned": 5896,
+  "goldSpent": 3283,
+  "refunds": 0,
+  "earlyTaken": 15,
+  "earlyAmount": 145
+ },
+ "waveStats": [
+  {
+   "kills": 5,
+   "spawned": 5,
+   "leaked": 0,
+   "early": 19,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 8,
+   "spawned": 8,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 10,
+   "spawned": 10,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 5,
+   "spawned": 5,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 15,
+   "spawned": 15,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 20,
+   "spawned": 20,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 14,
+   "spawned": 14,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 18,
+   "spawned": 18,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 17,
+   "spawned": 17,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 20,
+   "spawned": 20,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 4,
+   "spawned": 4,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 5,
+   "spawned": 7,
+   "leaked": 2,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 10,
+   "spawned": 13,
+   "leaked": 3,
+   "early": 9,
+   "earlyPaid": true
+  }
+ ],
+ "budget": {
+  "startGold": 2820,
+  "killGoldTotal": 6459,
+  "waveBonusTotal": 1995,
+  "earlyActual": 145,
+  "killActual": 3756
+ },
+ "earlyCaps": [
+  [
+   1,
+   19,
+   "ok"
+  ],
+  [
+   2,
+   9,
+   "ok"
+  ],
+  [
+   3,
+   9,
+   "ok"
+  ],
+  [
+   4,
+   9,
+   "ok"
+  ],
+  [
+   5,
+   9,
+   "ok"
+  ],
+  [
+   6,
+   9,
+   "ok"
+  ],
+  [
+   7,
+   9,
+   "ok"
+  ],
+  [
+   8,
+   9,
+   "ok"
+  ],
+  [
+   9,
+   9,
+   "ok"
+  ],
+  [
+   10,
+   9,
+   "ok"
+  ],
+  [
+   11,
+   9,
+   "ok"
+  ],
+  [
+   12,
+   9,
+   "ok"
+  ],
+  [
+   13,
+   9,
+   "ok"
+  ],
+  [
+   14,
+   9,
+   "ok"
+  ],
+  [
+   15,
+   9,
+   "ok"
+  ]
+ ],
+ "towers": [
+  {
+   "pad": "P03",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P07",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P08",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P09",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P10",
+   "level": 3,
+   "hp": 260
+  },
+  {
+   "pad": "P02",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P04",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P06",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P11",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P12",
+   "level": 3,
+   "hp": 260
+  }
+ ],
+ "eventCount": 3821,
+ "leaks": [
+  {
+   "def": "enemy_java_war_elephant",
+   "leak": 3,
+   "hp": 17,
+   "t": 561
+  },
+  {
+   "def": "enemy_java_war_elephant",
+   "leak": 3,
+   "hp": 14,
+   "t": 570
+  },
+  {
+   "def": "enemy_viet_ambusher",
+   "leak": 2,
+   "hp": 12,
+   "t": 627
+  },
+  {
+   "def": "boss_viet_java_tran",
+   "leak": 10,
+   "hp": 2,
+   "t": 630
+  },
+  {
+   "def": "boss_viet_java_raden",
+   "leak": 10,
+   "hp": 0,
+   "t": 696
+  }
+ ]
+}

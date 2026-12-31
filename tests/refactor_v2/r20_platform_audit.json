@@ -1,0 +1,61 @@
+{
+  "xhs.zip": {
+    "size": 3020092,
+    "files": 34
+  },
+  "taptap.zip": {
+    "size": 16210187,
+    "files": 405
+  },
+  "taptap-upload.zip": {
+    "size": 16225577,
+    "files": 405
+  },
+  "douyin.zip": {
+    "size": 16217125,
+    "files": 408
+  },
+  "xhsStatic": {
+    "rootIndex": true,
+    "hasImport": false,
+    "hasFetch": false,
+    "insetShorthand": false,
+    "clarityLinked": true,
+    "rosterExtra": true,
+    "fallbackPng": 18,
+    "embeddedN01": false
+  },
+  "runtime_xhs": {
+    "booted": true,
+    "sprites": true,
+    "built": true,
+    "wave": 1,
+    "levels": 1,
+    "overlay": true,
+    "clarity": true,
+    "pageerrors": 0,
+    "externalReqs": 0
+  },
+  "runtime_taptap": {
+    "booted": true,
+    "sprites": false,
+    "built": true,
+    "wave": 1,
+    "levels": 20,
+    "overlay": true,
+    "clarity": true,
+    "pageerrors": 0,
+    "externalReqs": 0
+  },
+  "runtime_douyin": {
+    "booted": true,
+    "sprites": false,
+    "built": true,
+    "wave": 1,
+    "levels": 20,
+    "overlay": true,
+    "clarity": true,
+    "pageerrors": 0,
+    "externalReqs": 0
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "suite": "platform_taptap_ads_v2",
+  "finishedAt": "2026-12-31T07:33:51.280Z",
+  "summary": {
+    "PASS": 18,
+    "FAIL": 0
+  },
+  "results": [
+    {
+      "name": "web-no-sdk: 免费补给入口可见",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "web-no-sdk: 本地模拟完成后发奖 (+30金 +1银)",
+      "ok": true,
+      "detail": "{\"gold\":30,\"horseshoes\":1,\"ad\":{\"lastDay\":20261231,\"count\":1},\"adState\":{\"available\":false,\"xhs\":false,\"xhsVersion\":0,\"claimedToday\":true,\"modal\":\"realm\"},\"modalOpen\":true}"
+    },
+    {
+      "name": "web-no-sdk: 无 pageerror",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "taptap-ended: 调用宿主 createRewardedVideoAd（竖屏广告位）",
+      "ok": true,
+      "detail": "[{\"adUnitId\":\"1065042\",\"orientation\":\"portrait\"}]"
+    },
+    {
+      "name": "taptap-ended: isEnded===true 发奖",
+      "ok": true,
+      "detail": "{\"gold\":30,\"horseshoes\":1}"
+    },
+    {
+      "name": "taptap-ended: 当日已领后不再弹出广告",
+      "ok": true,
+      "detail": "calls=1"
+    },
+    {
+      "name": "taptap-ended: 无 pageerror",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "taptap-cancel: 不发奖",
+      "ok": true,
+      "detail": "{\"gold\":0,\"hs\":0}"
+    },
+    {
+      "name": "taptap-cancel: 原弹窗（经营面板）仍打开",
+      "ok": true,
+      "detail": "modalOpen=true"
+    },
+    {
+      "name": "taptap-cancel: 不观看仍可正常游玩",
+      "ok": true,
+      "detail": "{\"wave\":1,\"phase\":\"prep\"}"
+    },
+    {
+      "name": "taptap-cancel: 无 pageerror",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "taptap-error: 失败不发奖",
+      "ok": true,
+      "detail": "{\"gold\":0}"
+    },
+    {
+      "name": "taptap-error: 给出提示且弹窗仍在",
+      "ok": true,
+      "detail": "toast=true"
+    },
+    {
+      "name": "taptap-error: 失败后仍可继续游玩",
+      "ok": true,
+      "detail": "{\"wave\":1}"
+    },
+    {
+      "name": "taptap-error: 无 pageerror",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "taptap-play: 不调用广告（免费无广告）",
+      "ok": true,
+      "detail": "calls=0"
+    },
+    {
+      "name": "taptap-play: 免费补给本地模拟发奖",
+      "ok": true,
+      "detail": "{\"gold\":30}"
+    },
+    {
+      "name": "taptap-play: 无 pageerror",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

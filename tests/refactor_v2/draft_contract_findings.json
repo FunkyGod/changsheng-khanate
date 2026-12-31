@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-12-29T06:39:31.457Z",
+  "target": "data/refactor_v2/level_01_苍狼原.json (v1.1 draft, NOT locked per docs/21)",
+  "note": "DRAFT REVIEW findings for planner v1.2 — not a product verdict",
+  "count": 8,
+  "findings": [
+    {
+      "kind": "budget-with-early-inconsistent",
+      "expected": 1724,
+      "declared": 85,
+      "note": "含提前奖励上限=普通预算+85=1724",
+      "area": "B-budget"
+    },
+    {
+      "kind": "budget-no-w1-inconsistent",
+      "expected": 1709,
+      "declared": 70,
+      "note": "不领首波=普通预算+70=1709",
+      "area": "B-budget"
+    },
+    {
+      "kind": "budget-theoretical-max-removed",
+      "declared": 1724,
+      "note": "全击杀预算非必得（漏怪无击杀收入）；theoreticalMax 口径已撤销，只保留 1639/1724/1709",
+      "area": "B-budget"
+    },
+    {
+      "kind": "pad-cover-px",
+      "viewport": "360x640",
+      "pad": "P10",
+      "coverPx": 57,
+      "min": 60,
+      "note": "塔位在屏幕上的实际道路覆盖过小，玩家感知不到价值",
+      "area": "D-projected-coverage"
+    },
+    {
+      "kind": "road-union-cover",
+      "viewport": "360x640",
+      "union": 0.768,
+      "min": 0.85,
+      "note": "整路联合覆盖不足：存在明显火力真空段",
+      "area": "D-projected-coverage"
+    },
+    {
+      "kind": "road-union-cover",
+      "viewport": "390x844",
+      "union": 0.766,
+      "min": 0.85,
+      "note": "整路联合覆盖不足：存在明显火力真空段",
+      "area": "D-projected-coverage"
+    },
+    {
+      "kind": "road-union-cover",
+      "viewport": "412x915",
+      "union": 0.768,
+      "min": 0.85,
+      "note": "整路联合覆盖不足：存在明显火力真空段",
+      "area": "D-projected-coverage"
+    },
+    {
+      "kind": "small-screen-pan-default",
+      "smallScreenMode": "整图 fit（scale≈2.8045）已全高可见：首关默认稳定全图视角，不做自动追焦/纵向平移/迷你全览（自动追焦会藏路且不切实际的放大）；模型视觉尺寸独立调整（视觉脚底可大于逻辑尺寸），不随逻辑 scale 缩",
+      "note": "v1.1 小屏自动平移+迷你全览条已撤销；360 用 fit≈2.8045 全图可见，触控热区不缩小",
+      "area": "F-camera"
+    }
+  ]
+}

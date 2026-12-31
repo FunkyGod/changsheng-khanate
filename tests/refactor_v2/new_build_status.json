@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-29T06:20:29.009Z",
+  "requestedRoot": "D:\\Code\\game_MongolEmpire\\dist\\refactor-v2",
+  "generation": "refactor-v2",
+  "status": "WAITING_NEW_BUILD",
+  "acceptance": "NOT_RUN",
+  "dependencies": [
+    "Lead提供首关构建入口及hash",
+    "Lead同步最终地图/事件/存档契约",
+    "首关视觉与玩法由Lead审查后才扩展20关"
+  ]
+}

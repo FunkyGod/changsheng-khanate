@@ -1,0 +1,7 @@
+{
+ "base": "r11",
+ "change": "level.hpBase 54(computed)->30 override; waves identical to r11",
+ "sha_r11": "d84ad343fc1216f1",
+ "r12_sha": "03ebcb67ce79eeef8d6a1f56771ed065f1bab86d2eddac74d351ef6f96504f44",
+ "hpBase": 30
+}

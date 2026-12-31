@@ -1,0 +1,106 @@
+{
+ "version": "v2.1.0-rc",
+ "candidate": "R20",
+ "web": {
+  "dir_MB": 29.77,
+  "v2.js": "8615c91d558c02858433fd3721302bdcf358ba212c89cc88697ca4120b0c82a9",
+  "v2.css": "198fb05152e38d99220368befd335d702cee34ea588944359655ba394a1ac987",
+  "clarity.css": "f2565581d78c1a2f2374deacd55e76add9259a3914dc3f24c672de67f30be01b",
+  "index.html": "f13c1c980e6e4779925335e67198f457063fc04c52dcb8bb3a27cd03b9ccdc59"
+ },
+ "packages": {
+  "TapTap-H5候选.zip": {
+   "bytes": 16215981,
+   "mb": 15.46,
+   "files": 406,
+   "sha256": "199e275bd347637ae196b691526064b3afbebaed0b915d9a5969411a06669398"
+  },
+  "TapTap-H5上传包.zip": {
+   "bytes": 16231409,
+   "mb": 15.48,
+   "files": 406,
+   "sha256": "7a31069bfaf8135639b39916eaf679f288b5147db23be9d288215badc264284a"
+  },
+  "小红书小工具候选.zip": {
+   "bytes": 3020092,
+   "mb": 2.88,
+   "files": 34,
+   "sha256": "decab1b8dadc881eec521668c9956acbf469df648b7b138624dc77cb039416d8"
+  },
+  "抖音小站候选.zip": {
+   "bytes": 16217125,
+   "mb": 15.47,
+   "files": 408,
+   "sha256": "8bc004823f787e07fb4819037d038397e708e4eff64ed36d2c89952f89475e78"
+  }
+ },
+ "tests": {
+  "r20_all_pass": true,
+  "pageerrors": 0
+ },
+ "platform": {
+  "xhs.zip": {
+   "size": 3020092,
+   "files": 34
+  },
+  "taptap.zip": {
+   "size": 16215981,
+   "files": 406
+  },
+  "taptap-upload.zip": {
+   "size": 16231409,
+   "files": 406
+  },
+  "douyin.zip": {
+   "size": 16217125,
+   "files": 408
+  },
+  "xhsStatic": {
+   "rootIndex": true,
+   "hasImport": false,
+   "hasFetch": false,
+   "insetShorthand": false,
+   "clarityLinked": true,
+   "rosterExtra": true,
+   "fallbackPng": 18,
+   "embeddedN01": false
+  },
+  "runtime_xhs": {
+   "booted": true,
+   "sprites": true,
+   "built": true,
+   "wave": 1,
+   "levels": 1,
+   "overlay": true,
+   "clarity": true,
+   "pageerrors": 0,
+   "externalReqs": 0
+  },
+  "runtime_taptap": {
+   "booted": true,
+   "sprites": false,
+   "built": true,
+   "wave": 1,
+   "levels": 20,
+   "overlay": true,
+   "clarity": true,
+   "pageerrors": 0,
+   "externalReqs": 0
+  },
+  "runtime_douyin": {
+   "booted": true,
+   "sprites": false,
+   "built": true,
+   "wave": 1,
+   "levels": 20,
+   "overlay": true,
+   "clarity": true,
+   "pageerrors": 0,
+   "externalReqs": 0
+  }
+ },
+ "taptap_ads": {
+  "PASS": 18,
+  "FAIL": 0
+ }
+}

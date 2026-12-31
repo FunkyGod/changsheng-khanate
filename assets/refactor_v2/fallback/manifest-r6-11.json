@@ -1,0 +1,80 @@
+[
+  {
+    "assetId": "ilkhan_battering_ram",
+    "level": 1,
+    "modelLevel": 4,
+    "phase": null,
+    "file": "r6_ilkhan_battering_ram_lv4.png",
+    "map": "r6_ilkhan_battering_ram_lv4.json",
+    "sha256": "83731e31dc9fa5fbcfcd26dcbfb6c5135d5ed9770bf4dbb9eda008d9acd69db8",
+    "bytes": 419118,
+    "count": 224,
+    "mapSha256": "4abbc963de0fe272ebb9a6f4d66d513d3410e2d07802672e4812a7bd3c888148",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "ilkhan_battering_ram",
+    "level": 2,
+    "modelLevel": 5,
+    "phase": null,
+    "file": "r6_ilkhan_battering_ram_lv5.png",
+    "map": "r6_ilkhan_battering_ram_lv5.json",
+    "sha256": "6a345159067845d357010a538e01d8bc515ecd9956829da57d260345dc29a7f9",
+    "bytes": 435580,
+    "count": 224,
+    "mapSha256": "cc0494edab4057a78fa2c43b10249486c34346ebe356da07d27ebe45ceb66c78",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "ilkhan_battering_ram",
+    "level": 3,
+    "modelLevel": 6,
+    "phase": null,
+    "file": "r6_ilkhan_battering_ram_lv6.png",
+    "map": "r6_ilkhan_battering_ram_lv6.json",
+    "sha256": "3553e65ee573c37204163b3f93665a0752efcb4071b61874444176c32b66d653",
+    "bytes": 443218,
+    "count": 224,
+    "mapSha256": "9abbd41d421080a8d40ee69140bc25b7eabd8224a072bfc2c46f0973132d0b9c",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "gh_darughachi",
+    "level": 1,
+    "modelLevel": 4,
+    "phase": null,
+    "file": "r6_gh_darughachi_lv4.png",
+    "map": "r6_gh_darughachi_lv4.json",
+    "sha256": "9f88a09229a7b1f71d72bf6cec649d87aabf09f37a16ee7c36400808ed81a825",
+    "bytes": 365725,
+    "count": 224,
+    "mapSha256": "48ee1ab5c10f7949f5a09128d5d110dcfe0b1f2df6f65700227e1a782f14b97d",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "gh_darughachi",
+    "level": 2,
+    "modelLevel": 5,
+    "phase": null,
+    "file": "r6_gh_darughachi_lv5.png",
+    "map": "r6_gh_darughachi_lv5.json",
+    "sha256": "f30cf7dba1d22157830e0f5be0f97458492c5ed22502be36b9d59c0ec64220a4",
+    "bytes": 373561,
+    "count": 224,
+    "mapSha256": "8e246bc292404c2939cb25194b0501371eab7ec4c5aab63bb3375540f1d43912",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "gh_darughachi",
+    "level": 3,
+    "modelLevel": 6,
+    "phase": null,
+    "file": "r6_gh_darughachi_lv6.png",
+    "map": "r6_gh_darughachi_lv6.json",
+    "sha256": "e9df0dc50116b12148bdf2f3932794b32b62a4643406549cae7cf85ea380c866",
+    "bytes": 381225,
+    "count": 224,
+    "mapSha256": "4c44e5d84acf5c6b3d7d32e014401cff94d6ff6571fe44b5a27676fda1419dd3",
+    "releaseTime": 0.32
+  }
+]

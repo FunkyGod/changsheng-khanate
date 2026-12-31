@@ -1,0 +1,80 @@
+[
+  {
+    "assetId": "boss_baghdad",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_baghdad_p1.png",
+    "map": "r6_boss_baghdad_p1.json",
+    "sha256": "4a63ea4d72b808e8a754dfdab07c5a5438be2d6be6687e222a2a4622d9e95ec4",
+    "bytes": 802517,
+    "count": 224,
+    "mapSha256": "efc2f299296263c7dfe85a8d609f78fb2dfe5192d91120a36014686d0ff58593",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_baghdad",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": 2,
+    "file": "r6_boss_baghdad_p2.png",
+    "map": "r6_boss_baghdad_p2.json",
+    "sha256": "b9b08e35e1b7bb0464872fc9aff5169914f2d9e9a91a38181d9831ffe0f6e3c1",
+    "bytes": 782204,
+    "count": 224,
+    "mapSha256": "45e1202781af21eb3af3a4f4e1954b7984d3bcc1f53969ef24ec43f20dca9893",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_bela",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_bela_p1.png",
+    "map": "r6_boss_bela_p1.json",
+    "sha256": "2fb98273edcc615832e7a22015fb7a10732379b2af252dcae9db366e0086cdc0",
+    "bytes": 480223,
+    "count": 224,
+    "mapSha256": "7cc052193adb962380a3af7ae408608cff4f1c2b859adb069939bfab83d716a3",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_bela",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": 2,
+    "file": "r6_boss_bela_p2.png",
+    "map": "r6_boss_bela_p2.json",
+    "sha256": "5f663ec65b11eb6e5eff2ae8f9ad9c40479d42c532b9dc0075f17cb40754591d",
+    "bytes": 781447,
+    "count": 224,
+    "mapSha256": "f470714e056b6d1dc8ca2e120c38b562779607cc1e50e9e5b78eaf42bb300240",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_hojo",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_hojo_p1.png",
+    "map": "r6_boss_hojo_p1.json",
+    "sha256": "5befba542ec6d8b7d53ba79c8547193251648a7723537252a14fa485cad15cd3",
+    "bytes": 591295,
+    "count": 224,
+    "mapSha256": "b0978dea0ff7ef260a4776674d8cebcbe928bdbe94cd106087b54502e6ba82c2",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_hojo",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": 2,
+    "file": "r6_boss_hojo_p2.png",
+    "map": "r6_boss_hojo_p2.json",
+    "sha256": "6019c7672c3386a337fd1b23ccd2d2ca6e1af3b4cfde851d65bb1fa5f6b15f80",
+    "bytes": 666654,
+    "count": 224,
+    "mapSha256": "525ad05871c4e9fb3331dcfb49c5bf38c3e867bfb78ec4e6487c00de8193ed56",
+    "releaseTime": 0.46
+  }
+]

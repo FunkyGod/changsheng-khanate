@@ -1,0 +1,80 @@
+[
+  {
+    "assetId": "hero_uriyangkhadai",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_uriyangkhadai_piece.png",
+    "map": "r6_hero_uriyangkhadai_piece.json",
+    "sha256": "d8082423521106b4d8bff775478d14f8f5976e79663f87663ebf1d591232a99a",
+    "bytes": 569689,
+    "count": 224,
+    "mapSha256": "fabcdc999e563abdcb9cbab1ab83d29a3b3bb3c210afb351beb06416b8616ead",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_guokan",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_guokan_piece.png",
+    "map": "r6_hero_guokan_piece.json",
+    "sha256": "7f460965910f2317adef701c7cf0b2645013262f4839951c5212ceb6f95bd55b",
+    "bytes": 564735,
+    "count": 224,
+    "mapSha256": "624293287e1b8ac36d7df2e4bdd4a787a0212e01be2f2515482d89b19288e75e",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_jebe",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_jebe_piece.png",
+    "map": "r6_hero_jebe_piece.json",
+    "sha256": "d386937f8d54e029575812854340e0ca27bfe863859ef3d1e55e1f6317da1bed",
+    "bytes": 464815,
+    "count": 224,
+    "mapSha256": "31b59c18dca6b30f9b5f4d6ba2cedee3ebaed6da402c95730a2e3bae161ccfff",
+    "releaseTime": 0.52
+  },
+  {
+    "assetId": "hero_batu",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_batu_piece.png",
+    "map": "r6_hero_batu_piece.json",
+    "sha256": "afc66512f09116506b84fc180076b130d5e3ede76732d0f451d81edc3f2668e9",
+    "bytes": 547173,
+    "count": 224,
+    "mapSha256": "2ade6ebd98f0f00edcb110d6c07dba640089e8d2b032ae25bf37460ff5d2daae",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_tolui",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_tolui_piece.png",
+    "map": "r6_hero_tolui_piece.json",
+    "sha256": "417f54c284f5b42b18ae29ee72f8e260fc769d4901f0985ad0c9bd0758469218",
+    "bytes": 428115,
+    "count": 224,
+    "mapSha256": "cc2c3b3f32fb57aaeceb0ff4e0858e2e4d801355f832377a6a90dedd1ff7f07a",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_subutai",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_subutai_piece.png",
+    "map": "r6_hero_subutai_piece.json",
+    "sha256": "1b7040e157c86614391abbbba75155a8f6d5b121f94d5ff50eed23518a0dcd9c",
+    "bytes": 579420,
+    "count": 224,
+    "mapSha256": "17408fb7286426e6d5ce2aa1bf09a995c908ae4a6e96929d280bee00881d52ad",
+    "releaseTime": 0.38
+  }
+]

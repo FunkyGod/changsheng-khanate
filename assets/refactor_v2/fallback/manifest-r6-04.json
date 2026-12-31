@@ -1,0 +1,67 @@
+[
+  {
+    "assetId": "enemy_crusader_knight",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_crusader_knight.png",
+    "map": "r6_enemy_crusader_knight.json",
+    "sha256": "849889b8e5ac44f33bbbadc26a3741aa085a26b7bceba846690edad31cdddcc3",
+    "bytes": 423193,
+    "count": 224,
+    "mapSha256": "6fda75f12fbfed6ee15bab74a977d2ea57cf87ec0f922b08fb2f5e3e19841f0f",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_abbasid_shield",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_abbasid_shield.png",
+    "map": "r6_enemy_abbasid_shield.json",
+    "sha256": "7ad2c58a53fbc4186d91dadb2dccbf360fe7bb2b5fe08947b7e61d38ad96e4ea",
+    "bytes": 396398,
+    "count": 224,
+    "mapSha256": "1311c9072371d3a17a8fa7f651e03f4ba595f1f6818c50c672438708450b3dde",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_syrian_cleric",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_syrian_cleric.png",
+    "map": "r6_enemy_syrian_cleric.json",
+    "sha256": "a9d5bf0af3fb7882dcbe153e3ec5e83f1b9ecb07e3fdff83facffa47e0fd6d6d",
+    "bytes": 572359,
+    "count": 224,
+    "mapSha256": "007d93932abeb63c61f66da39a057073089be80000bc4fd27424ace9b28a996e",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_rus_axeman",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_rus_axeman.png",
+    "map": "r6_enemy_rus_axeman.json",
+    "sha256": "4c21795feeece258c82641a3c3d6dc9365b24c307892876356aa6b626d967ba9",
+    "bytes": 451177,
+    "count": 224,
+    "mapSha256": "47411252048b59d97381f18bd7fffc35d90db483653b5e4e141c3dfa9902f432",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_polish_lancer",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_polish_lancer.png",
+    "map": "r6_enemy_polish_lancer.json",
+    "sha256": "ead9f0144ae25640fe0cadf2cea2fc5c61f7fffdae4f49d3dc7ede6d3a197609",
+    "bytes": 524545,
+    "count": 224,
+    "mapSha256": "04d524006ae2e3b2148421d163d13fa3be252598cc52d31f96be935e7b4d0111",
+    "releaseTime": 0.4
+  }
+]

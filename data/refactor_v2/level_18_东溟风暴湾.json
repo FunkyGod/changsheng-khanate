@@ -1,0 +1,765 @@
+{
+  "$schema": "refactor_v2/level_contract@1.2 — 竖屏塔防关卡契约（N01 冻结样板推广；坐标 x:0-100/y:0-178，9:16）",
+  "level": {
+    "id": "v2_lv18",
+    "name": "东溟风暴湾",
+    "env": "typhoon",
+    "act": 4,
+    "parTimeSec": 260,
+    "castleHp": 20,
+    "startGold": 2530,
+    "commandCap": 13,
+    "waveCount": 15,
+    "boss": "boss_hojo",
+    "win": "守住 15 波且城防 > 0",
+    "lose": "城防降至 0"
+  },
+  "world": {
+    "w": 100.0,
+    "h": 178.0,
+    "aspect": "9:16",
+    "roadWidth": 6.0,
+    "viewport": {
+      "battlefieldShareMin": 0.78
+    },
+    "fit": {
+      "base": "scale = min(屏宽/100, 屏高×0.78/178)；首关默认稳定全图视角",
+      "touch": "触控热区独立于模型几何且 ≥44px；塔位中心投影间距 ≥44px（min_gap 16u 保证）"
+    }
+  },
+  "road": {
+    "entry": {
+      "x": 10,
+      "y": 2,
+      "dir": "down",
+      "note": "敌营入口（模板路型自动生成）"
+    },
+    "castleGate": {
+      "x": 50,
+      "y": 170
+    },
+    "waypoints": [
+      [
+        [
+          8,
+          6
+        ],
+        [
+          30,
+          6
+        ],
+        [
+          62,
+          6
+        ],
+        [
+          86,
+          8
+        ],
+        [
+          92,
+          14
+        ],
+        [
+          60,
+          14
+        ],
+        [
+          30,
+          14
+        ],
+        [
+          8,
+          14
+        ]
+      ],
+      [
+        [
+          10,
+          30
+        ],
+        [
+          10,
+          52
+        ],
+        [
+          26,
+          68
+        ],
+        [
+          58,
+          74
+        ],
+        [
+          80,
+          88
+        ],
+        [
+          80,
+          110
+        ],
+        [
+          60,
+          126
+        ],
+        [
+          46,
+          140
+        ],
+        [
+          50,
+          170
+        ]
+      ]
+    ],
+    "routes": [
+      [
+        [
+          8,
+          6
+        ],
+        [
+          30,
+          6
+        ],
+        [
+          62,
+          6
+        ],
+        [
+          86,
+          8
+        ],
+        [
+          92,
+          14
+        ],
+        [
+          60,
+          14
+        ],
+        [
+          30,
+          14
+        ],
+        [
+          8,
+          14
+        ]
+      ],
+      [
+        [
+          10,
+          30
+        ],
+        [
+          10,
+          52
+        ],
+        [
+          26,
+          68
+        ],
+        [
+          58,
+          74
+        ],
+        [
+          80,
+          88
+        ],
+        [
+          80,
+          110
+        ],
+        [
+          60,
+          126
+        ],
+        [
+          46,
+          140
+        ],
+        [
+          50,
+          170
+        ]
+      ]
+    ],
+    "multiRoute": true,
+    "moveRule": "多路图敌人按组分配路线（routes 顺序轮转）；沿中心线行进，不可穿越禁建区/塔位"
+  },
+  "castle": {
+    "x": 50,
+    "y": 174,
+    "w": 22,
+    "h": 8,
+    "hp": 20
+  },
+  "noBuildZones": [
+    {
+      "id": "rock_0",
+      "shape": "circle",
+      "x": 8,
+      "y": 20,
+      "r": 5,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "rock_1",
+      "shape": "circle",
+      "x": 31,
+      "y": 57,
+      "r": 6,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "rock_2",
+      "shape": "circle",
+      "x": 54,
+      "y": 94,
+      "r": 7,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    }
+  ],
+  "pads": [
+    {
+      "id": "P01",
+      "x": 76.0,
+      "y": 27.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 61.0,
+      "coversSegments": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P02",
+      "x": 67.0,
+      "y": 99.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 60.5,
+      "coversSegments": [
+        3,
+        4,
+        5
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P03",
+      "x": 19.0,
+      "y": 27.0,
+      "role": "straight",
+      "distToRoad": 9.5,
+      "coverageLen@range22": 60.5,
+      "coversSegments": [
+        0,
+        5,
+        6
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P04",
+      "x": 45.0,
+      "y": 27.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 50.0,
+      "coversSegments": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P05",
+      "x": 27.2,
+      "y": 50.8,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 50.0,
+      "coversSegments": [
+        0,
+        1,
+        2
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P06",
+      "x": 62.2,
+      "y": 142.2,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 48.5,
+      "coversSegments": [
+        5,
+        6,
+        7
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P07",
+      "x": 44.4,
+      "y": 58.2,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 38.0,
+      "coversSegments": [
+        1,
+        2,
+        3
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P08",
+      "x": 92,
+      "y": 24,
+      "role": "focus",
+      "distToRoad": 10.0,
+      "coverageLen@range22": 37.0,
+      "coversSegments": [
+        2,
+        3,
+        4
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P09",
+      "x": 39.6,
+      "y": 83.8,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 37.0,
+      "coversSegments": [
+        1,
+        2,
+        3
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    }
+  ],
+  "units_v2_ref": "combat_schema_v2.json#verifiedBaseline.units（基线数值唯一来源）",
+  "balanceRef": "combat_schema_v2.json @1.1",
+  "waves": [
+    {
+      "n": 1,
+      "prepareSeconds": 10,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 5,
+          "interval": 2.4
+        }
+      ],
+      "bossId": null,
+      "bonus": 67
+    },
+    {
+      "n": 2,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 7,
+          "interval": 1.6
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 2,
+          "interval": 1.6
+        }
+      ],
+      "bossId": null,
+      "bonus": 75
+    },
+    {
+      "n": 3,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_hungarian_xbow",
+          "count": 2,
+          "interval": 2.2
+        }
+      ],
+      "bossId": null,
+      "bonus": 83
+    },
+    {
+      "n": 4,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 8,
+          "interval": 1.0
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 1,
+          "interval": 1.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 91
+    },
+    {
+      "n": 5,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 5,
+          "interval": 1.4
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 5,
+          "interval": 1.1
+        }
+      ],
+      "bossId": null,
+      "bonus": 99
+    },
+    {
+      "n": 6,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 2,
+          "interval": 2.4
+        },
+        {
+          "enemy": "enemy_hungarian_xbow",
+          "count": 5,
+          "interval": 1.4
+        }
+      ],
+      "bossId": null,
+      "bonus": 107
+    },
+    {
+      "n": 7,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 10,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 3,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 5,
+          "interval": 1.3
+        }
+      ],
+      "bossId": null,
+      "bonus": 115
+    },
+    {
+      "n": 8,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 12,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 3,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 8,
+          "interval": 0.9
+        }
+      ],
+      "bossId": null,
+      "bonus": 123
+    },
+    {
+      "n": 9,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 14,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 4,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 6,
+          "interval": 1.3
+        }
+      ],
+      "bossId": null,
+      "bonus": 131
+    },
+    {
+      "n": 10,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 16,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 4,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 9,
+          "interval": 0.9
+        }
+      ],
+      "bossId": null,
+      "bonus": 139
+    },
+    {
+      "n": 11,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 18,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 5,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 6,
+          "interval": 1.3
+        }
+      ],
+      "bossId": null,
+      "bonus": 147
+    },
+    {
+      "n": 12,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 20,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 5,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 10,
+          "interval": 0.9
+        }
+      ],
+      "bossId": null,
+      "bonus": 155
+    },
+    {
+      "n": 13,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_desert_assassin",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 1,
+          "interval": 6.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 163
+    },
+    {
+      "n": 14,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_abbasid_shield",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 2,
+          "interval": 6.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 171
+    },
+    {
+      "n": 15,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_wakou_skiff",
+          "count": 8,
+          "interval": 2.0
+        },
+        {
+          "enemy": "enemy_kamikaze_samurai",
+          "count": 10,
+          "interval": 1.8
+        }
+      ],
+      "bossId": "boss_hojo",
+      "bonus": 299
+    }
+  ],
+  "economy_v2": {
+    "killGoldTable": {
+      "enemy_desert_assassin": 17,
+      "enemy_abbasid_shield": 25,
+      "enemy_hungarian_xbow": 18,
+      "enemy_kamikaze_samurai": 28,
+      "enemy_wakou_skiff": 25
+    },
+    "killCoefficientK": 0.8303,
+    "earlyWaveBonus": {
+      "formula": "floor(min(prepareSeconds×2, 波奖×50%, 40))",
+      "trigger": "玩家真正按下「提前开波」按钮，每波限 1 次",
+      "perWaveCapTable": {
+        "W1": 20,
+        "W2": 10,
+        "W3": 10,
+        "W4": 10,
+        "W5": 10,
+        "W6": 10,
+        "W7": 10,
+        "W8": 10,
+        "W9": 10,
+        "W10": 10,
+        "W11": 10,
+        "W12": 10,
+        "W13": 10,
+        "W14": 10,
+        "W15": 10
+      },
+      "perWavePrepareSeconds": {
+        "W1": 10,
+        "W2": 5,
+        "W3": 5,
+        "W4": 5,
+        "W5": 5,
+        "W6": 5,
+        "W7": 5,
+        "W8": 5,
+        "W9": 5,
+        "W10": 5,
+        "W11": 5,
+        "W12": 5,
+        "W13": 5,
+        "W14": 5,
+        "W15": 5
+      },
+      "auditRule": "发放次数==提前开波次数；金额≤floor(min(prepareSeconds×2,波奖×50%,40))"
+    },
+    "budgetExact": {
+      "startGold": 2530,
+      "killGoldTotal": 6287,
+      "waveBonusTotal": 1965,
+      "normalBudget": 10782,
+      "earlyRewardMaxAll": 160,
+      "theoreticalMax": 10942,
+      "reconcileNote": "k=0.8303 使 v2 总收入 == 旧版闭环预算 11607G 口径"
+    },
+    "sellRefund": 0.75
+  },
+  "envMechanic": "typhoon",
+  "uiContract": {
+    "hud": [
+      "城防 20/20",
+      "倒计时",
+      "金币",
+      "第n/N波",
+      "暂停/倍速"
+    ],
+    "buildBar": "底部 5 格建造栏",
+    "waveBanner": "波次标题+提示居中 2.5s"
+  }
+}

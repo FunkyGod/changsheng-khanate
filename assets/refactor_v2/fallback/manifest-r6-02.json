@@ -1,0 +1,67 @@
+[
+  {
+    "assetId": "boss_viet_java_tran",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_viet_java_tran_p1.png",
+    "map": "r6_boss_viet_java_tran_p1.json",
+    "sha256": "810c1262836b34b269d8a4efbb973e8013564554c8639c0c995171d445818f70",
+    "bytes": 573007,
+    "count": 224,
+    "mapSha256": "01d604655911ab844ecfad266817e2ff48bb9d1ba551c133a985ebd316111fdf",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_viet_java_raden",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_viet_java_raden_p1.png",
+    "map": "r6_boss_viet_java_raden_p1.json",
+    "sha256": "9c0422fba1d3aca8335c2fd65cc87e1740a9fdd74277114b9548d2e9ae9b8e86",
+    "bytes": 599206,
+    "count": 224,
+    "mapSha256": "e4f574f107ff3c173cbbf7daf0c37eef0a30ac3e3205dcdc4f20606ee74fd167",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_baibars",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_baibars_p1.png",
+    "map": "r6_boss_baibars_p1.json",
+    "sha256": "1d2c54367faea7aabd2dadc9cbdb2d07766da46a4f00546563d1f9bcaf322500",
+    "bytes": 497534,
+    "count": 224,
+    "mapSha256": "ef86e7e06b81e2d3d6cba1e93c25da6250dfb973970f4394ebb627c29613b34a",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_baibars",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": 2,
+    "file": "r6_boss_baibars_p2.png",
+    "map": "r6_boss_baibars_p2.json",
+    "sha256": "2a6a8a98e1cde1889ef7aab4b0259237b0fc512c0e145bac57a910c13f67f1ef",
+    "bytes": 608132,
+    "count": 224,
+    "mapSha256": "46a57842b20b77c40185a900cfc78db3565de80f54512827080c20d12a2ec7de",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_baibars",
+    "level": 3,
+    "modelLevel": 3,
+    "phase": 3,
+    "file": "r6_boss_baibars_p3.png",
+    "map": "r6_boss_baibars_p3.json",
+    "sha256": "8604302872a90416bd8887ea721eb87a2178a25e5c0c911fccec558cdc423cea",
+    "bytes": 654099,
+    "count": 224,
+    "mapSha256": "795503f5fb1f59cced376ca29c1c1ea45125b01b2485be8faf5786e774587b7d",
+    "releaseTime": 0.46
+  }
+]

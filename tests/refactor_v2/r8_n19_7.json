@@ -1,0 +1,183 @@
+{
+ "level": 19,
+ "seed": 7,
+ "contract": "r8",
+ "contractFile": "level_19_藤江迷雾泽.r8.json",
+ "result": {
+  "win": false,
+  "stars": 0,
+  "hp": 0,
+  "wave": 13
+ },
+ "stats": {
+  "kills": 208,
+  "leaked": 7,
+  "built": 10,
+  "goldEarned": 7607,
+  "goldSpent": 3283,
+  "refunds": 0,
+  "earlyTaken": 13,
+  "earlyAmount": 127
+ },
+ "time": 750.7833333329792,
+ "waveStats": [
+  {
+   "kills": 5,
+   "spawned": 5,
+   "leaked": 0,
+   "early": 19,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 10,
+   "spawned": 10,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 18,
+   "spawned": 18,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 23,
+   "spawned": 23,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 23,
+   "spawned": 24,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 28,
+   "spawned": 29,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 28,
+   "spawned": 29,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 32,
+   "spawned": 35,
+   "leaked": 3,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 12,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 0,
+   "spawned": 0,
+   "leaked": 0,
+   "early": 0,
+   "earlyPaid": false
+  },
+  {
+   "kills": 0,
+   "spawned": 0,
+   "leaked": 0,
+   "early": 0,
+   "earlyPaid": false
+  }
+ ],
+ "towers": [
+  {
+   "pad": "P03",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P07",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P08",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P09",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P10",
+   "level": 3,
+   "hp": 260
+  },
+  {
+   "pad": "P02",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P04",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P06",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P11",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P12",
+   "level": 3,
+   "hp": 260
+  }
+ ],
+ "eventCount": 4802
+}

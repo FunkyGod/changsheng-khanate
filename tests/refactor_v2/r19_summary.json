@@ -1,0 +1,21 @@
+{
+ "web": {
+  "v2.js": "3e0674523158c02126eba31726b57f9e115420d30347a86237e38bfe43602c0a",
+  "v2.css": "198fb05152e38d99220368befd335d702cee34ea588944359655ba394a1ac987",
+  "dir_MB": 29.6
+ },
+ "frozen_checks": {
+  "r18_js": "c831b1f20f11da1e7623a6ba",
+  "r17_js": "5d5c2d9505206511f663deed"
+ },
+ "evidence": [
+  "r19_390x844_glb.png",
+  "r19_cmp_r18.png",
+  "r19_cmp_r19.png",
+  "r19_dense_glb.png",
+  "r19_dense_lowfx.png"
+ ],
+ "test_scripts": [
+  "game/v2/scripts/_r19test.mjs"
+ ]
+}

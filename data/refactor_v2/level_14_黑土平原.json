@@ -1,0 +1,634 @@
+{
+  "$schema": "refactor_v2/level_contract@1.2 — 竖屏塔防关卡契约（N01 冻结样板推广；坐标 x:0-100/y:0-178，9:16）",
+  "level": {
+    "id": "v2_lv14",
+    "name": "黑土平原",
+    "env": "ice_river",
+    "act": 3,
+    "parTimeSec": 240,
+    "castleHp": 20,
+    "startGold": 1620,
+    "commandCap": 12,
+    "waveCount": 12,
+    "boss": null,
+    "win": "守住 12 波且城防 > 0",
+    "lose": "城防降至 0"
+  },
+  "world": {
+    "w": 100.0,
+    "h": 178.0,
+    "aspect": "9:16",
+    "roadWidth": 6.0,
+    "viewport": {
+      "battlefieldShareMin": 0.78
+    },
+    "fit": {
+      "base": "scale = min(屏宽/100, 屏高×0.78/178)；首关默认稳定全图视角",
+      "touch": "触控热区独立于模型几何且 ≥44px；塔位中心投影间距 ≥44px（min_gap 16u 保证）"
+    }
+  },
+  "road": {
+    "entry": {
+      "x": 86,
+      "y": 2,
+      "dir": "down",
+      "note": "敌营入口（模板路型自动生成）"
+    },
+    "castleGate": {
+      "x": 50,
+      "y": 170
+    },
+    "waypoints": [
+      [
+        86,
+        4
+      ],
+      [
+        86,
+        20
+      ],
+      [
+        68,
+        32
+      ],
+      [
+        36,
+        32
+      ],
+      [
+        18,
+        46
+      ],
+      [
+        18,
+        62
+      ],
+      [
+        50,
+        76
+      ],
+      [
+        72,
+        90
+      ],
+      [
+        72,
+        108
+      ],
+      [
+        54,
+        124
+      ],
+      [
+        32,
+        138
+      ],
+      [
+        32,
+        152
+      ],
+      [
+        50,
+        162
+      ],
+      [
+        50,
+        170
+      ]
+    ],
+    "routes": null,
+    "multiRoute": false,
+    "moveRule": "多路图敌人按组分配路线（routes 顺序轮转）；沿中心线行进，不可穿越禁建区/塔位"
+  },
+  "castle": {
+    "x": 50,
+    "y": 174,
+    "w": 22,
+    "h": 8,
+    "hp": 20
+  },
+  "noBuildZones": [
+    {
+      "id": "rock_0",
+      "shape": "circle",
+      "x": 8,
+      "y": 20,
+      "r": 5,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "rock_1",
+      "shape": "circle",
+      "x": 31,
+      "y": 57,
+      "r": 6,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "rock_2",
+      "shape": "circle",
+      "x": 54,
+      "y": 94,
+      "r": 7,
+      "kind": "rock",
+      "note": "主题山石（美术细化）"
+    },
+    {
+      "id": "river",
+      "shape": "rect",
+      "x": 46,
+      "y": 30,
+      "w": 8,
+      "h": 90,
+      "kind": "water",
+      "note": "冰河主河道（冰封期可通行捷径，契约标注）"
+    }
+  ],
+  "pads": [
+    {
+      "id": "P01",
+      "x": 35.0,
+      "y": 49.3,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 75.0,
+      "coversSegments": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P02",
+      "x": 50.0,
+      "y": 142.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 68.5,
+      "coversSegments": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P03",
+      "x": 59.0,
+      "y": 99.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 61.0,
+      "coversSegments": [
+        6,
+        7,
+        8
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P04",
+      "x": 69.8,
+      "y": 15.2,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 51.0,
+      "coversSegments": [
+        0,
+        1,
+        2
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P05",
+      "x": 52.0,
+      "y": 45.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 38.5,
+      "coversSegments": [
+        1,
+        2,
+        3
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P06",
+      "x": 52.0,
+      "y": 19.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 38.0,
+      "coversSegments": [
+        1,
+        2,
+        3
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P07",
+      "x": 75,
+      "y": 39,
+      "role": "focus",
+      "distToRoad": 9.7,
+      "coverageLen@range22": 36.5,
+      "coversSegments": [
+        0,
+        1,
+        2
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P08",
+      "x": 18,
+      "y": 72,
+      "role": "focus",
+      "distToRoad": 9.2,
+      "coverageLen@range22": 36.5,
+      "coversSegments": [
+        4,
+        5
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P09",
+      "x": 36.0,
+      "y": 120.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 36.0,
+      "coversSegments": [
+        8,
+        9,
+        10
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    },
+    {
+      "id": "P10",
+      "x": 68.0,
+      "y": 72.0,
+      "role": "straight",
+      "distToRoad": 13.0,
+      "coverageLen@range22": 35.0,
+      "coversSegments": [
+        5,
+        6,
+        7
+      ],
+      "allowed": [
+        "ground"
+      ],
+      "unlockWave": 1
+    }
+  ],
+  "units_v2_ref": "combat_schema_v2.json#verifiedBaseline.units（基线数值唯一来源）",
+  "balanceRef": "combat_schema_v2.json @1.1",
+  "waves": [
+    {
+      "n": 1,
+      "prepareSeconds": 10,
+      "groups": [
+        {
+          "enemy": "enemy_rus_axeman",
+          "count": 5,
+          "interval": 2.4
+        }
+      ],
+      "bossId": null,
+      "bonus": 58
+    },
+    {
+      "n": 2,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_axeman",
+          "count": 7,
+          "interval": 1.6
+        },
+        {
+          "enemy": "enemy_polish_lancer",
+          "count": 2,
+          "interval": 1.6
+        }
+      ],
+      "bossId": null,
+      "bonus": 66
+    },
+    {
+      "n": 3,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_polish_lancer",
+          "count": 5,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_hungarian_xbow",
+          "count": 2,
+          "interval": 2.2
+        }
+      ],
+      "bossId": null,
+      "bonus": 74
+    },
+    {
+      "n": 4,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_axeman",
+          "count": 8,
+          "interval": 1.0
+        },
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 1,
+          "interval": 1.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 82
+    },
+    {
+      "n": 5,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_lithuanian_wolf",
+          "count": 5,
+          "interval": 1.4
+        },
+        {
+          "enemy": "enemy_polish_lancer",
+          "count": 5,
+          "interval": 1.1
+        }
+      ],
+      "bossId": null,
+      "bonus": 90
+    },
+    {
+      "n": 6,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 2,
+          "interval": 2.4
+        },
+        {
+          "enemy": "enemy_hungarian_xbow",
+          "count": 5,
+          "interval": 1.4
+        }
+      ],
+      "bossId": null,
+      "bonus": 98
+    },
+    {
+      "n": 7,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_axeman",
+          "count": 10,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 3,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_lithuanian_wolf",
+          "count": 5,
+          "interval": 1.3
+        }
+      ],
+      "bossId": null,
+      "bonus": 106
+    },
+    {
+      "n": 8,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_axeman",
+          "count": 12,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 3,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_polish_lancer",
+          "count": 8,
+          "interval": 0.9
+        }
+      ],
+      "bossId": null,
+      "bonus": 114
+    },
+    {
+      "n": 9,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_axeman",
+          "count": 14,
+          "interval": 0.85
+        },
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 4,
+          "interval": 2.1
+        },
+        {
+          "enemy": "enemy_lithuanian_wolf",
+          "count": 6,
+          "interval": 1.3
+        }
+      ],
+      "bossId": null,
+      "bonus": 122
+    },
+    {
+      "n": 10,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 4,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_lithuanian_wolf",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_teutonic_warden",
+          "count": 1,
+          "interval": 6.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 130
+    },
+    {
+      "n": 11,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 4,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_polish_lancer",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_teutonic_warden",
+          "count": 2,
+          "interval": 6.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 138
+    },
+    {
+      "n": 12,
+      "prepareSeconds": 5,
+      "groups": [
+        {
+          "enemy": "enemy_rus_druzhina",
+          "count": 4,
+          "interval": 1.8
+        },
+        {
+          "enemy": "enemy_hungarian_xbow",
+          "count": 6,
+          "interval": 1.2
+        },
+        {
+          "enemy": "enemy_teutonic_warden",
+          "count": 2,
+          "interval": 6.0
+        }
+      ],
+      "bossId": null,
+      "bonus": 146
+    }
+  ],
+  "economy_v2": {
+    "killGoldTable": {
+      "enemy_rus_axeman": 10,
+      "enemy_rus_druzhina": 21,
+      "enemy_polish_lancer": 23,
+      "enemy_hungarian_xbow": 15,
+      "enemy_lithuanian_wolf": 19,
+      "enemy_teutonic_warden": 53
+    },
+    "killCoefficientK": 0.6651,
+    "earlyWaveBonus": {
+      "formula": "floor(min(prepareSeconds×2, 波奖×50%, 40))",
+      "trigger": "玩家真正按下「提前开波」按钮，每波限 1 次",
+      "perWaveCapTable": {
+        "W1": 20,
+        "W2": 10,
+        "W3": 10,
+        "W4": 10,
+        "W5": 10,
+        "W6": 10,
+        "W7": 10,
+        "W8": 10,
+        "W9": 10,
+        "W10": 10,
+        "W11": 10,
+        "W12": 10
+      },
+      "perWavePrepareSeconds": {
+        "W1": 10,
+        "W2": 5,
+        "W3": 5,
+        "W4": 5,
+        "W5": 5,
+        "W6": 5,
+        "W7": 5,
+        "W8": 5,
+        "W9": 5,
+        "W10": 5,
+        "W11": 5,
+        "W12": 5
+      },
+      "auditRule": "发放次数==提前开波次数；金额≤floor(min(prepareSeconds×2,波奖×50%,40))"
+    },
+    "budgetExact": {
+      "startGold": 1620,
+      "killGoldTotal": 2561,
+      "waveBonusTotal": 1224,
+      "normalBudget": 5405,
+      "earlyRewardMaxAll": 130,
+      "theoreticalMax": 5535,
+      "reconcileNote": "k=0.6651 使 v2 总收入 == 旧版闭环预算 5930G 口径"
+    },
+    "sellRefund": 0.75
+  },
+  "envMechanic": "ice_river",
+  "uiContract": {
+    "hud": [
+      "城防 20/20",
+      "倒计时",
+      "金币",
+      "第n/N波",
+      "暂停/倍速"
+    ],
+    "buildBar": "底部 5 格建造栏",
+    "waveBanner": "波次标题+提示居中 2.5s"
+  }
+}

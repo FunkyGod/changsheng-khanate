@@ -1,0 +1,122 @@
+[
+  {
+    "assetId": "boss_jalal",
+    "level": 1,
+    "phase": 1,
+    "file": "boss_jalal_p1.png",
+    "map": "boss_jalal_p1.json",
+    "sha256": "8a5da9207dae34f717c67fd8edfd4193a65d04127fc0edd41546a4200c379896",
+    "bytes": 671575,
+    "count": 224,
+    "mapSha256": "04ff2dcd508a4ff8524ce70d94e442e03776bff194b7016c857265bd4f542ce2",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "boss_jalal",
+    "level": 2,
+    "phase": 2,
+    "file": "boss_jalal_p2.png",
+    "map": "boss_jalal_p2.json",
+    "sha256": "eecca0d13df9fd927957cd2c45ec3b3159cda378a6fa65fc267b305595554213",
+    "bytes": 604933,
+    "count": 224,
+    "mapSha256": "f6e59099b7ba2a787d90680090996845bdab1505ce3dbd3eeec8aba8470da9a6",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "hero_jelme",
+    "level": 1,
+    "phase": null,
+    "file": "hero_jelme_piece.png",
+    "map": "hero_jelme_piece.json",
+    "sha256": "43885ef92daf328aa1c3932fa15e6bfea86bc3006b1f43f0711cfc6a07b4b857",
+    "bytes": 582159,
+    "count": 224,
+    "mapSha256": "2e2fe4607909f9775ffa17a41d612ae759831a4ed1d24e1f3dfd551cecff8382",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "hero_muqali",
+    "level": 1,
+    "phase": null,
+    "file": "hero_muqali_piece.png",
+    "map": "hero_muqali_piece.json",
+    "sha256": "23ef80417f0e92a855d9c10d7eb14f649d135b98bdd74ace2e156f36fd1d1b49",
+    "bytes": 535295,
+    "count": 224,
+    "mapSha256": "6df7d894aea7eb3e844e08ac4e5bb2aac0a7ac9422be92b42b21f605020f4af3",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "enemy_steppe_scout",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_steppe_scout.png",
+    "map": "enemy_steppe_scout.json",
+    "sha256": "5b7d76c241bef276317c3a5070331c6877b66818ad12d7a2f2f631fbed29ec00",
+    "bytes": 421208,
+    "count": 224,
+    "mapSha256": "ad57512295143648ca270cf5666b1ea56d6ab0f9cd023d63e0b5442e91a37a2c",
+    "releaseTime": 0.52
+  },
+  {
+    "assetId": "enemy_khwarazm_heavy",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_khwarazm_heavy.png",
+    "map": "enemy_khwarazm_heavy.json",
+    "sha256": "5e6b106c5abd2a4b3593f82d28941d41d28b79f86def7dbaedbe7bb21f1b8f79",
+    "bytes": 452061,
+    "count": 224,
+    "mapSha256": "27105f0cb5b9d0ed65e063425481a51e7a049677f8066a9b76280a9af4c53f96",
+    "releaseTime": 0.44
+  },
+  {
+    "assetId": "enemy_khwarazm_raider",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_khwarazm_raider.png",
+    "map": "enemy_khwarazm_raider.json",
+    "sha256": "2b0b907d35de8372455cd5ede8056fc0310d1927fb494b955f558a80b1929d5b",
+    "bytes": 463140,
+    "count": 224,
+    "mapSha256": "3fc35286be7becc81ae7f8a854880aea31bae7d5b762acd37159be77dea35fcf",
+    "releaseTime": 0.39
+  },
+  {
+    "assetId": "enemy_desert_assassin",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_desert_assassin.png",
+    "map": "enemy_desert_assassin.json",
+    "sha256": "bb0667be72269febd7b3d095bf701720d3cdc20ae8cb370b9b9a82be4bb3d580",
+    "bytes": 574807,
+    "count": 224,
+    "mapSha256": "b29094661fa6700ca25a3f38d8a796b0ea0069a97046909d442e9641bf517ed4",
+    "releaseTime": 0.36
+  },
+  {
+    "assetId": "enemy_delhi_skirmisher",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_delhi_skirmisher.png",
+    "map": "enemy_delhi_skirmisher.json",
+    "sha256": "35779436ddf740540aa253f92de42bb32c235ac2e8f884900a9583b0f94c1810",
+    "bytes": 491734,
+    "count": 224,
+    "mapSha256": "ce8797328a9e9d74e28471200e4e9bb054c956efc54982a416013f18a4c6e206",
+    "releaseTime": 0.44
+  },
+  {
+    "assetId": "enemy_delhi_elephant",
+    "level": 1,
+    "phase": null,
+    "file": "enemy_delhi_elephant.png",
+    "map": "enemy_delhi_elephant.json",
+    "sha256": "f97b246ac96c2f4a74739e4480b45ee8b199f14e75dac4acf2d7400ea09f76b9",
+    "bytes": 641364,
+    "count": 224,
+    "mapSha256": "55df5d31048c6450dd8416231a250d6641c8eb13374540f3d268f570611a4316",
+    "releaseTime": 0.45
+  }
+]

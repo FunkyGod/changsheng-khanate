@@ -1,0 +1,67 @@
+[
+  {
+    "assetId": "enemy_wakou_skiff",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_wakou_skiff.png",
+    "map": "r6_enemy_wakou_skiff.json",
+    "sha256": "abb888e08ce80a2bfd5f8295517f96dba15fc4e252697a029e5b6716688129d6",
+    "bytes": 308924,
+    "count": 224,
+    "mapSha256": "a8a5ce56fe34e9a26fb3c1974f18b7c8930390d34855c6d55d78f373e0ff4528",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_viet_ambusher",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_viet_ambusher.png",
+    "map": "r6_enemy_viet_ambusher.json",
+    "sha256": "10795ed440ea6bd2e8ed032ec9c866394a444aa440df0e2553c1c561694f5f02",
+    "bytes": 524933,
+    "count": 224,
+    "mapSha256": "5f95f9693494d5e59d736ed0eb04a472a8f8ff429642f835e4502d59f74ebd91",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_java_war_elephant",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_java_war_elephant.png",
+    "map": "r6_enemy_java_war_elephant.json",
+    "sha256": "5b1c05e5d56edb04987826bf993af472016bd5c3b7549c0f1adfcd9a2d6a1ee1",
+    "bytes": 584560,
+    "count": 224,
+    "mapSha256": "9fb294ac68574be040d6402ab72791adf2dd9b335373c1905a05ff173a7f29e3",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_mamluk_archer",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_mamluk_archer.png",
+    "map": "r6_enemy_mamluk_archer.json",
+    "sha256": "39601c7c13f8e590bc3418e3bd205adc0a2598fa5e71f8af242fc0a6bef3d765",
+    "bytes": 490863,
+    "count": 224,
+    "mapSha256": "f1287fceae78035e7d8ff076d189642c148f2153dc3ff5d18e0c3a54f44c28ab",
+    "releaseTime": 0.52
+  },
+  {
+    "assetId": "enemy_mamluk_lancer",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_mamluk_lancer.png",
+    "map": "r6_enemy_mamluk_lancer.json",
+    "sha256": "c136f804b83d8194ab01135cbce8699eef418235b191c1cbc4c03f7156ae60ad",
+    "bytes": 441422,
+    "count": 224,
+    "mapSha256": "47d2e2d7ecf22906c195a8d5a9d7db3e533ff567eb3307d9fb762884b803f0a0",
+    "releaseTime": 0.4
+  }
+]

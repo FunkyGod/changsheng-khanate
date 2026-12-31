@@ -13,7 +13,8 @@ const TARGET = target ? target.split('=')[1] : 'web';
 const skipAssets = process.argv.includes('--skip-assets');
 const isXhs = TARGET === 'xhs';
 const isTapTapPlay = TARGET === 'taptap-play';
-const OUT = isXhs ? path.join(__dirname, 'dist', 'xhs-build') : isTapTapPlay ? path.join(__dirname, 'dist', 'taptap-play-build') : DIST_GAME;
+const isBiliToy = TARGET === 'bilibili-toy';
+const OUT = isXhs ? path.join(__dirname, 'dist', 'xhs-build') : isTapTapPlay ? path.join(__dirname, 'dist', 'taptap-play-build') : isBiliToy ? path.join(__dirname, 'dist', 'bilibili-toy-build') : DIST_GAME;
 
 function copyDir(src, dst, filter) {
   fs.mkdirSync(dst, { recursive: true });
@@ -99,8 +100,8 @@ const plugins = isXhs ? [{
   setup(b) {
     b.onResolve({ filter: /GLTFLoader\.js$/ }, () => ({ path: path.join(__dirname, 'src', 'gltf-stub.js') }));
   },
-}] : isTapTapPlay ? [{
-  name: 'taptap-play-no-ads',
+}] : (isTapTapPlay || isBiliToy) ? [{
+  name: 'no-ads',
   setup(b) {
     b.onResolve({ filter: /taptap-ads\.js$/ }, () => ({ path: path.join(__dirname, 'src', 'taptap-ads-stub.js') }));
   },
@@ -117,7 +118,7 @@ await build({
   outfile: path.join(OUT, 'assets', 'game.js'),
   loader: { '.css': 'css', '.json': 'json' },
   legalComments: 'none',
-  define: isXhs ? { __NO_MODELS__: 'true', fetch: '__offlineRequest', __TAPTAP_ADS__: 'false' } : { __NO_MODELS__: 'false', __TAPTAP_ADS__: isTapTapPlay ? 'false' : 'true' },
+  define: isXhs ? { __NO_MODELS__: 'true', fetch: '__offlineRequest', __TAPTAP_ADS__: 'false', __NO_AD_SDK__: 'false' } : { __NO_MODELS__: (isXhs || isBiliToy) ? 'true' : 'false', __TAPTAP_ADS__: (isTapTapPlay || isBiliToy) ? 'false' : 'true', __NO_AD_SDK__: isBiliToy ? 'true' : 'false' },
   plugins: (plugins || []).concat([sanitizePlugin]),
   logLevel: 'warning',
 });
@@ -135,12 +136,12 @@ let html = fs.readFileSync(path.join(__dirname, 'public', 'index.html'), 'utf8')
 fs.writeFileSync(path.join(OUT, 'index.html'), html);
 copyDir(path.join(__dirname, 'public', 'assets'), path.join(OUT, 'assets'));
 copyDir(path.join(__dirname, 'public', 'data'), path.join(OUT, 'data'));
-if (!isXhs) {
+if (!isXhs && !isBiliToy) {
   fs.mkdirSync(path.join(OUT, 'models'), { recursive: true });
   if (fs.existsSync(path.join(__dirname, 'public', 'models'))) copyDir(path.join(__dirname, 'public', 'models'), path.join(OUT, 'models'));
 }
 
-if (!isXhs && !isTapTapPlay) {
+if (TARGET === 'web') {
   fs.mkdirSync(DIST_ROOT, { recursive: true });
   for (const entry of fs.readdirSync(DIST_ROOT)) {
     fs.rmSync(path.join(DIST_ROOT, entry), { recursive: true, force: true });

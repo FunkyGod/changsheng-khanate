@@ -23,3 +23,15 @@ assets/concept_art/source/
 .douyin-interact-bridge-cli/
 .dy/
 assets/.model-staging/
+# v2 开发过程证据 / 大体积评审截图（成品源资产保留）
+game/v2/evidence/
+tests/refactor_v2/runs/
+tests/refactor_v2/baseline/
+tests/refactor_v2/dev_shots/
+tests/refactor_v2/dev_recordings/
+assets/refactor_v2/review/
+assets/refactor_v2/studio/
+# 本地交付归档
+deliverables/
+*.bak
+**/_tmp_*.mjs

@@ -1,0 +1,32 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+fs.mkdirSync('tests/refactor_v2/dev_recordings', { recursive: true });
+const browser = await chromium.launch({ executablePath: (process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'), args: ['--enable-unsafe-swiftshader'] });
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, recordVideo: { dir: 'tests/refactor_v2/dev_recordings', size: { width: 390, height: 844 } } });
+const page = await ctx.newPage();
+await page.goto('http://localhost:5199/', { waitUntil: 'networkidle' });
+await page.waitForTimeout(600);
+await page.evaluate(() => {
+  localStorage.removeItem('cskz_refactor_v2');
+  const T = window.__gameTest;
+  T.reset();
+  const save = JSON.parse(localStorage.getItem('cskz_refactor_v2'));
+  save.coachSeen = { N01_start: 1, N01_upgrade: 1 };
+  localStorage.setItem('cskz_refactor_v2', JSON.stringify(save));
+  T.startBattle(); T.closeCoach();
+  setInterval(() => { const bar = document.querySelector('#coach-bar'); if (bar && !bar.classList.contains('hidden')) T.closeCoach(); }, 400);
+});
+await page.waitForTimeout(1200);
+await page.evaluate(() => {
+  const T = window.__gameTest;
+  T.build('P01', 'v2_crossbow');
+  T.build('P03', 'v2_crossbow');
+  T.build('P02', 'v2_sapper');
+});
+await page.waitForTimeout(2500);
+await page.evaluate(() => { window.__gameTest.early(); window.__gameTest.setSpeed(3); });
+await page.waitForTimeout(22000);
+const path = await page.video().path();
+console.log('video at', path);
+await ctx.close();
+await browser.close();

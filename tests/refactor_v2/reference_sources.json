@@ -1,0 +1,35 @@
+{
+ "purpose": "User-provided references for review only; never included in game output or represented as game screenshots",
+ "references": [
+  {
+   "id": 1,
+   "role": "道路/塔位/建造与教学",
+   "uri": "cindy-media://blobs/2940b39003a5789911b17a8605fbdfff984cc6085b91ba4595de536d1016539a.jpg"
+  },
+  {
+   "id": 2,
+   "role": "首页/城防气势/主次按钮",
+   "uri": "cindy-media://blobs/71d4550e220d5c503fa3df0d667b4a515994892924672130809b5691cdd2b6aa.jpg"
+  },
+  {
+   "id": 3,
+   "role": "战场全貌/道路与角色占比",
+   "uri": "cindy-media://blobs/f0721e4e6178c96162fdf915f50f5d8b234facf2e101c789dc6fbe6fca0fe326.jpg"
+  },
+  {
+   "id": 4,
+   "role": "波次预告/进攻目标提示",
+   "uri": "cindy-media://blobs/859d4c40457333e5171c6eda6deb4ae220a42a0faa5d923e3adeeb9bec87e104.jpg"
+  },
+  {
+   "id": 5,
+   "role": "攻击效果/特殊敌预告",
+   "uri": "cindy-media://blobs/8f9b998109fdbaff5ccb3a82e25462ede6bece3598c710dc1cfb3d138337d85d.jpg"
+  },
+  {
+   "id": 6,
+   "role": "推进/命中/受击与状态反馈",
+   "uri": "cindy-media://blobs/6990e24a70a4d36a097408863e9a884edcf9d82edba70a11d8dea05d7a25f563.jpg"
+  }
+ ]
+}

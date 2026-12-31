@@ -1,0 +1,38 @@
+{
+  "assetId": "npc_mongol_blue_portrait_lod1",
+  "level": 1,
+  "file": "npc_mongol_blue_portrait_lod1.glb",
+  "tris": 2296,
+  "releaseTime": null,
+  "parts": [
+    "BowHand",
+    "Bridle",
+    "Face",
+    "ForeL",
+    "ForeR",
+    "HindL",
+    "HindR",
+    "Mount",
+    "Rider",
+    "Sash",
+    "Tail"
+  ],
+  "clips": {
+    "Idle": 2.4,
+    "March": 0.66,
+    "Signal": 1.32
+  },
+  "role": "npc",
+  "name": "蓝衣蒙古骑兵",
+  "loop": [
+    "Idle",
+    "March"
+  ],
+  "lodOf": "npc_mongol_blue_portrait",
+  "sha256": "2d6d21e4e657fe430d173d575a44415052c290757cd198e3398b991a3fcd4c9e",
+  "bytes": 457132,
+  "origin": "9c2e645dbb1e9d3f6afe19a4d57b67b77166d39616139bf232ef7e854b4ee19b",
+  "headTris": 1312,
+  "errors": 0,
+  "warnings": 0
+}

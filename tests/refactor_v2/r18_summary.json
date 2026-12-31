@@ -1,0 +1,58 @@
+{
+ "web/v2.js": "c831b1f20f11da1e7623a6ba4ab88d09e98b8e086af77dcad24d551537b7b647",
+ "web/v2.css": "198fb05152e38d99220368befd335d702cee34ea588944359655ba394a1ac987",
+ "web_dir_MB": 29.6,
+ "taptap_zip": {
+  "path": "dist/refactor-v2-candidate-r18/taptap.zip",
+  "sha": "ac75ae9758c3db872bd3bb2899783c243ad4c94c8b1a0feef10b996944af6338",
+  "MB": 15.3
+ },
+ "taptap_upload_zip": {
+  "path": "dist/refactor-v2-candidate-r18/taptap-upload.zip",
+  "sha": "1afd42996199f62e02e75f114db726e860f0f296e1a5431256e490f67aa88640",
+  "MB": 15.32
+ },
+ "xhs_zip": {
+  "path": "dist/refactor-v2-candidate-r18/xhs.zip",
+  "sha": "00cf5138f7b402237eeba3f7f8169d829d69dabb2b8955db467d52644ec39d0c",
+  "MB": 2.85
+ },
+ "douyin_zip": {
+  "path": "dist/refactor-v2-candidate-r18/douyin.zip",
+  "sha": "b98a785b67793ef71e2d0b069cc1f4660c5e8f5e1dbabaddbccb7da522f2c102",
+  "MB": 15.31
+ },
+ "douyin_dir_MB": 29.6,
+ "taptap_dir_MB": 29.6,
+ "r17_frozen_check": "5d5c2d9505206511f663deed",
+ "audits": {
+  "r18_audit_xhs.json": {
+   "PASS": 28,
+   "FAIL": 0,
+   "WARN": 2,
+   "PENDING": 0,
+   "INFO": 3
+  },
+  "r18_audit_taptap.json": {
+   "PASS": 11,
+   "FAIL": 0,
+   "WARN": 0,
+   "PENDING": 0,
+   "INFO": 5
+  },
+  "r18_audit_taptap_ads.json": {
+   "PASS": 18,
+   "FAIL": 0
+  },
+  "r18_audit_douyin.json": {
+   "PASS": 2,
+   "FAIL": 2,
+   "WARN": 0,
+   "PENDING": 0,
+   "INFO": 2
+  }
+ },
+ "evidence": [
+  "r18_xhs_battle.png"
+ ]
+}

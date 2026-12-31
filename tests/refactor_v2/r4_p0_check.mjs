@@ -1,0 +1,30 @@
+// R4-P0 verify: tower select -> range ring redraw path. If unitDefs() still bare, sim freezes (P0 persists).
+import { chromium } from 'playwright-core';
+import { startStaticServer } from './lib/session.mjs';
+const RUN = process.argv[2];
+const server = await startStaticServer(RUN);
+const browser = await chromium.launch({ executablePath: (process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'), args: ['--use-gl=swiftshader'] });
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true });
+const page = await ctx.newPage();
+await page.addInitScript(() => { window.__errs = []; window.addEventListener('error', e => { window.__errs.push(String(e.message).slice(0, 100)); }, true); });
+page.on('pageerror', e => console.log('PAGEERR', String(e).slice(0, 140)));
+await page.goto(server.url + '?seed=5', { waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__gameTest && window.__gameTest.app);
+await page.evaluate(() => localStorage.clear());
+await page.reload({ waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__gameTest && window.__gameTest.app);
+await page.tap('#btn-start'); await page.waitForSelector('#screen-select:not(.hidden)'); await page.waitForTimeout(300);
+await page.tap('[data-node="1"]');
+await page.waitForFunction(() => window.__gameTest.app.battle);
+await page.waitForTimeout(600);
+await page.tap('.build-card[data-unit="v2_crossbow"]');
+const p = await page.evaluate(() => { const d = window.__gameTest.view().disks.find(d => d.id === 'P01'); const r = document.getElementById('stage').getBoundingClientRect(); return { x: r.left + d.x, y: r.top + d.y }; });
+await page.touchscreen.tap(p.x, p.y); await page.waitForTimeout(300);
+// select the tower -> range ring path
+await page.touchscreen.tap(p.x, p.y); await page.waitForTimeout(400);
+const errs = await page.evaluate(() => window.__errs || []);
+const t1 = await page.evaluate(() => window.__gameTest.state().time);
+await page.waitForTimeout(1500);
+const t2 = await page.evaluate(() => window.__gameTest.state().time);
+console.log('errors:', JSON.stringify(errs), '| sim advancing after tower-select:', t2 > t1, `(t ${t1.toFixed(1)} -> ${t2.toFixed(1)})`);
+await browser.close(); await server.close();

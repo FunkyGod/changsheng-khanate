@@ -1,0 +1,265 @@
+{
+ "seed": 7,
+ "noEarly": false,
+ "result": {
+  "win": false,
+  "stars": 0,
+  "hp": 0,
+  "wave": 13
+ },
+ "time": 747,
+ "stats": {
+  "kills": 185,
+  "leaked": 7,
+  "built": 10,
+  "goldEarned": 6931,
+  "goldSpent": 3283,
+  "refunds": 0,
+  "earlyTaken": 13,
+  "earlyAmount": 127
+ },
+ "waveStats": [
+  {
+   "kills": 5,
+   "spawned": 5,
+   "leaked": 0,
+   "early": 19,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 9,
+   "spawned": 9,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 10,
+   "spawned": 10,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 7,
+   "spawned": 7,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 18,
+   "spawned": 18,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 23,
+   "spawned": 23,
+   "leaked": 0,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 19,
+   "spawned": 20,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 23,
+   "spawned": 24,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 21,
+   "spawned": 23,
+   "leaked": 2,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 26,
+   "spawned": 28,
+   "leaked": 2,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 8,
+   "spawned": 10,
+   "leaked": 1,
+   "early": 9,
+   "earlyPaid": true
+  },
+  {
+   "kills": 0,
+   "spawned": 0,
+   "leaked": 0,
+   "early": 0,
+   "earlyPaid": false
+  },
+  {
+   "kills": 0,
+   "spawned": 0,
+   "leaked": 0,
+   "early": 0,
+   "earlyPaid": false
+  }
+ ],
+ "budget": {
+  "startGold": 2820,
+  "killGoldTotal": 7233,
+  "waveBonusTotal": 1995,
+  "earlyActual": 127,
+  "killActual": 4809
+ },
+ "earlyCaps": [
+  [
+   1,
+   19,
+   "ok"
+  ],
+  [
+   2,
+   9,
+   "ok"
+  ],
+  [
+   3,
+   9,
+   "ok"
+  ],
+  [
+   4,
+   9,
+   "ok"
+  ],
+  [
+   5,
+   9,
+   "ok"
+  ],
+  [
+   6,
+   9,
+   "ok"
+  ],
+  [
+   7,
+   9,
+   "ok"
+  ],
+  [
+   8,
+   9,
+   "ok"
+  ],
+  [
+   9,
+   9,
+   "ok"
+  ],
+  [
+   10,
+   9,
+   "ok"
+  ],
+  [
+   11,
+   9,
+   "ok"
+  ],
+  [
+   12,
+   9,
+   "ok"
+  ],
+  [
+   13,
+   9,
+   "ok"
+  ],
+  [
+   14,
+   0,
+   "ok"
+  ],
+  [
+   15,
+   0,
+   "ok"
+  ]
+ ],
+ "towers": [
+  {
+   "pad": "P03",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P07",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P08",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P09",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P10",
+   "level": 3,
+   "hp": 260
+  },
+  {
+   "pad": "P02",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P04",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P06",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P11",
+   "level": 3,
+   "hp": 300
+  },
+  {
+   "pad": "P12",
+   "level": 3,
+   "hp": 260
+  }
+ ],
+ "eventCount": 4495
+}

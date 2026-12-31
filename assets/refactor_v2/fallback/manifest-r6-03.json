@@ -1,0 +1,67 @@
+[
+  {
+    "assetId": "boss_bahadur",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": 1,
+    "file": "r6_boss_bahadur_p1.png",
+    "map": "r6_boss_bahadur_p1.json",
+    "sha256": "dda422800f092ff0b5a130c5cbbd35b9cb9c1cf79d74136a13a1ecea557c431d",
+    "bytes": 641959,
+    "count": 224,
+    "mapSha256": "a66738c8ae184756a47178f424c8bd25d80354b894fe2433ab9b3d118768ed88",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "boss_bahadur",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": 2,
+    "file": "r6_boss_bahadur_p2.png",
+    "map": "r6_boss_bahadur_p2.json",
+    "sha256": "7352853a762e3781f4978882be4ee0c6e42b44ca31537fb81de71097827477d8",
+    "bytes": 664589,
+    "count": 224,
+    "mapSha256": "6c9385e11976f79315f67839102eeb30f0d2f37bab6a399f2fbab13e14bc4467",
+    "releaseTime": 0.46
+  },
+  {
+    "assetId": "enemy_arab_levy",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_arab_levy.png",
+    "map": "r6_enemy_arab_levy.json",
+    "sha256": "f1a836a21e4c9b05000f44a329fdd6fd33f144cfc3b56d59252a86c266222c13",
+    "bytes": 445736,
+    "count": 224,
+    "mapSha256": "8822a7fc598659224147843d2727bab62d5bb8569f7848babdc2840d3ccd5613",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_rum_ghazi",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_rum_ghazi.png",
+    "map": "r6_enemy_rum_ghazi.json",
+    "sha256": "eb72c7972ad34b693ac08be03d913fff68f2d6223f45a8f1dc4c361ef3d1aa74",
+    "bytes": 528674,
+    "count": 224,
+    "mapSha256": "f352eb7cac5821d3e01aebd2db5b098f19f4b0af39027230e05368fa791940b3",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_wall_catapult",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_wall_catapult.png",
+    "map": "r6_enemy_wall_catapult.json",
+    "sha256": "7b89844a45e3b32858d14bcd24ef78704488a47031a65235edf7e8f2780d3a8e",
+    "bytes": 630520,
+    "count": 224,
+    "mapSha256": "4d287e7579b254e57436c19406a1699f61680b6514833a590895b90635c894e6",
+    "releaseTime": 0.4
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "waves": [
+    {
+      "wave": 9,
+      "before": [
+        [
+          "enemy_viet_ambusher",
+          14,
+          0.85
+        ],
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.1
+        ],
+        [
+          "enemy_viet_ambusher",
+          6,
+          1.3
+        ]
+      ],
+      "after": [
+        [
+          "enemy_viet_ambusher",
+          11,
+          1.02
+        ],
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.52
+        ],
+        [
+          "enemy_viet_ambusher",
+          5,
+          1.56
+        ]
+      ]
+    },
+    {
+      "wave": 10,
+      "before": [
+        [
+          "enemy_delhi_skirmisher",
+          16,
+          0.85
+        ],
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.1
+        ],
+        [
+          "enemy_viet_ambusher",
+          9,
+          0.9
+        ]
+      ],
+      "after": [
+        [
+          "enemy_delhi_skirmisher",
+          13,
+          1.02
+        ],
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.52
+        ],
+        [
+          "enemy_viet_ambusher",
+          7,
+          1.08
+        ]
+      ]
+    },
+    {
+      "wave": 11,
+      "before": [
+        [
+          "enemy_viet_ambusher",
+          18,
+          0.85
+        ],
+        [
+          "enemy_java_war_elephant",
+          5,
+          2.1
+        ],
+        [
+          "enemy_viet_ambusher",
+          6,
+          1.3
+        ]
+      ],
+      "after": [
+        [
+          "enemy_viet_ambusher",
+          14,
+          1.02
+        ],
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.52
+        ],
+        [
+          "enemy_viet_ambusher",
+          5,
+          1.56
+        ]
+      ]
+    },
+    {
+      "wave": 12,
+      "before": [
+        [
+          "enemy_delhi_skirmisher",
+          20,
+          0.85
+        ],
+        [
+          "enemy_java_war_elephant",
+          5,
+          2.1
+        ],
+        [
+          "enemy_viet_ambusher",
+          10,
+          0.9
+        ]
+      ],
+      "after": [
+        [
+          "enemy_delhi_skirmisher",
+          16,
+          1.02
+        ],
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.52
+        ],
+        [
+          "enemy_viet_ambusher",
+          8,
+          1.08
+        ]
+      ]
+    },
+    {
+      "wave": 13,
+      "before": [
+        [
+          "enemy_java_war_elephant",
+          5,
+          1.8
+        ],
+        [
+          "enemy_viet_ambusher",
+          6,
+          1.2
+        ],
+        [
+          "enemy_java_war_elephant",
+          1,
+          6.0
+        ]
+      ],
+      "after": [
+        [
+          "enemy_java_war_elephant",
+          4,
+          2.16
+        ],
+        [
+          "enemy_viet_ambusher",
+          5,
+          1.44
+        ],
+        [
+          "enemy_java_war_elephant",
+          1,
+          7.2
+        ]
+      ]
+    }
+  ],
+  "budget": {
+    "killGoldTotal": {
+      "before": 7950,
+      "after": 7233
+    },
+    "waveBonusTotal": 1995,
+    "normalBudget": {
+      "before": 12765,
+      "after": 12048
+    },
+    "theoreticalMax": 12208
+  }
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "assetId": "enemy_steppe_scout",
+    "level": 1,
+    "file": "enemy_steppe_scout.glb",
+    "tris": 720,
+    "releaseTime": 0.52,
+    "parts": [
+      "Arrow",
+      "Body",
+      "Bow",
+      "CordHigh",
+      "CordLow",
+      "ForeL",
+      "ForeR",
+      "Head",
+      "Leg-1",
+      "Leg1",
+      "UpperL",
+      "UpperR",
+      "ReleasePoint"
+    ],
+    "clips": {
+      "March": 0.64,
+      "Attack": 0.9,
+      "Hit": 0.32,
+      "Fall": 0.54
+    }
+  },
+  {
+    "assetId": "enemy_xiliao_foot",
+    "level": 1,
+    "file": "enemy_xiliao_foot.glb",
+    "tris": 666,
+    "releaseTime": 0.52,
+    "parts": [
+      "Body",
+      "ForeL",
+      "ForeR",
+      "Head",
+      "Leg-1",
+      "Leg1",
+      "Shield",
+      "Spear",
+      "UpperL",
+      "UpperR",
+      "ReleasePoint"
+    ],
+    "clips": {
+      "March": 0.64,
+      "Attack": 0.9,
+      "Hit": 0.32,
+      "Fall": 0.54
+    }
+  },
+  {
+    "assetId": "siege_trebuchet",
+    "level": 1,
+    "file": "siege_trebuchet_lv1.glb",
+    "tris": 668,
+    "releaseTime": 0.62,
+    "parts": [
+      "Carriage",
+      "Rock",
+      "Sling",
+      "ThrowArm",
+      "ReleasePoint"
+    ],
+    "clips": {
+      "Attack": 1.18,
+      "Hit": 0.32
+    }
+  },
+  {
+    "assetId": "siege_trebuchet",
+    "level": 2,
+    "file": "siege_trebuchet_lv2.glb",
+    "tris": 710,
+    "releaseTime": 0.62,
+    "parts": [
+      "Carriage",
+      "Rock",
+      "Sling",
+      "ThrowArm",
+      "ReleasePoint"
+    ],
+    "clips": {
+      "Attack": 1.18,
+      "Hit": 0.32
+    }
+  },
+  {
+    "assetId": "siege_trebuchet",
+    "level": 3,
+    "file": "siege_trebuchet_lv3.glb",
+    "tris": 782,
+    "releaseTime": 0.62,
+    "parts": [
+      "Carriage",
+      "Rock",
+      "Sling",
+      "ThrowArm",
+      "ReleasePoint"
+    ],
+    "clips": {
+      "Attack": 1.18,
+      "Hit": 0.32
+    }
+  },
+  {
+    "assetId": "npc_mongol_blue",
+    "level": 1,
+    "file": "npc_mongol_blue.glb",
+    "tris": 2384,
+    "releaseTime": null,
+    "parts": [
+      "BowHand",
+      "Bridle",
+      "Face",
+      "ForeL",
+      "ForeR",
+      "HindL",
+      "HindR",
+      "Mount",
+      "Rider",
+      "Sash",
+      "Tail"
+    ],
+    "clips": {
+      "Idle": 2.4,
+      "March": 0.66,
+      "Signal": 1.32
+    },
+    "role": "npc",
+    "name": "\u84dd\u8863\u8499\u53e4\u9a91\u5175",
+    "loop": [
+      "Idle",
+      "March"
+    ]
+  },
+  {
+    "assetId": "npc_mongol_blue_lod1",
+    "level": 1,
+    "file": "npc_mongol_blue_lod1.glb",
+    "tris": 1300,
+    "releaseTime": null,
+    "parts": [
+      "BowHand",
+      "Bridle",
+      "Face",
+      "ForeL",
+      "ForeR",
+      "HindL",
+      "HindR",
+      "Mount",
+      "Rider",
+      "Sash",
+      "Tail"
+    ],
+    "clips": {
+      "Idle": 2.4,
+      "March": 0.66,
+      "Signal": 1.32
+    },
+    "role": "npc",
+    "name": "\u84dd\u8863\u8499\u53e4\u9a91\u5175",
+    "loop": [
+      "Idle",
+      "March"
+    ],
+    "lodOf": "npc_mongol_blue"
+  },
+  {
+    "assetId": "enemy_xiliao_archer",
+    "level": 1,
+    "file": "enemy_xiliao_archer.glb",
+    "tris": 724,
+    "releaseTime": 0.52,
+    "parts": [
+      "Arrow",
+      "Body",
+      "Bow",
+      "CordHigh",
+      "CordLow",
+      "ForeL",
+      "ForeR",
+      "Head",
+      "Leg-1",
+      "Leg1",
+      "UpperL",
+      "UpperR",
+      "ReleasePoint"
+    ],
+    "clips": {
+      "March": 0.64,
+      "Attack": 0.9,
+      "Hit": 0.32,
+      "Fall": 0.54
+    }
+  }
+]

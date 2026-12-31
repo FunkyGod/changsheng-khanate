@@ -1,0 +1,110 @@
+{
+  "suite": "platform_taptap",
+  "startedAt": "2026-12-30T14:37:17.574Z",
+  "finishedAt": "2026-12-30T14:37:18.212Z",
+  "summary": {
+    "PASS": 11,
+    "FAIL": 0,
+    "WARN": 0,
+    "PENDING": 0,
+    "INFO": 5
+  },
+  "results": [
+    {
+      "status": "INFO",
+      "section": "TapTap H5 包审计",
+      "name": "审计对象",
+      "detail": "dist\\refactor-v2-candidate-r18\\taptap.zip sha256=ac75ae9758c3db872bd3bb2899783c243ad4c94c8b1a0feef10b996944af6338"
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "zip 根目录存在 index.html",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "TapTap H5 包 ≤30MB（项目总量预算）",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "section": "TapTap H5 包审计",
+      "name": "zip 体积",
+      "detail": "15.30 MiB / 404 文件"
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "无开发垃圾文件（node_modules/.git/*.map/构建配置）",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "入口 index.html 位于根且无嵌套入口",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "解包总体积 ≤30MB",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "section": "TapTap H5 包审计",
+      "name": "解包构成",
+      "detail": "files=404 total=29.60MB glb=151 webp=6"
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "含 <!DOCTYPE html>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "viewport 含 width=device-width / viewport-fit=cover",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "index.html 无外链资源",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "index.html 引用资源均在包内",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "包内代码无外链 URL",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "section": "TapTap H5 包审计",
+      "name": "CSS 无外链/缺失资源",
+      "detail": ""
+    },
+    {
+      "status": "INFO",
+      "section": "TapTap H5 包审计",
+      "name": "数据文件",
+      "detail": "assets/fallback/audit-r6.json, assets/fallback/boss_jalal_p1.json, assets/fallback/boss_jalal_p2.json, assets/fallback/enemy_delhi_elephant.json, assets/fallback/enemy_delhi_skirmisher.json, assets/fallback/enemy_desert_assassin.json, assets/fallback/enemy_khwarazm_heavy.json, assets/fallback/enemy_khwarazm_heavy_blade_v2.json, assets/fallback/enemy_khwarazm_raider.json, assets/fallback/enemy_steppe_scout.json"
+    },
+    {
+      "status": "INFO",
+      "section": "TapTap H5 包审计",
+      "name": "未验证项",
+      "detail": "未在 TapTap 开发者后台/云真机上传运行；需用户在平台侧验证"
+    }
+  ]
+}

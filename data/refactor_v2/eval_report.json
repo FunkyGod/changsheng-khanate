@@ -1,0 +1,2916 @@
+{
+ "hashes": {
+  "engine": "7a3951db73c4b96d",
+  "replay": "b86fbe2e7af495d0",
+  "data": "16919fdd65321748",
+  "level01": "7e4138aaa9a343cd",
+  "schema": "73689632f9b6b305",
+  "note": "源引擎 hash（开发中版本）；冻结 R1 包为 6d228858…（docs/22/23），本 hash 非 R1 证据"
+ },
+ "runs": [
+  {
+   "strategy": "A_ref_balanced",
+   "seed": 20261229,
+   "win": true,
+   "hp": 6,
+   "timeSec": 472,
+   "kills": 71,
+   "leaks": 9,
+   "goldEarned": 1309,
+   "earlyAmount": 78,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 52,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 6,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 78,
+     "kill": 856,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1309,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 734
+   },
+   "waveLeaks": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "strategy": "A_ref_balanced",
+   "seed": 42,
+   "win": true,
+   "hp": 6,
+   "timeSec": 472,
+   "kills": 71,
+   "leaks": 9,
+   "goldEarned": 1309,
+   "earlyAmount": 78,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 52,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 6,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 78,
+     "kill": 856,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1309,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 734
+   },
+   "waveLeaks": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "strategy": "A_ref_balanced",
+   "seed": 7,
+   "win": true,
+   "hp": 6,
+   "timeSec": 472,
+   "kills": 71,
+   "leaks": 9,
+   "goldEarned": 1309,
+   "earlyAmount": 78,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 52,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 6,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 78,
+     "kill": 856,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1309,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 734
+   },
+   "waveLeaks": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "strategy": "A_ref_balanced",
+   "seed": 999,
+   "win": true,
+   "hp": 6,
+   "timeSec": 472,
+   "kills": 71,
+   "leaks": 9,
+   "goldEarned": 1309,
+   "earlyAmount": 78,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 52,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 6,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 78,
+     "kill": 856,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1309,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 734
+   },
+   "waveLeaks": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "strategy": "A_ref_balanced",
+   "seed": 31337,
+   "win": true,
+   "hp": 6,
+   "timeSec": 472,
+   "kills": 71,
+   "leaks": 9,
+   "goldEarned": 1309,
+   "earlyAmount": 78,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 52,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 6,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 78,
+     "kill": 856,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1309,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 734
+   },
+   "waveLeaks": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "strategy": "A2_ref_no_early",
+   "seed": 20261229,
+   "win": true,
+   "hp": 9,
+   "timeSec": 485,
+   "kills": 74,
+   "leaks": 6,
+   "goldEarned": 1255,
+   "earlyAmount": 0,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 58,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 8,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 880,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1255,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 680
+   },
+   "waveLeaks": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "A2_ref_no_early",
+   "seed": 42,
+   "win": true,
+   "hp": 9,
+   "timeSec": 485,
+   "kills": 74,
+   "leaks": 6,
+   "goldEarned": 1255,
+   "earlyAmount": 0,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 58,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 8,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 880,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1255,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 680
+   },
+   "waveLeaks": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "A2_ref_no_early",
+   "seed": 7,
+   "win": true,
+   "hp": 9,
+   "timeSec": 485,
+   "kills": 74,
+   "leaks": 6,
+   "goldEarned": 1255,
+   "earlyAmount": 0,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 58,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 8,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 880,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1255,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 680
+   },
+   "waveLeaks": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "A2_ref_no_early",
+   "seed": 999,
+   "win": true,
+   "hp": 9,
+   "timeSec": 485,
+   "kills": 74,
+   "leaks": 6,
+   "goldEarned": 1255,
+   "earlyAmount": 0,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 58,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 8,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 880,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1255,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 680
+   },
+   "waveLeaks": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "A2_ref_no_early",
+   "seed": 31337,
+   "win": true,
+   "hp": 9,
+   "timeSec": 485,
+   "kills": 74,
+   "leaks": 6,
+   "goldEarned": 1255,
+   "earlyAmount": 0,
+   "built": "P01L3 P03L3 P02L3 P05L1 P06L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 58,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 8,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 1
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 880,
+     "waveBonus": 375
+    },
+    "outBy": {
+     "build:v2_crossbow": 240,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 270,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 1255,
+    "outTotal": 815,
+    "inEqStats": true,
+    "finalGoldEq": 680
+   },
+   "waveLeaks": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "B_bend_aoe_drum",
+   "seed": 20261229,
+   "win": false,
+   "hp": 0,
+   "timeSec": 438,
+   "kills": 44,
+   "leaks": 18,
+   "goldEarned": 815,
+   "earlyAmount": 69,
+   "built": "P01L3 P02L1 P03L3 P06L1 P08L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 50,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 10,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 69,
+     "kill": 506,
+     "waveBonus": 240
+    },
+    "outBy": {
+     "build:v2_crossbow": 180,
+     "build:v2_drum": 95,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 135,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 815,
+    "outTotal": 715,
+    "inEqStats": true,
+    "finalGoldEq": 340
+   },
+   "waveLeaks": [
+    3,
+    5,
+    4,
+    1,
+    0,
+    2,
+    3,
+    0
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    0
+   ]
+  },
+  {
+   "strategy": "B_bend_aoe_drum",
+   "seed": 42,
+   "win": false,
+   "hp": 0,
+   "timeSec": 438,
+   "kills": 44,
+   "leaks": 18,
+   "goldEarned": 815,
+   "earlyAmount": 69,
+   "built": "P01L3 P02L1 P03L3 P06L1 P08L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 50,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 10,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 69,
+     "kill": 506,
+     "waveBonus": 240
+    },
+    "outBy": {
+     "build:v2_crossbow": 180,
+     "build:v2_drum": 95,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 135,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 815,
+    "outTotal": 715,
+    "inEqStats": true,
+    "finalGoldEq": 340
+   },
+   "waveLeaks": [
+    3,
+    5,
+    4,
+    1,
+    0,
+    2,
+    3,
+    0
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    0
+   ]
+  },
+  {
+   "strategy": "B_bend_aoe_drum",
+   "seed": 7,
+   "win": false,
+   "hp": 0,
+   "timeSec": 438,
+   "kills": 44,
+   "leaks": 18,
+   "goldEarned": 815,
+   "earlyAmount": 69,
+   "built": "P01L3 P02L1 P03L3 P06L1 P08L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 50,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 10,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 69,
+     "kill": 506,
+     "waveBonus": 240
+    },
+    "outBy": {
+     "build:v2_crossbow": 180,
+     "build:v2_drum": 95,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 135,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 815,
+    "outTotal": 715,
+    "inEqStats": true,
+    "finalGoldEq": 340
+   },
+   "waveLeaks": [
+    3,
+    5,
+    4,
+    1,
+    0,
+    2,
+    3,
+    0
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    0
+   ]
+  },
+  {
+   "strategy": "B_bend_aoe_drum",
+   "seed": 999,
+   "win": false,
+   "hp": 0,
+   "timeSec": 438,
+   "kills": 44,
+   "leaks": 18,
+   "goldEarned": 815,
+   "earlyAmount": 69,
+   "built": "P01L3 P02L1 P03L3 P06L1 P08L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 50,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 10,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 69,
+     "kill": 506,
+     "waveBonus": 240
+    },
+    "outBy": {
+     "build:v2_crossbow": 180,
+     "build:v2_drum": 95,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 135,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 815,
+    "outTotal": 715,
+    "inEqStats": true,
+    "finalGoldEq": 340
+   },
+   "waveLeaks": [
+    3,
+    5,
+    4,
+    1,
+    0,
+    2,
+    3,
+    0
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    0
+   ]
+  },
+  {
+   "strategy": "B_bend_aoe_drum",
+   "seed": 31337,
+   "win": false,
+   "hp": 0,
+   "timeSec": 438,
+   "kills": 44,
+   "leaks": 18,
+   "goldEarned": 815,
+   "earlyAmount": 69,
+   "built": "P01L3 P02L1 P03L3 P06L1 P08L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 50,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0.95,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 10,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "earlyBonus": 69,
+     "kill": 506,
+     "waveBonus": 240
+    },
+    "outBy": {
+     "build:v2_crossbow": 180,
+     "build:v2_drum": 95,
+     "build:v2_sapper": 95,
+     "upgrade:v2_crossbow": 135,
+     "upgrade:v2_sapper": 210
+    },
+    "inTotal": 815,
+    "outTotal": 715,
+    "inEqStats": true,
+    "finalGoldEq": 340
+   },
+   "waveLeaks": [
+    3,
+    5,
+    4,
+    1,
+    0,
+    2,
+    3,
+    0
+   ],
+   "earlyByWave": [
+    15,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    0
+   ]
+  },
+  {
+   "strategy": "C_straight_no_up",
+   "seed": 20261229,
+   "win": false,
+   "hp": 0,
+   "timeSec": 339,
+   "kills": 19,
+   "leaks": 19,
+   "goldEarned": 330,
+   "earlyAmount": 0,
+   "built": "P04L1 P07L1 P10L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 0,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 9,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 186,
+     "waveBonus": 144
+    },
+    "outBy": {
+     "build:v2_crossbow": 180
+    },
+    "inTotal": 330,
+    "outTotal": 180,
+    "inEqStats": true,
+    "finalGoldEq": 390
+   },
+   "waveLeaks": [
+    0,
+    2,
+    6,
+    6,
+    5,
+    0,
+    0,
+    0
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "C_straight_no_up",
+   "seed": 42,
+   "win": false,
+   "hp": 0,
+   "timeSec": 339,
+   "kills": 19,
+   "leaks": 19,
+   "goldEarned": 330,
+   "earlyAmount": 0,
+   "built": "P04L1 P07L1 P10L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 0,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 9,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 186,
+     "waveBonus": 144
+    },
+    "outBy": {
+     "build:v2_crossbow": 180
+    },
+    "inTotal": 330,
+    "outTotal": 180,
+    "inEqStats": true,
+    "finalGoldEq": 390
+   },
+   "waveLeaks": [
+    0,
+    2,
+    6,
+    6,
+    5,
+    0,
+    0,
+    0
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "C_straight_no_up",
+   "seed": 7,
+   "win": false,
+   "hp": 0,
+   "timeSec": 339,
+   "kills": 19,
+   "leaks": 19,
+   "goldEarned": 330,
+   "earlyAmount": 0,
+   "built": "P04L1 P07L1 P10L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 0,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 9,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 186,
+     "waveBonus": 144
+    },
+    "outBy": {
+     "build:v2_crossbow": 180
+    },
+    "inTotal": 330,
+    "outTotal": 180,
+    "inEqStats": true,
+    "finalGoldEq": 390
+   },
+   "waveLeaks": [
+    0,
+    2,
+    6,
+    6,
+    5,
+    0,
+    0,
+    0
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "C_straight_no_up",
+   "seed": 999,
+   "win": false,
+   "hp": 0,
+   "timeSec": 339,
+   "kills": 19,
+   "leaks": 19,
+   "goldEarned": 330,
+   "earlyAmount": 0,
+   "built": "P04L1 P07L1 P10L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 0,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 9,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 186,
+     "waveBonus": 144
+    },
+    "outBy": {
+     "build:v2_crossbow": 180
+    },
+    "inTotal": 330,
+    "outTotal": 180,
+    "inEqStats": true,
+    "finalGoldEq": 390
+   },
+   "waveLeaks": [
+    0,
+    2,
+    6,
+    6,
+    5,
+    0,
+    0,
+    0
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "strategy": "C_straight_no_up",
+   "seed": 31337,
+   "win": false,
+   "hp": 0,
+   "timeSec": 339,
+   "kills": 19,
+   "leaks": 19,
+   "goldEarned": 330,
+   "earlyAmount": 0,
+   "built": "P04L1 P07L1 P10L1",
+   "buildFails": 0,
+   "chains": {
+    "tower": {
+     "chains": 0,
+     "chargeToReleaseMed": 0,
+     "chargeDurMed": 0,
+     "releaseToImpactMed": 0,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "enemy": {
+     "chains": 9,
+     "chargeToReleaseMed": 0.533,
+     "chargeDurMed": 0.52,
+     "releaseToImpactMed": 0.7,
+     "sameTShotHit": 0,
+     "cancels": 0
+    },
+    "unattributableHits": 0
+   },
+   "economy": {
+    "inBy": {
+     "kill": 186,
+     "waveBonus": 144
+    },
+    "outBy": {
+     "build:v2_crossbow": 180
+    },
+    "inTotal": 330,
+    "outTotal": 180,
+    "inEqStats": true,
+    "finalGoldEq": 390
+   },
+   "waveLeaks": [
+    0,
+    2,
+    6,
+    6,
+    5,
+    0,
+    0,
+    0
+   ],
+   "earlyByWave": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "budgetExact": {
+  "startGold": 240,
+  "killGoldTotal": 1024,
+  "waveBonusTotal": 375,
+  "normalBudget": 1639,
+  "earlyRewardMaxAll": 85,
+  "earlyRewardMaxNoW1": 70,
+  "theoreticalMax": 1724,
+  "theoreticalMaxNoW1": 1709,
+  "note": "全部由生成器机算并断言；构筑不得以异常收入兜底（旧版 +2497G/波 已禁用）"
+ },
+ "opLog": [
+  [
+   "A",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   4,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   4,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   4,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   4,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   3,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A",
+   4,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A",
+   5,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   5,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   5,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   5,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   5,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P03",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   0,
+   "build",
+   "P02",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   1,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   2,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   3,
+   "expand",
+   "P05",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "upgrade",
+   "P02",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   4,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "A2",
+   5,
+   "upgrade",
+   "P02",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P02",
+   "v2_drum",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P03",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   3,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "expand",
+   "P08",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   5,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P02",
+   "v2_drum",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P03",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   3,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "expand",
+   "P08",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   5,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P02",
+   "v2_drum",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P03",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   3,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "expand",
+   "P08",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   5,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P02",
+   "v2_drum",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P03",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   3,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "expand",
+   "P08",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   5,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   0,
+   "build",
+   "P01",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P02",
+   "v2_drum",
+   true,
+   ""
+  ],
+  [
+   "B",
+   1,
+   "build",
+   "P03",
+   "v2_sapper",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "upgrade",
+   "P01",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   2,
+   "expand",
+   "P06",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   3,
+   "upgrade",
+   "P01",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "upgrade",
+   "P03",
+   "L2",
+   true,
+   ""
+  ],
+  [
+   "B",
+   4,
+   "expand",
+   "P08",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "B",
+   5,
+   "upgrade",
+   "P03",
+   "L3",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P04",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P07",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P10",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P04",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P07",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P10",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P04",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P07",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P10",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P04",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P07",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P10",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P04",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P07",
+   "v2_crossbow",
+   true,
+   ""
+  ],
+  [
+   "C",
+   0,
+   "build",
+   "P10",
+   "v2_crossbow",
+   true,
+   ""
+  ]
+ ],
+ "boundaryNote": "本轮评估结束（Lead 指示 2026-12-30）：不再采样开发中 game/v2/src；本报告仅对引擎 hash 7a3951db73c4b96d 有效，非冻结 R1(6d228858…) 证据；B 全输为可能因素（引擎漂移/敌射增强），未经受控差异验证；塔侧蓄力中位 0 需区分无样本与真实 0，待稳定版本复核；V2-03 正式关闭由 tester 冻结 R1 产品证据决定。"
+}

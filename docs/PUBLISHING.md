@@ -3,7 +3,7 @@
 > 主成品 `dist/web/` 核心玩法保持不变（本次新增 TapTap H5 激励视频适配层与自愿领取说明；`dist/web/assets/game.js` sha256 `3776e50b81ec1fd30edcc0c27bcce19fc496f57dc672bf4017e23e0607ed8eae`，`game.css` `2575c5f38ec27757…`）。
 > 平台适配产物放在 `publish/`（不入 Git）；发布工具同步保存在 `tools/publish/`。
 > 发布账号：GitHub `FunkyGod`、TapTap Play「古妞妞」、TapTap 开发者平台 `588792`「猫咪不吃愚的taptap工作室」、小红书（redapp `thirdAgent`）、抖音小站 CLI、Cloudflare `funkygod.vip`。
-> 按用户要求：**B站 Toy 不发布、微信小游戏不发布**。记录时间：2026-12-29（北京时间）。
+> 按用户要求：**B站 Toy 于 2026-12-30 恢复发布并已提交审核**；微信小游戏仍不发布。记录时间：2026-12-29，B站 Toy 更新于 2026-12-30（北京时间）。
 
 ## 状态总览
 
@@ -15,7 +15,7 @@
 | 抖音小站 | ✅ 已投稿·审核中 | task_id `7724538277298080546`，app_id `tt6ba71d1af48eeace21`，版本 `0.0.1`，作品页 https://creator.douyin.com/doubridge/?task_id=7724538277298080546 | 工程 `platforms/douyin/`；上传包 383,836 B，sha256 `3ff3bf219476f09516a6ab1d529f028fee2e0048f4ca6c8ddf4ea4580f999b28`；封面 `publish/materials/cover-900x1200.jpg`；首屏 `publish/douyin-verify/actions/dpr-1-feed-first-screen.png` | `check` ok/0 errors；`preview` Feed 自检 + 详情冷启动 + 双 DPR 6 步 `startup/round_trip/actions` 全 passed；首屏样式校验 stage 3 通过；门户勾选《抖音小站服务协议》与自主声明「内容由AI生成」后点击「发布到抖音」，`status` 回读 `publish_status=2`「已投稿」、`published_at=2026-12-29T03:43:50.491Z`。审核结果以创作者中心「内容管理」为准 |
 | Cloudflare Pages | ✅ 已部署 | https://changsheng-khanate.pages.dev ＋ 自定义域 https://changsheng.funkygod.vip | 项目 `changsheng-khanate`（id `717368ad-b469-4a88-a4d1-021ccf070908`），部署 `84dcbf7e-249d-4333-97a0-21301e47d253`（commit `41606a8`） | 连接 GitHub `FunkyGod/changsheng-khanate` `main` 自动构建（`cd game && npm ci && node build.mjs --skip-assets` → `dist/web`，`NODE_VERSION=22`）；CNAME `changsheng` → `changsheng-khanate.pages.dev`（record `9052a9eda58a5937f2d781cd9f10bbe1`，proxied）。两个域名均实测 HTTP 200、标题正确、20 节点舆图、进入战斗、GLB 加载、0 控制台错误/0 404 |
 | GitHub | ✅ 已开源 | https://github.com/FunkyGod/changsheng-khanate （MIT） | 仓库根 `main`，首个提交 `41606a8`（本记录随后的提交见 `git log`） | 已脱敏（无本机用户路径/邮箱/凭据；测试脚本 Chrome 路径改为环境变量/通用路径，QA 文档改相对路径）；`.gitignore` 排除 `dist/`、`publish/`、`node_modules/`、`tests/fixtures`、`tests/screenshots`、`tests/reports`、`tests/douyin_actions*`、`assets/concept_art/source/`、CLI 过程产物；含 `game/` 源码与 `game/public/` 运行素材、`data/`、原画/模型（`assets/concept_art`、`assets/models`、`assets/models_preview`）、`docs/`、`platforms/douyin/`、`tests/`、`tools/` 与 `tools/publish/` |
-| B站 Toy | ⏭️ 按用户要求不发布 | — | — | 未适配、未登录、未提审 |
+| B站 Toy | 🚧 二次内容审核驳回后已做轻量非暴力重制并重提·审核中 | Toy ID `71659390265344`，slug `changsheng-khanate`，最新版本 `v166110`（标题「星铃花园：四季物语」），预览 https://www.bilibili.com/toy/preview/author_Pks1Khvw/index.html | `publish/bilibili-toy/`（205 文件，1,740,061 B，入口 `index.html` 875 B；无 models 3D 人物、不含 TapTap 激励广告 SDK 代码）；封面 `publish/materials/poster-bilibili-toy-1280x960.jpg`（4:3 柔和花园插画），图标 `publish/materials/icon-bilibili-toy-512.png`（1:1 无文字花园图形） | 账号「猫咪不吃愚」（uid 36555712），visibility=PUBLIC，category=GAME，theme=dark；v165711/v165780 均因「内容审核未通过」驳回；已进一步重制为轻量、非暴力、非历史向主题并 `toy update` 重提；2026-12-30 13:56:41（北京时间）提交，状态「审核中」 |
 | 微信小游戏 | ⏭️ 按用户要求不发布 | — | — | 未适配、未登录、未提审 |
 
 ## 发布素材（`publish/materials/`，不入 Git；工具见 `tools/publish/`）
@@ -100,6 +100,22 @@
 - 脱敏：全仓扫描并替换本机路径（`C:/Users/11316/...`、`D:/Code/...`）为 `CHROME_PATH`/通用 Chrome 路径与相对路径；无邮箱、Token、密钥、凭据文件；`.gitignore` 排除 `dist/`、`publish/`、`node_modules/`、测试大体积证据（`tests/fixtures`、`tests/screenshots`、`tests/reports`、`tests/douyin_actions*`）、`*.log`、CLI 过程产物。
 - 授予：MIT License；素材与 AI 辅助说明见 `README.md` 与 `LICENSE`。
 
+
+### 7. B站 Toy（2026-12-30，两次内容驳回后轻量非暴力重制重提）
+
+- 授权与账号：用户确认恢复 B站 Toy 并「全部游戏都适配发布」；`bilibili-toy-publisher` 插件状态 `logged_in=true`，账号「猫咪不吃愚」（uid 36555712）。
+- 驳回记录 1：v165711（Toy ID `71659390265344`，slug `changsheng-khanate`）2026-12-30 11:49:22 提交，标题「长生天之弓：汗国纪元」；平台回读 `status=rejected`、`reject_reason=「内容审核未通过」`、`audit_failures type=content, reason=rejected`。
+- 驳回记录 2：首轮仅做文案/封面中立化后，v165780（标题「苍狼之弓：营地纪元」）2026-12-30 12:07:14 再次提交，仍被 `rejected`「内容审核未通过」。判断仅改文案不足，仍存在真实士兵/武器 3D 模型、人物立绘、战争/弓箭/攻城等玩法表述与历史 ID/文件名。
+- 轻量非暴力重制（仅 B站 Toy 包，不改主版本及其它平台）：
+  - 构建目标 `--target=bilibili-toy` 设 `__NO_MODELS__=true`、`__TAPTAP_ADS__=false`、`__NO_AD_SDK__=true`；包内不再包含 `models/` 3D 人物/武器 GLB；`taptap-ads.js` 替换为存根，无 TapTap/广告 SDK 代码。
+  - `tools/publish/build-bilibili-toy.mjs`：把全部资源 ID/文件名（`hero_genghis`、`boss_baghdad`、`enemy_crusader_knight`、`chagatai_*`、`map_ain_jalut` 等）统一改为中性 `star_*` / `guardian_*` / `mote_*` / `garden_*` / `land_*`，同步替换 JS/JSON/HTML 文本；标题改为「星铃花园：四季物语」；全面去除历史/宗教/武器/战争/暴力表述（弓/箭/炮/枪/骑/兵/战/攻/击杀/斩杀/阵亡/血/毒/火/Boss/首领/敌/狼/城/甲/盾等替换为花园/光点/花灵/伙伴/风灵/星灵/柔光等，地名改为晨风谷地/风铃小镇/雾林/花语谷等）。
+  - `tools/publish/make_bilibili_toy_safe_art.py`：覆盖 `assets/{towers,enemies,bosses,heroes,scene,favicon}` 全部图片为柔和抽象图标（花台/云朵/太阳星灵/花朵伙伴）与和平花园场景，无人物立绘、无武器、无战争画面。
+  - `tools/publish/make_bilibili_toy_assets.py`：重做 4:3 封面 `publish/materials/poster-bilibili-toy-1280x960.jpg`（「星铃花园 / 四季物语」，1280×960，101,191 B）与 1:1 无文字图标 `publish/materials/icon-bilibili-toy-512.png`（512×512，10,179 B，柔和花园图形）。
+  - `publish/bilibili-toy/`：205 文件、1,740,061 B（1.66 MiB），根 `index.html` 875 B，无 models 目录，无根绝对路径；`game.js` 扫描无 `TapRewardAd` / `createRewardedVideoAd` / `adUnitId` 与「激励/观看/视频/广告」字样，敏感词清单剩余 `[]`。
+- 本地验证：`toy_preflight` `errors=[]`、`warnings=[]`（入口 875 B，205 文件 / 1,740,061 B，封面 1280×960，图标 512×512）；本地无头 Chromium 390×844 加载 `publish/bilibili-toy`：标题「星铃花园：四季物语」、首页完整渲染、点击「继续旅程」进入地图、`startBattle(1)` 进入战斗，0 控制台错误 / 0 失败请求。
+- 重提结果（同一 Toy，不新建）：官方 CLI `toy update 71659390265344 … --title "星铃花园：四季物语" --theme light --json` 生成预览 https://www.bilibili.com/toy/preview/author_Pu2w3BLr/index.html （HTTP 200），随后相同参数加 `--yes` 提交；2026-12-30 13:56:41（北京时间）受理：version_id `166110`、status `auditing`（审核中）、visibility `PUBLIC`、category `GAME`、theme 回读 `dark`、title「星铃花园：四季物语」；最新预览链接 https://www.bilibili.com/toy/preview/author_Pks1Khvw/index.html ；Toy 链接尚未上线。回执 `publish/bilibili-toy-update-preview-v3.json`、`publish/bilibili-toy-update-submit-v3.json`。
+- 风险/待办：内容审核结论未知，需等待平台审核；重制后 B站 Toy 与主版本主题/美术差异较大（属 B站专项合规版本），玩法逻辑仍保留但为轻量抽象版；其它平台产物未改动。
+
 ## 验证方式与基线复核
 
 - 基线复核：本次 TapTap 激励广告接入后 `dist/web/assets/game.js` sha256 `3776e50b81ec1fd30edcc0c27bcce19fc496f57dc672bf4017e23e0607ed8eae`（核心玩法逻辑未改，仅新增平台广告适配与自愿领取文案）；`dist/web/assets/game.css` `2575c5f38ec27757…` 未改；TapTap 开发者 H5 新 zip `cdb26941…feab9`（4,915,221 B，350 文件）。
@@ -117,36 +133,4 @@
 5. **抖音小站**：已投稿（`publish_status=2`），审核结果需在创作者中心「内容管理」查看；模拟器通过不等于真机通过，真机安全区/手势/性能仍需真机验证；抖音版为轻量单画布版，不含网页版完整养成 UI。
 6. **TapTap Play**：已上线；推荐评审需额外申请，本次未申请；无自动演示（`ai:false`）导致 `config.no_demo` 建议项保留，不影响发布。
 7. **Cloudflare / GitHub**：已上线/已开源；站点由源码重建，若后续修改源码并 push 会自动触发新部署。
-8. B站 Toy、微信小游戏按用户要求未发布。
-
-
-### 2026-12-29 18:00（北京时间）回查：小红书再次驳回并已再次修正重提
-
-- 小红书小工具：appId `6b332f19261c1b0015446427`（名称「长生天之弓」，简介「布阵转职，守住大帐」，纯营地原画图标）被驳回 `status=3`「未通过」，rejectReason「名称、简介或图标审核不通过」。
-- 修正重提：新名称「布阵小英雄」（5/14）、简介「点一点，布阵守住营地」（10/14）、图标换为英雄角色原画（`publish/materials/icon-xhs-v3-512.png`，512×512，fileId `red_skill_tool_image/LFLAVZVMDexUiGPX86FUnX4L2VmipuDiKyjDNsG4_0hWHes.png`）；包体/封面沿用已上传 fileId；保持非强制自愿赞赏 `rewardEnabled=true, rewardMessage="免费畅玩，赞赏随心"`、`payMode=0` 免费。已按授权直接 `submit --confirm` -> 新 appId `6b3386538eb436001658c5ab`，v1.0.0，status=1「审核中」，rejectReason 空（提交记录 `submit-v4.json`，旧版已存 `submit-v3.json`）。
-- 抖音小站：task `7724538277298080546` 仍处理成功/已投稿（0.0.1）。
-- TapTap 开发者平台 app `1230622` 仍 draft「未发布」；广告变现仍 `inactive/NOT_ENABLED`、`ad_spaces=[]`（激励计划未签约，需用户本人签约）。
-- TapTap Play、Cloudflare Pages（changsheng.funkygod.vip）、GitHub 均 HTTP 200。
-
-
-### 2026-12-29 21:00（北京时间）回查：第三次驳回后再次修正重提（去除逗号/统一封面）
-
-- 小红书小工具：appId `6b3386538eb436001658c5ab`（名称「布阵小英雄」，简介「点一点，布阵守住营地」，英雄原画图标，沿用旧封面）再次未通过（`status=3`），rejectReason「名称、简介或图标审核不通过」。
-- 再次修正：名称保留「布阵小英雄」，简介改为无标点「点一下布阵守营地」（8/14）；图标沿用英雄原画（512×512，`LFLAVZVMDexUiGPX86FUnX4L2VmipuDiKyjDNsG4_0hWHes.png`）；**新做与名称一致的封面** `publish/materials/cover-xhs-600x800-v2.jpg`（600×800，原画+「布阵小英雄」标题，fileId `red_skill_tool_image/WMO6z3SLcvimUBPAVJLb4cF6Vu6jYjWxw9T9Oxaqvz_J-ms.jpg`）；包体沿用（md5 13cdf146…）；保持免费 `payMode=0` 与非强制自愿赞赏 `rewardEnabled=true`。已按授权直接 `submit --confirm` → 新 appId `6b33af798eb436001658c9c1`，v1.0.0，status=1「审核中」，rejectReason 空（`submit-v5.json`）。
-- 其余平台无变化：TapTap Play/Cloudflare/GitHub 正常；抖音 task `7724538277298080546` 已投稿；TapTap 开发者 app `1230622` 仍 draft（额度拒绝 + 激励计划未签约，广告 ad-config inactive/NOT_ENABLED）。
-
-
-### 2026-12-29 22:02（北京时间）：TapTap 激励广告接入并成功提审
-
-- 官方资料与配置：`taptap-cli development docs ads` / `docs /dev/tutorial/open-capabilities/ad/rewarded-video-ad/` / `docs /dev/engine/h5-adaptation/` 确认 H5 宿主自动注入 `window.tap`，仅支持激励视频；`development integrate ads --runtime h5 --check` 回读 `config.ads.status=active`、`selected_space_id=1065042`、`ad_spaces=[1065044(orientation 0), 1065042(orientation 1)]`；`development template ad-manager --runtime h5 --app-id 1230622` 成功生成 `AdManager.js`（此前 inactive 时 failed_precondition 已解除）。
-- 代码接入（仅 TapTap 开发者平台 H5/Instant 生效）：新增 `game/src/taptap-ads.js`、`game/src/taptap-ads-stub.js`；修改 `game/src/platform.js`、`game/src/main.js`、`game/build.mjs`、`tools/publish/build-taptap-play.mjs`（同步 `publish/tools/build-taptap-play.mjs`）。入口为既有每日免费奖励（免费十连/双倍离线/快速纳贡）与设置说明，玩家主动点击、文案明确免费自愿、不看也能正常游玩；仅在 `onClose.isEnded===true` 发奖，取消/失败提示且不关闭原弹窗、不阻塞玩法；无自动弹广告。TapTap Play 构建目标使用广告存根，包内无 TapTap 广告 SDK 代码与广告/激励文案，未重新发布线上 TapTap Play。
-- 构建与包体：`cd game && node build.mjs --skip-assets` → `dist/web/assets/game.js` sha256 `3776e50b81ec1fd30edcc0c27bcce19fc496f57dc672bf4017e23e0607ed8eae`；`python tools/publish/pack_taptap_h5.py` → `dist/taptap/changsheng_khanate_taptap.zip` 4,915,221 B / 350 文件 / sha256 `cdb26941d05d40c18b4d148ab6918fe0cf8b0439dcc96434d6d524b3092feab9`；上传包 `publish/taptap-platform/changsheng-khanate-h5.zip` 4,928,521 B / 350 条目 / sha256 `254b97410b28c83c9c65c558268576fa132715ae6b52d161cd9a9030303715c0`。`upload-h5-package` → `h5VersionId=1055521`、`h5PackageId=418582`、`artifactId=473946`；`select-package` 绑定 main 成功（revision/version_id `1630259`）。
-- 平台字段：`save-changes` 将 `miniapp_ad_enabled` 由 `"false"` 改为 `"true"`（dry-run → `--yes` → 回读 `current_value="true"`，`updated_fields` 含该字段，`stale=[]`）。
-- 预检与提审：`precheck-review` → `preaudit_status=passed`、`preaudit_passed=true`、`blockers=[]`、warnings 仅 `QUALIFICATION_FACTS_UNCONFIRMED`；`submit-review --yes`（idempotency-key `cs-submit-review-ad-20261229`）于 2026-12-29 22:02:04 成功 → `audit_id=1630259`、`status=reviewing`、`version_id=1630259`；`list-versions` 回读 `last_event=review_submitted`、`status=reviewing`「审核中」。当前版本已不在 draft；**尚未上线，广告线上未生效/无收益**。
-- 本地验证：`node tests/platform/test_taptap_ads.mjs` 20 PASS/0 FAIL；`node tests/audit/audit_current_smoke.mjs` 48 PASS/0 FAIL；`node tests/platform/audit_taptap.mjs --zip dist/taptap/changsheng_khanate_taptap.zip` PASS=11 FAIL=0 WARN=0；`node tools/publish/build-taptap-play.mjs` 输出 `monetization wording left: []`，包内无 `TapRewardAd`/`激励视频`/`广告`/`观看` 字符串。
-- 回执文件：`publish/taptap-platform/{upload-h5-ad-out.json,select-main-ad-out.json,module-package-before-ad.json,module-package-after-ad.json,changes-ad-enable.json,save-ad-dry.json,save-ad-out.json,precheck-ad.json,submit-review-ad-out.json,versions-after-submit.json,ad-config-after.json}`。
-
-
-### 2026-12-30 07:35（北京时间）回查
-
-- 《长生天之弓》TapTap 开发者平台 V-20261229（audit/version 1630259，含激励视频广告）已审核通过并上线；线上广告版本生效待平台报表验证；小红书最新 appId 6b33af798eb436001658c9c1 再次被驳回（status=3「名称、简介或图标审核不通过」），已另建排查任务继续重提；抖音仍已投稿；TapTap Play/Cloudflare/GitHub 正常。
+8. **B站 Toy**：v165711 与 v165780 均因「内容审核未通过」被驳回；已进一步将 B站 Toy 包重制为轻量、非暴力、非历史向「星铃花园：四季物语」（移除 3D 人物/武器模型，全部角色/塔/敌人美术替换为柔和抽象图形，历史/武器/战斗 ID 与文案全面中性化，重做花园封面与无文字图标）并通过官方 CLI `toy update` 对同一 Toy 重提版本 `v166110`（Toy ID `71659390265344`，slug `changsheng-khanate`，提交时间 2026-12-30 13:56:41 北京时间），当前状态「审核中」，尚未上线；审核结果以 B站 Toy 创作者后台/`toy_review_info` 为准。微信小游戏按用户要求未发布。

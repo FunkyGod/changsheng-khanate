@@ -1,0 +1,67 @@
+[
+  {
+    "assetId": "hero_chagatai",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_chagatai_piece.png",
+    "map": "r6_hero_chagatai_piece.json",
+    "sha256": "916680089da99dc62095e35bc899097a9e9ef916c67bac36c0f90f9b91f0dad8",
+    "bytes": 566892,
+    "count": 224,
+    "mapSha256": "1bf05224618cb1c96af82b6c13b51a42c715966ab6a3eddfa1b25c7eaeaea75b",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_genghis",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_genghis_piece.png",
+    "map": "r6_hero_genghis_piece.json",
+    "sha256": "76749490722c22a2ed88069dee7d737de181e927016af079fa5bc863377f6309",
+    "bytes": 670328,
+    "count": 224,
+    "mapSha256": "9384ee97fc090a67943a9cd697b7a05ef7c845999e8ba48397e1c5bfebf1260f",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_kublai",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_kublai_piece.png",
+    "map": "r6_hero_kublai_piece.json",
+    "sha256": "5dba733db2bdd88121d2d25437df24d5ff2f5af823119791debb927b26ed4029",
+    "bytes": 596244,
+    "count": 224,
+    "mapSha256": "dcb3d6de6e0c9520078b1c3464f9509ca10abb1676f1c84b17a89a8e3dcf48a7",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_hulagu",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_hulagu_piece.png",
+    "map": "r6_hero_hulagu_piece.json",
+    "sha256": "58299cca0760b60a54d190d8d7a2dd4cf6ea64ea51e9231064bee6ffd82a9f00",
+    "bytes": 556625,
+    "count": 224,
+    "mapSha256": "a83f4767550ceb80d7fc8f3b915cbaa491f0f68290a04beab2a4a27533356be9",
+    "releaseTime": 0.38
+  },
+  {
+    "assetId": "hero_rum_sultan",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_hero_rum_sultan_piece.png",
+    "map": "r6_hero_rum_sultan_piece.json",
+    "sha256": "cb89fc134bd89ae9887677d724d6ce4e7308b97422637aa67b6bab1bd9e40152",
+    "bytes": 618946,
+    "count": 224,
+    "mapSha256": "0ec3f093ab04a015b8a291ae473d290f9cdb51f849b018b0bc7e65b1726b698a",
+    "releaseTime": 0.38
+  }
+]

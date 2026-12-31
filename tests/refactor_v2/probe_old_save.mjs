@@ -1,0 +1,22 @@
+// Old-save isolation probe for R1: v2 must not touch legacy cskz_save.
+import { chromium } from 'playwright-core';
+import { startStaticServer } from './lib/session.mjs';
+const RUN = process.argv[2];
+const server = await startStaticServer(RUN);
+const browser = await chromium.launch({ executablePath: (process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'), args: ['--use-gl=swiftshader'] });
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true });
+const page = await ctx.newPage();
+await page.goto(server.url, { waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__gameTest && window.__gameTest.app);
+await page.evaluate(() => { localStorage.clear(); localStorage.setItem('cskz_save', JSON.stringify({ version: 1, progress: { N01: { stars: 3 } }, note: 'OLD_SAVE_SENTINEL' })); });
+await page.reload({ waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__gameTest && window.__gameTest.app);
+await page.tap('#btn-start'); await page.waitForSelector('#screen-select:not(.hidden)');
+await page.tap('[data-action="enter-lv01"]');
+await page.waitForFunction(() => window.__gameTest.app.battle);
+await page.waitForTimeout(1500);
+const old = await page.evaluate(() => localStorage.getItem('cskz_save'));
+const v2 = await page.evaluate(() => JSON.parse(localStorage.getItem('cskz_refactor_v2') || 'null'));
+console.log('old save intact:', !!(old && old.includes('OLD_SAVE_SENTINEL')), '| v2 save exists:', !!v2, '| keys:', await page.evaluate(() => Object.keys(localStorage)));
+await browser.close();
+await server.close();

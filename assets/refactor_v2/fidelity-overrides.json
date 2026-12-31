@@ -1,0 +1,4859 @@
+{
+  "version": 1,
+  "sourceBase": "assets/models/",
+  "fileBase": "assets/refactor_v2/",
+  "axes": "glTF +Y up, +X mount forward",
+  "bbox": "size x,y,z meters",
+  "overrides": [
+    {
+      "cardId": "H-05",
+      "assetId": "hero_batu",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_batu_piece.glb",
+      "sourceSha256": "a4aff8466e5902c49c8ad0a87e20e909c38b27de35039e041bd0ca99a8ab9bcc",
+      "file": "models/fidelity/hero_batu_piece.glb",
+      "sha256": "9e24b2351ed8ec2ac9c54e79ff47547417a6265bd8a7788c4b79f02105abec94",
+      "bytes": 83560,
+      "tris": 731,
+      "oldTris": 774,
+      "cap": 740,
+      "skeleton": [
+        "Root",
+        "Body",
+        "Head",
+        "Cloak",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "Arm1",
+        "Hand1",
+        "Shield",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1"
+      ],
+      "animations": [],
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_batu_piece.webp",
+      "name": "拔都",
+      "bbox": [
+        0.4,
+        0.39731,
+        0.17457
+      ]
+    },
+    {
+      "cardId": "H-11",
+      "assetId": "hero_muqali",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_muqali_piece.glb",
+      "sourceSha256": "98e06d78dea89332f3fdc1cb2d195f4432f8dde6633c393aec087ae7c161cf75",
+      "file": "models/fidelity/hero_muqali_piece.glb",
+      "sha256": "f7f2d334ab3c338781caa7c8c061867e4994c1149e978742add3a6c466932edd",
+      "bytes": 83176,
+      "tris": 719,
+      "oldTris": 704,
+      "cap": 720,
+      "skeleton": [
+        "Root",
+        "Body",
+        "Head",
+        "Cloak",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "Arm1",
+        "Hand1",
+        "Banner",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1"
+      ],
+      "animations": [],
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_muqali_piece.webp",
+      "name": "木华黎",
+      "bbox": [
+        0.4,
+        0.4245,
+        0.17659
+      ]
+    },
+    {
+      "cardId": "T-04",
+      "assetId": "chagatai_rider",
+      "level": 1,
+      "phase": null,
+      "source": "towers/chagatai_rider_lv1.glb",
+      "sourceSha256": "fb8bd8f5f7411de8dc6c8158ef52c922b7da6d1a65b82dae77e5e18997aafa11",
+      "file": "models/fidelity/chagatai_rider_lv1.glb",
+      "sha256": "ca63339b1bd45984343690796769fdab42ea16ecf1d29b83d3fbe5501d0922e7",
+      "bytes": 49384,
+      "tris": 699,
+      "oldTris": 733,
+      "cap": 700,
+      "skeleton": [],
+      "animations": [],
+      "releasePointLocal": [
+        -0.34054073691368103,
+        0.5020946264266968,
+        0.09327557682991028
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        -1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_rider_lv1.webp",
+      "name": "草原轻骑",
+      "bbox": [
+        0.78,
+        0.66043,
+        0.28272
+      ]
+    },
+    {
+      "cardId": "T-04",
+      "assetId": "chagatai_rider",
+      "level": 2,
+      "phase": null,
+      "source": "towers/chagatai_rider_lv2.glb",
+      "sourceSha256": "761c1f934c52b6e93968da9d83ddc33fc7fba9c5d58700dafa6629471403941b",
+      "file": "models/fidelity/chagatai_rider_lv2.glb",
+      "sha256": "d7c14d01d87cb8727ebb13e9fdd8e60e7c2f2d62dfa346ad71a134ffe3b6d109",
+      "bytes": 51176,
+      "tris": 726,
+      "oldTris": 760,
+      "cap": 800,
+      "skeleton": [],
+      "animations": [],
+      "releasePointLocal": [
+        -0.34054073691368103,
+        0.5020946264266968,
+        0.09327557682991028
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        -1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_rider_lv2.webp",
+      "name": "草原轻骑",
+      "bbox": [
+        0.78,
+        0.66043,
+        0.28272
+      ]
+    },
+    {
+      "cardId": "T-04",
+      "assetId": "chagatai_rider",
+      "level": 3,
+      "phase": null,
+      "source": "towers/chagatai_rider_lv3.glb",
+      "sourceSha256": "590632fdbde069d3daca24bf3753f0d6ce72a6dc899274f0d1941125ec7d46cf",
+      "file": "models/fidelity/chagatai_rider_lv3.glb",
+      "sha256": "f29322a1d4331b56ea4763e080546a57ff2e51ad3dc02642d7189ef4fe016a59",
+      "bytes": 54628,
+      "tris": 773,
+      "oldTris": 785,
+      "cap": 800,
+      "skeleton": [],
+      "animations": [],
+      "releasePointLocal": [
+        -0.34054073691368103,
+        0.5020946264266968,
+        0.09327557682991028
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        -1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_rider_lv3.webp",
+      "name": "草原轻骑",
+      "bbox": [
+        0.78,
+        0.66043,
+        0.28272
+      ]
+    },
+    {
+      "cardId": "E-25",
+      "assetId": "enemy_mamluk_archer",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_mamluk_archer.glb",
+      "sourceSha256": "83add419b48ec8a4b8868ed3e857b01475bf3b032841650985afe8a7f7268362",
+      "file": "models/fidelity/enemy_mamluk_archer.glb",
+      "sha256": "664b07ecf0f82810f6041e37b81134339552e87c7c1f9aaaf6bffdfa2a4c0bdf",
+      "bytes": 53312,
+      "tris": 755,
+      "oldTris": 738,
+      "cap": 800,
+      "skeleton": [],
+      "animations": [],
+      "releasePointLocal": [
+        -0.1937108039855957,
+        0.27746713161468506,
+        0.051545873284339905
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        -1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_mamluk_archer_concept.webp",
+      "name": "马穆鲁克弓骑",
+      "bbox": [
+        0.42,
+        0.36497,
+        0.15624
+      ]
+    },
+    {
+      "cardId": "B-01",
+      "assetId": "boss_jalal",
+      "level": 1,
+      "phase": 1,
+      "source": "bosses/boss_jalal_p1.glb",
+      "sourceSha256": "fb1b313d235dbf93288d13a0877fd5890c6aafcd9c9f8ff0b1c4faa78694f92d",
+      "file": "models/fidelity/boss_jalal_p1.glb",
+      "sha256": "a9f3a86de36a8a1b8899b77036f8dfdda1fef1d6571a0747a0345137c580230f",
+      "bytes": 87336,
+      "tris": 1186,
+      "oldTris": 1188,
+      "cap": 1400,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 85536,
+      "parts": [
+        "Mantle",
+        "Rider",
+        "Root",
+        "SwordArm"
+      ],
+      "sourceGeometryBytes": 83288,
+      "geometryBytes": 81548,
+      "primitives": 6,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_jalal_piece_p1.webp",
+      "name": "银沙狼主·扎兰丁",
+      "bbox": [
+        0.96,
+        0.95881,
+        0.52158
+      ]
+    },
+    {
+      "cardId": "B-01",
+      "assetId": "boss_jalal",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_jalal_p2.glb",
+      "sourceSha256": "54fc01f7f38fcb0597d94573e2116aa2c2de85b82b964204460143bfbdecefad",
+      "file": "models/fidelity/boss_jalal_p2.glb",
+      "sha256": "d3e40e87e628319d8950c00f796ddd2f4129839a5d4cfd9ef88cee811d03a8bf",
+      "bytes": 89212,
+      "tris": 1198,
+      "oldTris": 1304,
+      "cap": 1400,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 94560,
+      "parts": [
+        "Mantle",
+        "Rider",
+        "Root",
+        "SwordArm"
+      ],
+      "sourceGeometryBytes": 91280,
+      "geometryBytes": 82388,
+      "primitives": 7,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt",
+        "Ember"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_jalal_piece_p2.webp",
+      "name": "银沙狼主·扎兰丁",
+      "bbox": [
+        0.96,
+        0.88182,
+        0.44476
+      ]
+    },
+    {
+      "cardId": "B-02",
+      "assetId": "boss_bahadur",
+      "level": 1,
+      "phase": 1,
+      "source": "bosses/boss_bahadur_p1.glb",
+      "sourceSha256": "093ef2708ecd4b6f6f98d9f2747f6af37d6ff010e2d49a83e46c9cdbec9f0879",
+      "file": "models/fidelity/boss_bahadur_p1.glb",
+      "sha256": "6669c1dcd8ca2c6769445bc0953d82adc1ed73e439a8dbbde92ba9eeee343866",
+      "bytes": 106440,
+      "tris": 1433,
+      "oldTris": 1286,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 88360,
+      "parts": [
+        "BackL",
+        "BackR",
+        "EarL",
+        "EarR",
+        "FrontL",
+        "FrontR",
+        "Howdah",
+        "Hull",
+        "Mahout",
+        "Trunk"
+      ],
+      "sourceGeometryBytes": 86116,
+      "geometryBytes": 95818,
+      "primitives": 12,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_bahadur_piece_p1.webp",
+      "name": "鎏金象王·雷霆巴哈杜尔",
+      "bbox": [
+        0.96,
+        0.89168,
+        0.4265
+      ]
+    },
+    {
+      "cardId": "B-02",
+      "assetId": "boss_bahadur",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_bahadur_p2.glb",
+      "sourceSha256": "d2986f36798acf42c7f117d0d48a0e888fcffb0a472347f9c067207eea3d30c3",
+      "file": "models/fidelity/boss_bahadur_p2.glb",
+      "sha256": "2da47bde4ea36392800ebec4d7f273c229334a69ee4d5af42aa039b2219fee1f",
+      "bytes": 112288,
+      "tris": 1489,
+      "oldTris": 1372,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 94188,
+      "parts": [
+        "BackL",
+        "BackR",
+        "EarL",
+        "EarR",
+        "FrontL",
+        "FrontR",
+        "Howdah",
+        "Hull",
+        "Mahout",
+        "Mantle",
+        "Trunk"
+      ],
+      "sourceGeometryBytes": 91944,
+      "geometryBytes": 99738,
+      "primitives": 14,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt",
+        "Ember"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_bahadur_piece_p2.webp",
+      "name": "鎏金象王·雷霆巴哈杜尔",
+      "bbox": [
+        0.96,
+        0.85695,
+        0.55085
+      ]
+    },
+    {
+      "cardId": "B-03",
+      "assetId": "boss_baghdad",
+      "level": 1,
+      "phase": 1,
+      "source": "bosses/boss_baghdad_p1.glb",
+      "sourceSha256": "eb925b9f7d61e842fa309b0674446227592ce9c0a0bd125651efd2ccebf95b9e",
+      "file": "models/fidelity/boss_baghdad_p1.glb",
+      "sha256": "9c6c17fee4d914387a4b4d651192a342a239d12972a6f625b9f798d8f7184919",
+      "bytes": 101768,
+      "tris": 1411,
+      "oldTris": 1270,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 90632,
+      "parts": [
+        "CastingHand",
+        "DefenderGun",
+        "GateShield",
+        "Guard",
+        "Hull"
+      ],
+      "sourceGeometryBytes": 88388,
+      "geometryBytes": 94194,
+      "primitives": 8,
+      "releaseParent": "DefenderGun",
+      "releasePointLocal": [
+        0.46043771505355835,
+        0.5132334232330322,
+        -0.31428658962249756
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.856699,
+        0.285202,
+        -0.429799
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_baghdad_piece_p1.webp",
+      "name": "千塔之城·黄金禁卫",
+      "bbox": [
+        0.96,
+        0.96868,
+        0.83684
+      ]
+    },
+    {
+      "cardId": "B-03",
+      "assetId": "boss_baghdad",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_baghdad_p2.glb",
+      "sourceSha256": "2de6772665ada57b11f8f7943b4264bb635a22a90fe0b7ab17b7e76a0a9b7eb8",
+      "file": "models/fidelity/boss_baghdad_p2.glb",
+      "sha256": "720182a695bd247e238ac43a0d75cd004d02b6f1fe933f15ae46b125a303ceb9",
+      "bytes": 99040,
+      "tris": 1362,
+      "oldTris": 1470,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 102332,
+      "parts": [
+        "BrokenGate",
+        "CastingHand",
+        "DefenderGun",
+        "Guard",
+        "Hull"
+      ],
+      "sourceGeometryBytes": 100084,
+      "geometryBytes": 92268,
+      "primitives": 7,
+      "releaseParent": "DefenderGun",
+      "releasePointLocal": [
+        0.46043771505355835,
+        0.5129895806312561,
+        -0.31428658962249756
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.856699,
+        0.285202,
+        -0.429799
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_baghdad_piece_p2.webp",
+      "name": "千塔之城·黄金禁卫",
+      "bbox": [
+        0.96,
+        0.96844,
+        0.83684
+      ]
+    },
+    {
+      "cardId": "B-05",
+      "assetId": "boss_hojo",
+      "level": 1,
+      "phase": 1,
+      "source": "bosses/boss_hojo_p1.glb",
+      "sourceSha256": "35c95ec031711b5e54c167d455e03990f092be2703bbfe6d34c85210538e8629",
+      "file": "models/fidelity/boss_hojo_p1.glb",
+      "sha256": "032dc80a7c4f0bfcea750320446fe97b9dedcec9a556cf10d6cb0ed5a742eba8",
+      "bytes": 104080,
+      "tris": 1405,
+      "oldTris": 1204,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 85940,
+      "parts": [
+        "BladeL",
+        "BladeR",
+        "Captain",
+        "ForeSail",
+        "Hull",
+        "SternSail"
+      ],
+      "sourceGeometryBytes": 83704,
+      "geometryBytes": 96644,
+      "primitives": 8,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_hojo_piece_p1.webp",
+      "name": "神风旗舰·北条时宗",
+      "bbox": [
+        0.96,
+        0.8,
+        0.55415
+      ]
+    },
+    {
+      "cardId": "B-05",
+      "assetId": "boss_hojo",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_hojo_p2.glb",
+      "sourceSha256": "eee93bd95f46547e30a6d8b35f2b11fbb17d7dcb5ebd149638aac6dc2748e4a7",
+      "file": "models/fidelity/boss_hojo_p2.glb",
+      "sha256": "88d987a7e631e8aa73d20f95fabd038a387292f2065e2ffc4d1c0048cf8c7273",
+      "bytes": 110148,
+      "tris": 1465,
+      "oldTris": 1316,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 94672,
+      "parts": [
+        "BladeL",
+        "BladeR",
+        "Captain",
+        "ForeSail",
+        "Gale",
+        "Hull",
+        "SternSail"
+      ],
+      "sourceGeometryBytes": 92440,
+      "geometryBytes": 101750,
+      "primitives": 9,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_hojo_piece_p2.webp",
+      "name": "神风旗舰·北条时宗",
+      "bbox": [
+        0.96,
+        0.78826,
+        0.72552
+      ]
+    },
+    {
+      "cardId": "E-08",
+      "assetId": "enemy_delhi_elephant",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_delhi_elephant.glb",
+      "sourceSha256": "d3f1e1b4d5cdab26b7c6b43989c8bf7f300fc222ed84e694ea39615cefd3161d",
+      "file": "models/fidelity/enemy_delhi_elephant.glb",
+      "sha256": "66366739bd0cd204bebba963587a5b4c679a64861cacfefed9c0d00df36f34ae",
+      "bytes": 93668,
+      "tris": 1267,
+      "oldTris": 1258,
+      "cap": 1500,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 85440,
+      "parts": [
+        "BackL",
+        "BackR",
+        "EarL",
+        "EarR",
+        "FrontL",
+        "FrontR",
+        "Howdah",
+        "Hull",
+        "Mahout",
+        "Trunk"
+      ],
+      "sourceGeometryBytes": 84156,
+      "geometryBytes": 84710,
+      "primitives": 10,
+      "releaseParent": "Mahout",
+      "releasePointLocal": [
+        0.0561148077249527,
+        0.47698020935058594,
+        0.04839302599430084
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_delhi_elephant_concept.webp",
+      "name": "德里战象",
+      "bbox": [
+        0.68,
+        0.53896,
+        0.30683
+      ]
+    },
+    {
+      "cardId": "E-13",
+      "assetId": "enemy_wall_catapult",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_wall_catapult.glb",
+      "sourceSha256": "cdd48038f9bb4984e933b4f9957115948a238e35dc8b26bd22122702181665e6",
+      "file": "models/fidelity/enemy_wall_catapult.glb",
+      "sha256": "7693bacdd27c5aae3a449411df568f0bdfaa6e8070cb007c5352fa92d587d35a",
+      "bytes": 80928,
+      "tris": 1122,
+      "oldTris": 590,
+      "cap": 1200,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 40796,
+      "parts": [
+        "Barrel",
+        "Hull",
+        "Lookout",
+        "Shield",
+        "WheelForeL",
+        "WheelForeR",
+        "WheelRearL",
+        "WheelRearR"
+      ],
+      "sourceGeometryBytes": 39508,
+      "geometryBytes": 73480,
+      "primitives": 8,
+      "releaseParent": "Barrel",
+      "releasePointLocal": [
+        0.20554868690669537,
+        0.2511121928691864,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.984863,
+        0.173336,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_wall_catapult_concept.webp",
+      "name": "城墙守炮车",
+      "bbox": [
+        0.42,
+        0.44155,
+        0.25345
+      ]
+    },
+    {
+      "cardId": "E-06",
+      "assetId": "enemy_desert_assassin",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_desert_assassin.glb",
+      "sourceSha256": "05c1ef209fc40d33903922b0d9f97aa2ccf711cd4747f86cda2811eb0128ee40",
+      "file": "models/fidelity/enemy_desert_assassin.glb",
+      "sha256": "820e9aa87224b1b4e6c67a1d1f31134da58dd4febe93980e043318829e519df0",
+      "bytes": 63972,
+      "tris": 834,
+      "oldTris": 578,
+      "cap": 1050,
+      "cardTarget": 480,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 40792,
+      "parts": [
+        "Hood",
+        "KnifeL",
+        "KnifeR",
+        "LegL",
+        "LegR",
+        "Mantle",
+        "Torso"
+      ],
+      "sourceGeometryBytes": 39500,
+      "geometryBytes": 57228,
+      "primitives": 7,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_desert_assassin_concept.webp",
+      "name": "荒漠斥候刺客",
+      "bbox": [
+        0.42,
+        0.38527,
+        0.26676
+      ]
+    },
+    {
+      "cardId": "E-18",
+      "assetId": "enemy_hungarian_xbow",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_hungarian_xbow.glb",
+      "sourceSha256": "26c5d8aad0714ce0d7301d69dc48bdea52fdf4d0a94034ce0892eb3530ed1d64",
+      "file": "models/fidelity/enemy_hungarian_xbow.glb",
+      "sha256": "b6486d38583a4ce54bc8d7b338d85d29d4b1d8f988f8aa57da79d69a97dec3fb",
+      "bytes": 65428,
+      "tris": 872,
+      "oldTris": 524,
+      "cap": 1150,
+      "cardTarget": 550,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 36624,
+      "parts": [
+        "Head",
+        "KneeL",
+        "KneeR",
+        "Bolt",
+        "Stock",
+        "Torso"
+      ],
+      "sourceGeometryBytes": 35336,
+      "geometryBytes": 59440,
+      "primitives": 6,
+      "releaseParent": "Stock",
+      "releasePointLocal": [
+        0.20999401807785034,
+        0.24780595302581787,
+        0.015082824975252151
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.999879,
+        -0.010999,
+        -0.010999
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_hungarian_xbow_concept.webp",
+      "name": "匈牙利重弩",
+      "bbox": [
+        0.42,
+        0.38863,
+        0.2912
+      ]
+    },
+    {
+      "cardId": "E-19",
+      "assetId": "enemy_lithuanian_wolf",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_lithuanian_wolf.glb",
+      "sourceSha256": "004389f2753de94341c55cb19dcfb66cdb714ed1622ce9af389f0ae76a1a07f1",
+      "file": "models/fidelity/enemy_lithuanian_wolf.glb",
+      "sha256": "6c4c6c630a1c2f1920d777baad0b1172c73335017866684ce0b196d1c638f8f2",
+      "bytes": 123784,
+      "tris": 1663,
+      "oldTris": 784,
+      "cap": 1750,
+      "cardTarget": 850,
+      "skeleton": [],
+      "animations": [],
+      "sourceBytes": 55144,
+      "parts": [
+        "Brush",
+        "ForeL",
+        "ForeR",
+        "HindL",
+        "HindR",
+        "HunterCape",
+        "Lance",
+        "Rider",
+        "WolfBody",
+        "WolfHead"
+      ],
+      "sourceGeometryBytes": 53856,
+      "geometryBytes": 114266,
+      "primitives": 10,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        0.813312,
+        -0.580937,
+        0.032175
+      ],
+      "materials": [
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_lithuanian_wolf_concept.webp",
+      "name": "立陶宛冰原狼骑",
+      "bbox": [
+        0.42,
+        0.28276,
+        0.17085
+      ]
+    },
+    {
+      "cardId": "H-01",
+      "assetId": "hero_genghis",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_genghis_piece.glb",
+      "sourceSha256": "c4442f79a8facd78d8ae752e7e5f15199dbb6d940788df25a113e408fb89a215",
+      "file": "models/fidelity/hero_genghis_piece.glb",
+      "sha256": "6e3c2ddde4201b62eddde543a17696710302cf5884900c6a6f1c11d3d50f1c66",
+      "bytes": 194972,
+      "tris": 1760,
+      "oldTris": 742,
+      "cap": 1800,
+      "cardTarget": 800,
+      "skeleton": [
+        "Root",
+        "Body",
+        "Head",
+        "Cloak",
+        "PeltHem",
+        "Arm1",
+        "Hand1",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "BowUpper",
+        "Standard",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1"
+      ],
+      "animations": [],
+      "sourceBytes": 87044,
+      "parts": [
+        "hero_genghis_piece"
+      ],
+      "sourceGeometryBytes": 82244,
+      "geometryBytes": 190360,
+      "primitives": 2,
+      "releaseParent": "Weapon",
+      "releasePointLocal": [
+        0.19656009785830975,
+        0.32832664251327515,
+        -0.10738830221816897
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.9865,
+        0.163759,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_genghis_piece.webp",
+      "name": "成吉思汗",
+      "bbox": [
+        0.4,
+        0.55248,
+        0.26724
+      ]
+    },
+    {
+      "cardId": "H-02",
+      "assetId": "hero_subutai",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_subutai_piece.glb",
+      "sourceSha256": "0dd3faa1b5c4ddbe40b2dd0adb84ba168fe24e49c791b6797b0cfab5851f5729",
+      "file": "models/fidelity/hero_subutai_piece.glb",
+      "sha256": "dbf7b763d8daeed2b2328767b54202868377c8fdb0d0b7f66638631a5bc44fa7",
+      "bytes": 170068,
+      "tris": 1545,
+      "oldTris": 782,
+      "cap": 1600,
+      "cardTarget": 780,
+      "skeleton": [
+        "Root",
+        "Body",
+        "Head",
+        "Cloak",
+        "Streamers",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "Arm1",
+        "Hand1",
+        "OffBlade",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1"
+      ],
+      "animations": [],
+      "sourceBytes": 90116,
+      "parts": [
+        "hero_subutai_piece"
+      ],
+      "sourceGeometryBytes": 85396,
+      "geometryBytes": 165658,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_subutai_piece.webp",
+      "name": "速不台",
+      "bbox": [
+        0.4,
+        0.37483,
+        0.2083
+      ]
+    },
+    {
+      "cardId": "F-05",
+      "assetId": "ordu_yam_station",
+      "level": 4,
+      "phase": null,
+      "source": "towers/ordu_yam_station_lv4.glb",
+      "sourceSha256": "a9cab60c7edba123d908a7cd63ec6163079e257116c4f6c2e82f73d7c89885f7",
+      "file": "models/fidelity/ordu_yam_station_lv4.glb",
+      "sha256": "77c0442fc1478a3dab6063e9d320a59bcebc58d5c813b50d09166046c4d62b03",
+      "bytes": 123960,
+      "tris": 1107,
+      "oldTris": 996,
+      "cap": 1550,
+      "cardTarget": 700,
+      "skeleton": [
+        "Root",
+        "HorseSign",
+        "Banner",
+        "Horse0",
+        "Horse1"
+      ],
+      "animations": [],
+      "sourceBytes": 70948,
+      "parts": [
+        "ordu_yam_station_lv4"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 68696,
+      "geometryBytes": 120478,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ordu_yam_station_lv4.webp",
+      "name": "驿站",
+      "bbox": [
+        0.9,
+        0.50919,
+        0.5161
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ordu_yam_station_lv4.glb",
+        "sha256": "e10c958d2bb6ae26468982e4c80bfd93aaa00a9e88d1252573cde561f435f777",
+        "bytes": 93212,
+        "tris": 803,
+        "bbox": [
+          0.9,
+          0.50919,
+          0.52114
+        ],
+        "geometryBytes": 89742,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-05",
+      "assetId": "ordu_yam_station",
+      "level": 5,
+      "phase": null,
+      "source": "towers/ordu_yam_station_lv5.glb",
+      "sourceSha256": "86c5141de3dab7e62069ad508ae1e3413030b2109b0226b18ff174c9640bab04",
+      "file": "models/fidelity/ordu_yam_station_lv5.glb",
+      "sha256": "ac81f4f91016f45cc5754755f94a084259ffd2e7721da2a1499044f6a6ca6ed2",
+      "bytes": 137096,
+      "tris": 1233,
+      "oldTris": 1071,
+      "cap": 1550,
+      "cardTarget": 900,
+      "skeleton": [
+        "Root",
+        "HorseSign",
+        "Banner",
+        "Horse0",
+        "Horse1"
+      ],
+      "animations": [],
+      "sourceBytes": 75848,
+      "parts": [
+        "ordu_yam_station_lv5"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 73594,
+      "geometryBytes": 133610,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ordu_yam_station_lv5.webp",
+      "name": "驿站",
+      "bbox": [
+        0.9,
+        0.50522,
+        0.58686
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ordu_yam_station_lv5.glb",
+        "sha256": "3d82c9a929fda9d51757a0cba6756a839dcdd000e2a0f58b451d06764acbe8e8",
+        "bytes": 105028,
+        "tris": 917,
+        "bbox": [
+          0.9,
+          0.50522,
+          0.5893
+        ],
+        "geometryBytes": 101554,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-05",
+      "assetId": "ordu_yam_station",
+      "level": 6,
+      "phase": null,
+      "source": "towers/ordu_yam_station_lv6.glb",
+      "sourceSha256": "3879ce6f1a616c82bdc0bb105b079ed32e3b19f2d7debe726c4daceeb1e1b1e5",
+      "file": "models/fidelity/ordu_yam_station_lv6.glb",
+      "sha256": "fb98200a2f5503947edabd5da02b50c91454a46066dc68448492d23cd02aa31a",
+      "bytes": 168688,
+      "tris": 1522,
+      "oldTris": 1146,
+      "cap": 1550,
+      "cardTarget": 900,
+      "skeleton": [
+        "Root",
+        "HorseSign",
+        "Banner",
+        "Horse0",
+        "Horse1",
+        "Horse2"
+      ],
+      "animations": [],
+      "sourceBytes": 80744,
+      "parts": [
+        "ordu_yam_station_lv6"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 78492,
+      "geometryBytes": 165100,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ordu_yam_station_lv6.webp",
+      "name": "驿站",
+      "bbox": [
+        0.9,
+        0.50522,
+        0.58812
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ordu_yam_station_lv6.glb",
+        "sha256": "66ac7459f1330edb31df61b63d042b09f400a9e1251f60876afc74008581b72e",
+        "bytes": 128824,
+        "tris": 1129,
+        "bbox": [
+          0.9,
+          0.50522,
+          0.5893
+        ],
+        "geometryBytes": 125250,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-10",
+      "assetId": "chagatai_mahout",
+      "level": 4,
+      "phase": null,
+      "source": "towers/chagatai_mahout_lv4.glb",
+      "sourceSha256": "6a2690beedd23d5d161834f6287a6aebd0543fa949ae1c9695bb49c94551a2e2",
+      "file": "models/fidelity/chagatai_mahout_lv4.glb",
+      "sha256": "26b40e4bc6b496a90bff072f15bd229c3be9a2b48fd8ae346d89d294e23c7d55",
+      "bytes": 150028,
+      "tris": 1350,
+      "oldTris": 1258,
+      "cap": 1700,
+      "cardTarget": 1300,
+      "skeleton": [
+        "Spine",
+        "BackR",
+        "FrontR",
+        "BackL",
+        "FrontL",
+        "Head",
+        "EarR",
+        "TuskR",
+        "EarL",
+        "TuskL",
+        "Trunk",
+        "Pavilion",
+        "Mahout",
+        "HookArm"
+      ],
+      "animations": [],
+      "sourceBytes": 87936,
+      "parts": [
+        "chagatai_mahout_lv4"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 85692,
+      "geometryBytes": 145652,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_mahout_lv4.webp",
+      "name": "驯象师",
+      "bbox": [
+        0.9,
+        0.67672,
+        0.357
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_mahout_lv4.glb",
+        "sha256": "3f8fde1af1325a89c4ec9492d0881ca39aed764ffc04594f48870d1255ac58f3",
+        "bytes": 111064,
+        "tris": 967,
+        "bbox": [
+          0.9,
+          0.68085,
+          0.35468
+        ],
+        "geometryBytes": 106694,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-10",
+      "assetId": "chagatai_mahout",
+      "level": 5,
+      "phase": null,
+      "source": "towers/chagatai_mahout_lv5.glb",
+      "sourceSha256": "c0ef230c5710dc40108d5d3a57b7ebd8c14d7130907b3ea44311c508fdbd073c",
+      "file": "models/fidelity/chagatai_mahout_lv5.glb",
+      "sha256": "1aff0ce4d15512ef6920da2f02901c266746022b41b89cebee327a5368ad445f",
+      "bytes": 174208,
+      "tris": 1566,
+      "oldTris": 1302,
+      "cap": 1700,
+      "cardTarget": 1500,
+      "skeleton": [
+        "Spine",
+        "BackR",
+        "FrontR",
+        "BackL",
+        "FrontL",
+        "Head",
+        "EarR",
+        "TuskR",
+        "EarL",
+        "TuskL",
+        "Trunk",
+        "Pavilion",
+        "Mahout",
+        "HookArm"
+      ],
+      "animations": [],
+      "sourceBytes": 90896,
+      "parts": [
+        "chagatai_mahout_lv5"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 88644,
+      "geometryBytes": 169828,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_mahout_lv5.webp",
+      "name": "驯象师",
+      "bbox": [
+        0.9,
+        0.67672,
+        0.357
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_mahout_lv5.glb",
+        "sha256": "9f7a3815ae4bd343132110a807c79a9031f4cfc95d1904d6a34610e285b1c374",
+        "bytes": 125240,
+        "tris": 1093,
+        "bbox": [
+          0.9,
+          0.68085,
+          0.35468
+        ],
+        "geometryBytes": 120866,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-10",
+      "assetId": "chagatai_mahout",
+      "level": 6,
+      "phase": null,
+      "source": "towers/chagatai_mahout_lv6.glb",
+      "sourceSha256": "4066af44130e522caacea1c46ea6bfc058a808ec54bc93d092e643f712fd1341",
+      "file": "models/fidelity/chagatai_mahout_lv6.glb",
+      "sha256": "8651ae758818f9fa3c9bd9427eb31dc0a163702b5e7d6a1ce594531b761e63d7",
+      "bytes": 183324,
+      "tris": 1664,
+      "oldTris": 1346,
+      "cap": 1700,
+      "cardTarget": 1500,
+      "skeleton": [
+        "Spine",
+        "BackR",
+        "FrontR",
+        "BackL",
+        "FrontL",
+        "Head",
+        "EarR",
+        "TuskR",
+        "EarL",
+        "TuskL",
+        "Trunk",
+        "Pavilion",
+        "Mahout",
+        "HookArm"
+      ],
+      "animations": [],
+      "sourceBytes": 93852,
+      "parts": [
+        "chagatai_mahout_lv6"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 91596,
+      "geometryBytes": 178944,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_mahout_lv6.webp",
+      "name": "驯象师",
+      "bbox": [
+        0.9,
+        0.67672,
+        0.357
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_mahout_lv6.glb",
+        "sha256": "cadd8453db0bb2fcfa3a6533a25674b27d6f608956fbc5480c3323c5abe0f3ff",
+        "bytes": 132476,
+        "tris": 1173,
+        "bbox": [
+          0.9,
+          0.68085,
+          0.35468
+        ],
+        "geometryBytes": 128106,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-11",
+      "assetId": "ilkhan_naphtha",
+      "level": 4,
+      "phase": null,
+      "source": "towers/ilkhan_naphtha_lv4.glb",
+      "sourceSha256": "14039a6a1edcf7c5db025bdc3d1635a0e754bf02e514a6742e7cdea7191a530c",
+      "file": "models/fidelity/ilkhan_naphtha_lv4.glb",
+      "sha256": "d1bf33f86365398f07cf82a6ae33a6e24e524582e2fb73d9e965743f7324ddaa",
+      "bytes": 125808,
+      "tris": 1153,
+      "oldTris": 792,
+      "cap": 1520,
+      "cardTarget": 1100,
+      "skeleton": [
+        "Root",
+        "Valve",
+        "DragonHead",
+        "LowerJaw"
+      ],
+      "animations": [],
+      "sourceBytes": 56484,
+      "parts": [
+        "ilkhan_naphtha_lv4"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 53200,
+      "geometryBytes": 122354,
+      "primitives": 2,
+      "releaseParent": "DragonHead",
+      "releasePointLocal": [
+        0.44518300890922546,
+        0.39305782318115234,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.997418,
+        -0.071814,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ilkhan_naphtha_lv4.webp",
+      "name": "猛火油柜",
+      "bbox": [
+        0.9,
+        0.59013,
+        0.42231
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ilkhan_naphtha_lv4.glb",
+        "sha256": "5b5bf9adde4225cbe13cb69be53e470a24061701479b0d3e313bcbaaf3367621",
+        "bytes": 88952,
+        "tris": 785,
+        "bbox": [
+          0.9,
+          0.59002,
+          0.42294
+        ],
+        "geometryBytes": 85514,
+        "releasePointLocal": [
+          0.44653016328811646,
+          0.3936493396759033,
+          0
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-11",
+      "assetId": "ilkhan_naphtha",
+      "level": 5,
+      "phase": null,
+      "source": "towers/ilkhan_naphtha_lv5.glb",
+      "sourceSha256": "a14629a8bfedd3e0ec2c0cb863a8cf607e3fd2606cea063297db033187e965c0",
+      "file": "models/fidelity/ilkhan_naphtha_lv5.glb",
+      "sha256": "9d0d235ad52e19004142ff6e1c3d3cb6d42a3db1e20151d333679aa553674a46",
+      "bytes": 142880,
+      "tris": 1338,
+      "oldTris": 908,
+      "cap": 1520,
+      "cardTarget": 1500,
+      "skeleton": [
+        "Root",
+        "Valve",
+        "DragonHead",
+        "LowerJaw"
+      ],
+      "animations": [],
+      "sourceBytes": 64352,
+      "parts": [
+        "ilkhan_naphtha_lv5"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 61064,
+      "geometryBytes": 139428,
+      "primitives": 2,
+      "releaseParent": "DragonHead",
+      "releasePointLocal": [
+        0.44518300890922546,
+        0.39305782318115234,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.997418,
+        -0.071814,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ilkhan_naphtha_lv5.webp",
+      "name": "猛火油柜",
+      "bbox": [
+        0.9,
+        0.61346,
+        0.4257
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ilkhan_naphtha_lv5.glb",
+        "sha256": "378235d391b03279281d8911cba11031827a28d50afbdb32fac98bff5d9ad7a6",
+        "bytes": 99448,
+        "tris": 896,
+        "bbox": [
+          0.9,
+          0.61438,
+          0.42634
+        ],
+        "geometryBytes": 96008,
+        "releasePointLocal": [
+          0.44653016328811646,
+          0.3936493396759033,
+          0
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-11",
+      "assetId": "ilkhan_naphtha",
+      "level": 6,
+      "phase": null,
+      "source": "towers/ilkhan_naphtha_lv6.glb",
+      "sourceSha256": "aaf308d3037c45167a8ed74a4eaf3ef3010f29efceef6d19378a9c0c551a668f",
+      "file": "models/fidelity/ilkhan_naphtha_lv6.glb",
+      "sha256": "5f54bc58a24ddccf69a9ac03b0bd703e58427391195aa11b86abf421a281440a",
+      "bytes": 159404,
+      "tris": 1496,
+      "oldTris": 1024,
+      "cap": 1520,
+      "cardTarget": 1500,
+      "skeleton": [
+        "Root",
+        "Valve",
+        "DragonHead",
+        "LowerJaw"
+      ],
+      "animations": [],
+      "sourceBytes": 72220,
+      "parts": [
+        "ilkhan_naphtha_lv6"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 68928,
+      "geometryBytes": 155976,
+      "primitives": 2,
+      "releaseParent": "DragonHead",
+      "releasePointLocal": [
+        0.44545185565948486,
+        0.37111547589302063,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.997418,
+        -0.071814,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ilkhan_naphtha_lv6.webp",
+      "name": "猛火油柜",
+      "bbox": [
+        0.9,
+        0.57921,
+        0.41843
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ilkhan_naphtha_lv6.glb",
+        "sha256": "4bbc5ac5c382771b43ca74a624a91b9476702f1e4c3f83cdfd75f0109066a14a",
+        "bytes": 110320,
+        "tris": 996,
+        "bbox": [
+          0.9,
+          0.58003,
+          0.41429
+        ],
+        "geometryBytes": 106904,
+        "releasePointLocal": [
+          0.44672414660453796,
+          0.3716427683830261,
+          0
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-16",
+      "assetId": "gh_rus_infantry",
+      "level": 4,
+      "phase": null,
+      "source": "towers/gh_rus_infantry_lv4.glb",
+      "sourceSha256": "f6e5905cc56d7b2273bbb134a748d039e5dd3873eb70f31b337b895d640b446b",
+      "file": "models/fidelity/gh_rus_infantry_lv4.glb",
+      "sha256": "c9dfc929e60242d042f74e99de525e3ff50ad0b74df9ecb6fd667fb8e0aceed2",
+      "bytes": 158556,
+      "tris": 1452,
+      "oldTris": 1054,
+      "cap": 1600,
+      "cardTarget": 1100,
+      "skeleton": [
+        "Root",
+        "Banner",
+        "Rus0Body",
+        "Rus0Head",
+        "Rus0LegR",
+        "Rus0LegL",
+        "Rus0GuardArm",
+        "Rus0Shield",
+        "Rus0Arm",
+        "Rus0Weapon",
+        "Rus1Body",
+        "Rus1Head",
+        "Rus1LegR",
+        "Rus1LegL",
+        "Rus1GuardArm",
+        "Rus1Shield",
+        "Rus1Arm",
+        "Rus1Weapon",
+        "Rus2Body",
+        "Rus2Head",
+        "Rus2LegR",
+        "Rus2LegL",
+        "Rus2GuardArm",
+        "Rus2Shield",
+        "Rus2Arm",
+        "Rus2Weapon"
+      ],
+      "animations": [],
+      "sourceBytes": 72764,
+      "parts": [
+        "gh_rus_infantry_lv4"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 70516,
+      "geometryBytes": 152856,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/gh_rus_infantry_lv4.webp",
+      "name": "罗斯雇佣步兵",
+      "bbox": [
+        0.42033,
+        0.48482,
+        0.9
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/gh_rus_infantry_lv4.glb",
+        "sha256": "86c081778e3ae0a304ed493a5d1e550d6ac90a2220b89ef44025622674a5fb85",
+        "bytes": 119176,
+        "tris": 1044,
+        "bbox": [
+          0.41926,
+          0.48359,
+          0.9
+        ],
+        "geometryBytes": 113488,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-16",
+      "assetId": "gh_rus_infantry",
+      "level": 5,
+      "phase": null,
+      "source": "towers/gh_rus_infantry_lv5.glb",
+      "sourceSha256": "7f1d3aededec40eccdf1f34738ae82106f58bf16a93fb48ab8185450e90277ea",
+      "file": "models/fidelity/gh_rus_infantry_lv5.glb",
+      "sha256": "c64b495a592f4f674acd4bc8772dc76a2ea64af1628915f2c6b73049a4fafdbf",
+      "bytes": 168464,
+      "tris": 1542,
+      "oldTris": 1082,
+      "cap": 1600,
+      "cardTarget": 1400,
+      "skeleton": [
+        "Root",
+        "Banner",
+        "Rus0Body",
+        "Rus0Head",
+        "Rus0LegR",
+        "Rus0LegL",
+        "Rus0GuardArm",
+        "Rus0Shield",
+        "Rus0Arm",
+        "Rus0Weapon",
+        "Rus1Body",
+        "Rus1Head",
+        "Rus1LegR",
+        "Rus1LegL",
+        "Rus1GuardArm",
+        "Rus1Shield",
+        "Rus1Arm",
+        "Rus1Weapon",
+        "Rus2Body",
+        "Rus2Head",
+        "Rus2LegR",
+        "Rus2LegL",
+        "Rus2GuardArm",
+        "Rus2Shield",
+        "Rus2Arm",
+        "Rus2Weapon"
+      ],
+      "animations": [],
+      "sourceBytes": 74724,
+      "parts": [
+        "gh_rus_infantry_lv5"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 72476,
+      "geometryBytes": 162756,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/gh_rus_infantry_lv5.webp",
+      "name": "罗斯雇佣步兵",
+      "bbox": [
+        0.42033,
+        0.48482,
+        0.9
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/gh_rus_infantry_lv5.glb",
+        "sha256": "ffc29ced5ad0b7e195c08989a95484a79dc569a3b0657f8d3b13eb5ead0f4c10",
+        "bytes": 123140,
+        "tris": 1080,
+        "bbox": [
+          0.41926,
+          0.48359,
+          0.9
+        ],
+        "geometryBytes": 117448,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-16",
+      "assetId": "gh_rus_infantry",
+      "level": 6,
+      "phase": null,
+      "source": "towers/gh_rus_infantry_lv6.glb",
+      "sourceSha256": "dcb7526a3d329344c0030159c5ae7d4c722fa9d5df4832b5a41e70911762f83a",
+      "file": "models/fidelity/gh_rus_infantry_lv6.glb",
+      "sha256": "4fd54a40babf021c2c152bfe53a6a24068d8338a078837d825ba37ce3aaa727e",
+      "bytes": 162888,
+      "tris": 1516,
+      "oldTris": 1158,
+      "cap": 1600,
+      "cardTarget": 1400,
+      "skeleton": [
+        "Root",
+        "Banner",
+        "Rus0Body",
+        "Rus0Head",
+        "Rus0LegR",
+        "Rus0LegL",
+        "Rus0GuardArm",
+        "Rus0Shield",
+        "Rus0Arm",
+        "Rus0Weapon",
+        "Rus1Body",
+        "Rus1Head",
+        "Rus1LegR",
+        "Rus1LegL",
+        "Rus1GuardArm",
+        "Rus1Shield",
+        "Rus1Arm",
+        "Rus1Weapon",
+        "Rus2Body",
+        "Rus2Head",
+        "Rus2LegR",
+        "Rus2LegL",
+        "Rus2GuardArm",
+        "Rus2Shield",
+        "Rus2Arm",
+        "Rus2Weapon"
+      ],
+      "animations": [],
+      "sourceBytes": 80052,
+      "parts": [
+        "gh_rus_infantry_lv6"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 77796,
+      "geometryBytes": 157192,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/gh_rus_infantry_lv6.webp",
+      "name": "罗斯雇佣步兵",
+      "bbox": [
+        0.42033,
+        0.48482,
+        0.9
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/gh_rus_infantry_lv6.glb",
+        "sha256": "190eee4e466f362df3ea1b11d306a9001ea4ecdc42be48044a093470bb709633",
+        "bytes": 120564,
+        "tris": 1084,
+        "bbox": [
+          0.41926,
+          0.48359,
+          0.9
+        ],
+        "geometryBytes": 114872,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "S-02",
+      "assetId": "rum_vassal_camp",
+      "level": 1,
+      "phase": null,
+      "source": "towers/rum_vassal_camp_lv1.glb",
+      "sourceSha256": "77315b4c91551d9f55cbe160f23ae5bf43cce08b5979a69c98ef086e32233884",
+      "file": "models/fidelity/rum_vassal_camp_lv1.glb",
+      "sha256": "a0500d6d9f1232f3808c043b9c1acba7e3f59fba53168c9e55a03816382e9b87",
+      "bytes": 114328,
+      "tris": 1028,
+      "oldTris": 702,
+      "cap": 2500,
+      "cardTarget": 700,
+      "skeleton": [
+        "Root",
+        "Banner",
+        "Launcher",
+        "GuardBody",
+        "GuardHead",
+        "GuardLegR",
+        "GuardLegL",
+        "GuardGuardArm",
+        "GuardShield",
+        "GuardArm",
+        "GuardWeapon"
+      ],
+      "animations": [],
+      "sourceBytes": 48956,
+      "parts": [
+        "rum_vassal_camp_lv1"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2"
+      ],
+      "sourceGeometryBytes": 47668,
+      "geometryBytes": 109832,
+      "primitives": 2,
+      "releaseParent": "Launcher",
+      "releasePointLocal": [
+        0.3703494668006897,
+        0.20500659942626953,
+        0.22857558727264404
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.629802,
+        0.776756,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/rum_vassal_camp_lv1.webp",
+      "name": "罗姆苏丹附庸营",
+      "bbox": [
+        0.75788,
+        0.5739,
+        0.9
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/rum_vassal_camp_lv1.glb",
+        "sha256": "c94969eef45132a9f37a657f4bdfd83a5c9e312f638948dbaf8c3bad9cc1751c",
+        "bytes": 83724,
+        "tris": 726,
+        "bbox": [
+          0.75701,
+          0.57324,
+          0.9
+        ],
+        "geometryBytes": 79212,
+        "releasePointLocal": [
+          0.3699234426021576,
+          0.2047707885503769,
+          0.22883030772209167
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "S-02",
+      "assetId": "rum_vassal_camp",
+      "level": 2,
+      "phase": null,
+      "source": "towers/rum_vassal_camp_lv2.glb",
+      "sourceSha256": "48e4d549b6d8da547a0245fc162be709e367cbe9790d8c0b8275db5b8fff2aa2",
+      "file": "models/fidelity/rum_vassal_camp_lv2.glb",
+      "sha256": "2410ff3fb258d86aa52a483467261857f47a0f5e333677a917b08cf4681285bb",
+      "bytes": 203952,
+      "tris": 1848,
+      "oldTris": 750,
+      "cap": 2500,
+      "cardTarget": 900,
+      "skeleton": [
+        "Root",
+        "Banner",
+        "Launcher",
+        "GuardBody",
+        "GuardHead",
+        "GuardLegR",
+        "GuardLegL",
+        "GuardGuardArm",
+        "GuardShield",
+        "GuardArm",
+        "GuardWeapon",
+        "Remount",
+        "RiderBody",
+        "RiderHead",
+        "RiderLegR",
+        "RiderLegL",
+        "RiderGuardArm",
+        "RiderShield",
+        "RiderArm",
+        "RiderWeapon"
+      ],
+      "animations": [],
+      "sourceBytes": 52124,
+      "parts": [
+        "rum_vassal_camp_lv2"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3"
+      ],
+      "sourceGeometryBytes": 50836,
+      "geometryBytes": 198320,
+      "primitives": 2,
+      "releaseParent": "Launcher",
+      "releasePointLocal": [
+        0.36174720525741577,
+        0.2119320034980774,
+        0.19420617818832397
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.629802,
+        0.776756,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/rum_vassal_camp_lv2.webp",
+      "name": "罗姆苏丹附庸营",
+      "bbox": [
+        0.82571,
+        0.59329,
+        0.9
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/rum_vassal_camp_lv2.glb",
+        "sha256": "3c9a92d4cdb7849efcdfed303c7946cd13ae6fc136d3be15f215d20d306b94fe",
+        "bytes": 147680,
+        "tris": 1292,
+        "bbox": [
+          0.82425,
+          0.59329,
+          0.9
+        ],
+        "geometryBytes": 142048,
+        "releasePointLocal": [
+          0.36247751116752625,
+          0.2119320034980774,
+          0.19420617818832397
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "S-02",
+      "assetId": "rum_vassal_camp",
+      "level": 3,
+      "phase": null,
+      "source": "towers/rum_vassal_camp_lv3.glb",
+      "sourceSha256": "cdc5d2fe6c50b1b9b65d6cf70a3e846d1c2c01cde5de33f5d290750657014e5d",
+      "file": "models/fidelity/rum_vassal_camp_lv3.glb",
+      "sha256": "b83e98af91c026c35bfa93c65a60e56acefcf6b4a9a93f9b686aa757555e02cb",
+      "bytes": 264916,
+      "tris": 2418,
+      "oldTris": 790,
+      "cap": 2500,
+      "cardTarget": 900,
+      "skeleton": [
+        "Root",
+        "Banner",
+        "Launcher",
+        "GuardBody",
+        "GuardHead",
+        "GuardLegR",
+        "GuardLegL",
+        "GuardGuardArm",
+        "GuardShield",
+        "GuardArm",
+        "GuardWeapon",
+        "Remount",
+        "RiderBody",
+        "RiderHead",
+        "RiderLegR",
+        "RiderLegL",
+        "RiderGuardArm",
+        "RiderShield",
+        "RiderArm",
+        "RiderWeapon",
+        "EliteBody",
+        "EliteHead",
+        "EliteLegR",
+        "EliteLegL",
+        "EliteGuardArm",
+        "EliteShield",
+        "EliteArm",
+        "EliteWeapon"
+      ],
+      "animations": [],
+      "sourceBytes": 54472,
+      "parts": [
+        "rum_vassal_camp_lv3"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3",
+        "Rocket4"
+      ],
+      "sourceGeometryBytes": 53188,
+      "geometryBytes": 258308,
+      "primitives": 2,
+      "releaseParent": "Launcher",
+      "releasePointLocal": [
+        0.3184433877468109,
+        0.1865621656179428,
+        0.2484971582889557
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.629802,
+        0.776756,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/rum_vassal_camp_lv3.webp",
+      "name": "罗姆苏丹附庸营",
+      "bbox": [
+        0.72686,
+        0.52227,
+        0.9
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/rum_vassal_camp_lv3.glb",
+        "sha256": "c90b670532b78d9797be2c8fc64be61d2cf4c33a69e656b401b76bd2ee999980",
+        "bytes": 191004,
+        "tris": 1683,
+        "bbox": [
+          0.72487,
+          0.52176,
+          0.9
+        ],
+        "geometryBytes": 184374,
+        "releasePointLocal": [
+          0.31877705454826355,
+          0.18638136982917786,
+          0.24869242310523987
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "B-06",
+      "assetId": "boss_viet_java_raden",
+      "level": 1,
+      "phase": 1,
+      "source": "bosses/boss_viet_java_raden_p1.glb",
+      "sourceSha256": "f791d8e05ceb7f7139aaba8a2c7ef78b226be5fc0ceca4f96f8f52663c4f0038",
+      "file": "models/fidelity/boss_viet_java_raden_p1.glb",
+      "sha256": "bb00342aa07a4cd4203e86dfb1b89f01da33fb7110a69645f70019aaedb5171a",
+      "bytes": 198356,
+      "tris": 1802,
+      "oldTris": 1224,
+      "cap": 1900,
+      "cardTarget": 1300,
+      "fxNode": null,
+      "skeleton": [
+        "Spine",
+        "BackR",
+        "FrontR",
+        "BackL",
+        "FrontL",
+        "Head",
+        "EarR",
+        "TuskR",
+        "EarL",
+        "TuskL",
+        "Trunk",
+        "TrunkCurl",
+        "Basket",
+        "Drum",
+        "Commander",
+        "MalletArm",
+        "RestArm"
+      ],
+      "animations": [],
+      "sourceBytes": 84160,
+      "parts": [
+        "boss_viet_java_raden_p1"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 81904,
+      "geometryBytes": 193692,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_viet_java_raden_piece_p1.webp",
+      "name": "藤江双主·陈兴道 & 拉登·维查亚",
+      "bbox": [
+        0.96,
+        0.89199,
+        0.40406
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/boss_viet_java_raden_p1.glb",
+        "sha256": "c6f460bc557a868ec989ecdd6b80c8d8837886013ad60b0e63c1cb0f7594f3e2",
+        "bytes": 140036,
+        "tris": 1227,
+        "bbox": [
+          0.96,
+          0.9016,
+          0.40374
+        ],
+        "geometryBytes": 135382,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "B-06",
+      "assetId": "boss_viet_java_raden",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_viet_java_raden_p2.glb",
+      "sourceSha256": "6a1a7cdcc414f18c75d752ffa4e1f5d74e910eacabd84f1e042342caa4556d6e",
+      "file": "models/fidelity/boss_viet_java_raden_p2.glb",
+      "sha256": "ddebd627d9d65db8d3dab1593a2fef98594f593719aac78d817cef55a9e4b77c",
+      "bytes": 203352,
+      "tris": 1862,
+      "oldTris": 1304,
+      "cap": 1900,
+      "cardTarget": 1300,
+      "fxNode": null,
+      "skeleton": [
+        "Spine",
+        "BackR",
+        "FrontR",
+        "BackL",
+        "FrontL",
+        "Head",
+        "EarR",
+        "TuskR",
+        "EarL",
+        "TuskL",
+        "Trunk",
+        "TrunkCurl",
+        "Basket",
+        "Drum",
+        "Commander",
+        "MalletArm",
+        "RestArm"
+      ],
+      "animations": [],
+      "sourceBytes": 89632,
+      "parts": [
+        "boss_viet_java_raden_p2"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 87376,
+      "geometryBytes": 198628,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_viet_java_raden_piece_p2.webp",
+      "name": "藤江双主·陈兴道 & 拉登·维查亚",
+      "bbox": [
+        0.96,
+        0.86346,
+        0.39113
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/boss_viet_java_raden_p2.glb",
+        "sha256": "7128a6b25f897224b1f844da2ee6c411ab89ee7843001481df7bccfaff576c5a",
+        "bytes": 144016,
+        "tris": 1277,
+        "bbox": [
+          0.96,
+          0.86792,
+          0.38866
+        ],
+        "geometryBytes": 139322,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "B-07",
+      "assetId": "boss_baibars",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_baibars_p2.glb",
+      "sourceSha256": "c07606f7fb72502f8945eb57d3d6ecd4525b09eab3dce41c498a31eb726cbc3f",
+      "file": "models/fidelity/boss_baibars_p2.glb",
+      "sha256": "dea079a7779697484ebebd46a1be08cb0c215ffe0e9654ca6aaf2a0e24b30ffe",
+      "bytes": 142368,
+      "tris": 1397,
+      "oldTris": 1470,
+      "cap": 1450,
+      "cardTarget": 1400,
+      "fxNode": "LionEcho",
+      "skeleton": [
+        "Mount",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "Bridle",
+        "Rider",
+        "ReinArm",
+        "Buckler",
+        "Helm",
+        "SwordArm",
+        "Scimitar",
+        "Mantle"
+      ],
+      "animations": [],
+      "sourceBytes": 102464,
+      "parts": [
+        "boss_baibars_p2",
+        "LionEcho"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 100212,
+      "geometryBytes": 136746,
+      "primitives": 3,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt",
+        "LionEchoGlow"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_baibars_piece_p2.webp",
+      "name": "金沙狮王·拜巴尔斯",
+      "bbox": [
+        0.96,
+        0.97682,
+        0.47676
+      ],
+      "bboxWithFX": [
+        1.12877,
+        1.03452,
+        0.47676
+      ],
+      "lod1": {
+        "bboxWithFX": [
+          1.12877,
+          1.02968,
+          0.47398
+        ],
+        "file": "models/fidelity/lod1/boss_baibars_p2.glb",
+        "sha256": "4088be568de37b6a008c7937c3558a344daa2810f6020f2b79bdb27eb3c18a4a",
+        "bytes": 103324,
+        "tris": 978,
+        "bbox": [
+          0.96,
+          0.96116,
+          0.47398
+        ],
+        "geometryBytes": 97716,
+        "releasePointLocal": null,
+        "primitives": 3
+      }
+    },
+    {
+      "cardId": "B-07",
+      "assetId": "boss_baibars",
+      "level": 3,
+      "phase": 3,
+      "source": "bosses/boss_baibars_p3.glb",
+      "sourceSha256": "77f15bd580d1b016d553e43f0edd6934e28e4e6bfff536b20f2e610d403e0913",
+      "file": "models/fidelity/boss_baibars_p3.glb",
+      "sha256": "462caa6bbf2c96dbb800d16df9b16a1d695d84a848d0dc5ce9c9fa0928af165c",
+      "bytes": 122308,
+      "tris": 1105,
+      "oldTris": 1360,
+      "cap": 1450,
+      "cardTarget": 1400,
+      "fxNode": "BladeArc",
+      "skeleton": [
+        "Mount",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "Bridle",
+        "Rider",
+        "ReinArm",
+        "Buckler",
+        "Helm",
+        "SwordArm",
+        "Scimitar",
+        "Mantle"
+      ],
+      "animations": [],
+      "sourceBytes": 95084,
+      "parts": [
+        "boss_baibars_p3",
+        "BladeArc"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 92832,
+      "geometryBytes": 116690,
+      "primitives": 3,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt",
+        "BladeArcGlow"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_baibars_piece_p3.webp",
+      "name": "金沙狮王·拜巴尔斯",
+      "bbox": [
+        0.96,
+        0.92552,
+        0.45699
+      ],
+      "bboxWithFX": [
+        0.96,
+        0.92552,
+        0.45699
+      ],
+      "lod1": {
+        "bboxWithFX": [
+          0.96,
+          0.91221,
+          0.45516
+        ],
+        "file": "models/fidelity/lod1/boss_baibars_p3.glb",
+        "sha256": "b3639cdd1dfd7bfac1e57a123869d7ea365b4a727d42215db16272010bbc891a",
+        "bytes": 87932,
+        "tris": 760,
+        "bbox": [
+          0.96,
+          0.91221,
+          0.45437
+        ],
+        "geometryBytes": 82328,
+        "releasePointLocal": null,
+        "primitives": 3
+      }
+    },
+    {
+      "cardId": "E-17",
+      "assetId": "enemy_polish_lancer",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_polish_lancer.glb",
+      "sourceSha256": "a326b8595d698f4cd327b7713b0d2586a2d2d81f6c3853a6adea4a8d1482db5a",
+      "file": "models/fidelity/enemy_polish_lancer.glb",
+      "sha256": "5ce2a381bd17dcda2e1f874bc43784b39fa2e94d67c2079e5b43f592089830e6",
+      "bytes": 161100,
+      "tris": 1452,
+      "oldTris": 760,
+      "cap": 1470,
+      "cardTarget": 950,
+      "fxNode": null,
+      "skeleton": [
+        "Mount",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "Bridle",
+        "Rider",
+        "ReinArm",
+        "Helm",
+        "PikeArm",
+        "Lance",
+        "WingR",
+        "WingL"
+      ],
+      "animations": [],
+      "sourceBytes": 53908,
+      "parts": [
+        "enemy_polish_lancer"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 52624,
+      "geometryBytes": 156808,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_polish_lancer_concept.webp",
+      "name": "波兰翼骑兵",
+      "bbox": [
+        0.42,
+        0.39269,
+        0.14976
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_polish_lancer.glb",
+        "sha256": "f7605ed24646f65840b68d9195662dfd443ac8304212f0a1fec56c0d75a0764a",
+        "bytes": 99024,
+        "tris": 866,
+        "bbox": [
+          0.42,
+          0.38887,
+          0.14889
+        ],
+        "geometryBytes": 94740,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "E-24",
+      "assetId": "enemy_java_war_elephant",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_java_war_elephant.glb",
+      "sourceSha256": "6f63f8a3a38b8ccf16fb31060915ddc3afc91779e9f11bde439ca77f65a1764e",
+      "file": "models/fidelity/enemy_java_war_elephant.glb",
+      "sha256": "89b72242c63869d45f579f3ba5b4caa0acd2c5cbef04e67d9b8d5396528b870d",
+      "bytes": 192292,
+      "tris": 1750,
+      "oldTris": 1164,
+      "cap": 1780,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Spine",
+        "BackR",
+        "FrontR",
+        "BackL",
+        "FrontL",
+        "Head",
+        "EarR",
+        "TuskR",
+        "EarL",
+        "TuskL",
+        "Trunk",
+        "TrunkCurl",
+        "Basket",
+        "Drum",
+        "Drummer",
+        "MalletArm",
+        "RestArm"
+      ],
+      "animations": [],
+      "sourceBytes": 78996,
+      "parts": [
+        "enemy_java_war_elephant"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 77704,
+      "geometryBytes": 187660,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_java_war_elephant_concept.webp",
+      "name": "爪哇猛象",
+      "bbox": [
+        0.62,
+        0.49709,
+        0.2627
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_java_war_elephant.glb",
+        "sha256": "b9783173bead81f8e9768635651d57487fd1dab68e02d6c30b9758655f8ef5c3",
+        "bytes": 140236,
+        "tris": 1229,
+        "bbox": [
+          0.62,
+          0.503,
+          0.26462
+        ],
+        "geometryBytes": 135602,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-06",
+      "assetId": "ordu_pasture",
+      "level": 4,
+      "phase": null,
+      "source": "towers/ordu_pasture_lv4.glb",
+      "sourceSha256": "38d8cc0f6a9ca97671402095f5962008834bb1ffdee2754da4cf50b4f1fccfea",
+      "file": "models/fidelity/ordu_pasture_lv4.glb",
+      "sha256": "d40cea616f8e284122641f2471477203b1da2ebdb9833d097f2558c09c4d477a",
+      "bytes": 154320,
+      "tris": 1398,
+      "oldTris": 1202,
+      "cap": 1850,
+      "cardTarget": 700,
+      "fxNode": null,
+      "skeleton": [
+        "Yard",
+        "Flag",
+        "Coin0",
+        "Sheep0",
+        "Sheep0Head",
+        "Sheep1",
+        "Sheep1Head",
+        "Sheep2",
+        "Sheep2Head"
+      ],
+      "animations": [],
+      "sourceBytes": 84272,
+      "parts": [
+        "ordu_pasture_lv4"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 82028,
+      "geometryBytes": 150404,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ordu_pasture_lv4.webp",
+      "name": "牧场",
+      "bbox": [
+        0.78,
+        0.38582,
+        0.63899
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ordu_pasture_lv4.glb",
+        "sha256": "aa21600b5a5fc731c76ba452a6e7f970b6011349643ddb8941d1e75018a2fbb7",
+        "bytes": 77264,
+        "tris": 663,
+        "bbox": [
+          0.78,
+          0.38495,
+          0.63951
+        ],
+        "geometryBytes": 73350,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-06",
+      "assetId": "ordu_pasture",
+      "level": 5,
+      "phase": null,
+      "source": "towers/ordu_pasture_lv5.glb",
+      "sourceSha256": "d27ba2201695cd9738153ae54c1a131a5623f5789960a846ab78d95c1477d3c4",
+      "file": "models/fidelity/ordu_pasture_lv5.glb",
+      "sha256": "eaaf96e1a335668d0bc4de3440f6c105ab31a10e2f42e55bb2c40c2ca99de71c",
+      "bytes": 171152,
+      "tris": 1560,
+      "oldTris": 1346,
+      "cap": 1850,
+      "cardTarget": 900,
+      "fxNode": null,
+      "skeleton": [
+        "Yard",
+        "Flag",
+        "Coin0",
+        "Coin1",
+        "Sheep0",
+        "Sheep0Head",
+        "Sheep1",
+        "Sheep1Head",
+        "Sheep2",
+        "Sheep2Head"
+      ],
+      "animations": [],
+      "sourceBytes": 93584,
+      "parts": [
+        "ordu_pasture_lv5"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 91340,
+      "geometryBytes": 167144,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ordu_pasture_lv5.webp",
+      "name": "牧场",
+      "bbox": [
+        0.78,
+        0.38582,
+        0.63899
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ordu_pasture_lv5.glb",
+        "sha256": "35919ef489cdc127551abde7bd9af5fac943c7c8bacae64daacd5c094ed01ea1",
+        "bytes": 85872,
+        "tris": 737,
+        "bbox": [
+          0.78,
+          0.38495,
+          0.63951
+        ],
+        "geometryBytes": 81866,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-06",
+      "assetId": "ordu_pasture",
+      "level": 6,
+      "phase": null,
+      "source": "towers/ordu_pasture_lv6.glb",
+      "sourceSha256": "e863e7f7bdbaf151e2e7805c9760311939680a8331844f200e4face2100dff7b",
+      "file": "models/fidelity/ordu_pasture_lv6.glb",
+      "sha256": "c768bf196aca6874886ff66e9a87f2c41ebd09db736192720d2a0e865b9b40a6",
+      "bytes": 197324,
+      "tris": 1811,
+      "oldTris": 1448,
+      "cap": 1850,
+      "cardTarget": 900,
+      "fxNode": null,
+      "skeleton": [
+        "Yard",
+        "Flag",
+        "Coin0",
+        "Coin1",
+        "Coin2",
+        "Sheep0",
+        "Sheep0Head",
+        "Sheep1",
+        "Sheep1Head",
+        "Sheep2",
+        "Sheep2Head"
+      ],
+      "animations": [],
+      "sourceBytes": 100024,
+      "parts": [
+        "ordu_pasture_lv6"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 97776,
+      "geometryBytes": 193206,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ordu_pasture_lv6.webp",
+      "name": "牧场",
+      "bbox": [
+        0.78,
+        0.38582,
+        0.63899
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ordu_pasture_lv6.glb",
+        "sha256": "b719ee4a7403765a21f4ce93c2c2298899f355f4d2a00dfaf2bb92cb993972d4",
+        "bytes": 94892,
+        "tris": 827,
+        "bbox": [
+          0.78,
+          0.38495,
+          0.63951
+        ],
+        "geometryBytes": 90790,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "T-05",
+      "assetId": "chagatai_antibeast",
+      "level": 1,
+      "phase": null,
+      "source": "towers/chagatai_antibeast_lv1.glb",
+      "sourceSha256": "8e91312c4e40e3d23ee17d27fd13752dd983e2b7d78233f42848871a820a5190",
+      "file": "models/fidelity/chagatai_antibeast_lv1.glb",
+      "sha256": "9e715a4fab7c6440baab4a580e4d8771c43f600499a1110e09954a2ec2b10ea9",
+      "bytes": 138412,
+      "tris": 1243,
+      "oldTris": 700,
+      "cap": 1650,
+      "cardTarget": 700,
+      "fxNode": null,
+      "skeleton": [
+        "Cart",
+        "Axle",
+        "WheelR",
+        "WheelL",
+        "ShaftR",
+        "ShaftL",
+        "Ox",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "OxHead",
+        "Yoke",
+        "Flag",
+        "Launcher",
+        "Tube0",
+        "Rocket0",
+        "Tube1",
+        "Rocket1",
+        "Tube2",
+        "Rocket2"
+      ],
+      "animations": [],
+      "sourceBytes": 47736,
+      "parts": [
+        "chagatai_antibeast_lv1"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2"
+      ],
+      "sourceGeometryBytes": 46440,
+      "geometryBytes": 133134,
+      "primitives": 2,
+      "releaseParent": "Tube1",
+      "releasePointLocal": [
+        -0.11220839619636536,
+        0.3171153664588928,
+        0.0349905751645565
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.282117,
+        0.95938,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_antibeast_lv1.webp",
+      "name": "南亚特攻营",
+      "bbox": [
+        0.78,
+        0.37045,
+        0.29887
+      ],
+      "muzzles": [
+        "Muzzle0",
+        "Muzzle1",
+        "Muzzle2"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_antibeast_lv1.glb",
+        "sha256": "fa0e73a838e7ab108721517efc5be57c903ebe889473b553dc41e3a868eb5f38",
+        "bytes": 75900,
+        "tris": 628,
+        "bbox": [
+          0.78,
+          0.37045,
+          0.29887
+        ],
+        "geometryBytes": 70632,
+        "releasePointLocal": [
+          -0.11220839619636536,
+          0.3171153664588928,
+          0.0349905751645565
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "T-05",
+      "assetId": "chagatai_antibeast",
+      "level": 2,
+      "phase": null,
+      "source": "towers/chagatai_antibeast_lv2.glb",
+      "sourceSha256": "f9bdf63735c94c8e330828e76dc0af74bd1072c847b163e18e5ca8b6b7e1d0f8",
+      "file": "models/fidelity/chagatai_antibeast_lv2.glb",
+      "sha256": "dc89d706c13d15b38560a276ffb967d98819b495a4b0637b2601db77c1f0f476",
+      "bytes": 155444,
+      "tris": 1391,
+      "oldTris": 748,
+      "cap": 1650,
+      "cardTarget": 800,
+      "fxNode": null,
+      "skeleton": [
+        "Cart",
+        "Axle",
+        "WheelR",
+        "WheelL",
+        "ShaftR",
+        "ShaftL",
+        "Ox",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "OxHead",
+        "Bell",
+        "Yoke",
+        "Flag",
+        "Launcher",
+        "Tube0",
+        "Rocket0",
+        "Tube1",
+        "Rocket1",
+        "Tube2",
+        "Rocket2",
+        "Tube3",
+        "Rocket3"
+      ],
+      "animations": [],
+      "sourceBytes": 50904,
+      "parts": [
+        "chagatai_antibeast_lv2"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3"
+      ],
+      "sourceGeometryBytes": 49608,
+      "geometryBytes": 149814,
+      "primitives": 2,
+      "releaseParent": "Tube2",
+      "releasePointLocal": [
+        -0.07464858889579773,
+        0.31825366616249084,
+        0.0349905751645565
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.354613,
+        0.935013,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_antibeast_lv2.webp",
+      "name": "南亚特攻营",
+      "bbox": [
+        0.78,
+        0.37804,
+        0.29887
+      ],
+      "muzzles": [
+        "Muzzle0",
+        "Muzzle1",
+        "Muzzle2",
+        "Muzzle3"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_antibeast_lv2.glb",
+        "sha256": "2f63de80dd90d739613b07af2e6f74bd24c28ff7b4018f7e15955c1bb3325a37",
+        "bytes": 84844,
+        "tris": 699,
+        "bbox": [
+          0.78,
+          0.37804,
+          0.29887
+        ],
+        "geometryBytes": 79206,
+        "releasePointLocal": [
+          -0.07464858889579773,
+          0.31825366616249084,
+          0.0349905751645565
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "T-05",
+      "assetId": "chagatai_antibeast",
+      "level": 3,
+      "phase": null,
+      "source": "towers/chagatai_antibeast_lv3.glb",
+      "sourceSha256": "4e7a413840012dc7d074c5550e3ea9ed9978f633d8b17268ed6087fa8af2bba3",
+      "file": "models/fidelity/chagatai_antibeast_lv3.glb",
+      "sha256": "f193051fdca13cb6be4a4b600884bea18586b27f5db6a1b9f3979949e9ac370d",
+      "bytes": 169080,
+      "tris": 1516,
+      "oldTris": 796,
+      "cap": 1650,
+      "cardTarget": 800,
+      "fxNode": null,
+      "skeleton": [
+        "Cart",
+        "Axle",
+        "WheelR",
+        "WheelL",
+        "ShaftR",
+        "ShaftL",
+        "Ox",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "OxHead",
+        "Bell",
+        "Yoke",
+        "Flag",
+        "Launcher",
+        "Tube0",
+        "Rocket0",
+        "Tube1",
+        "Rocket1",
+        "Tube2",
+        "Rocket2",
+        "Tube3",
+        "Rocket3",
+        "Tube4",
+        "Rocket4"
+      ],
+      "animations": [],
+      "sourceBytes": 54072,
+      "parts": [
+        "chagatai_antibeast_lv3"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3",
+        "Rocket4"
+      ],
+      "sourceGeometryBytes": 52776,
+      "geometryBytes": 163120,
+      "primitives": 2,
+      "releaseParent": "Tube2",
+      "releasePointLocal": [
+        -0.10379759967327118,
+        0.32543277740478516,
+        0.03464006260037422
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.282117,
+        0.95938,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_antibeast_lv3.webp",
+      "name": "南亚特攻营",
+      "bbox": [
+        0.78,
+        0.38051,
+        0.29587
+      ],
+      "muzzles": [
+        "Muzzle0",
+        "Muzzle1",
+        "Muzzle2",
+        "Muzzle3",
+        "Muzzle4"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_antibeast_lv3.glb",
+        "sha256": "365acc4129113486af2c889d7cc09ae1c754beca78d4d770958afdc7278667ac",
+        "bytes": 91672,
+        "tris": 755,
+        "bbox": [
+          0.78,
+          0.38049,
+          0.29587
+        ],
+        "geometryBytes": 85702,
+        "releasePointLocal": [
+          -0.10379759967327118,
+          0.32543277740478516,
+          0.03464006260037422
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-09",
+      "assetId": "chagatai_fireox",
+      "level": 4,
+      "phase": null,
+      "source": "towers/chagatai_fireox_lv4.glb",
+      "sourceSha256": "ad4955bd7f64026a88be89be0d5f84344cf5be8fb9210d9178568804393c735d",
+      "file": "models/fidelity/chagatai_fireox_lv4.glb",
+      "sha256": "fbbae54e1928ba3da5ab5a48073e6c37cc7664aef60ffa4d10debdcca0bb70cb",
+      "bytes": 178948,
+      "tris": 1609,
+      "oldTris": 1060,
+      "cap": 1850,
+      "cardTarget": 1200,
+      "fxNode": null,
+      "skeleton": [
+        "Cart",
+        "Axle",
+        "WheelR",
+        "WheelL",
+        "ShaftR",
+        "ShaftL",
+        "Ox",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "OxHead",
+        "Bell",
+        "Yoke",
+        "Launcher",
+        "Tube0",
+        "Rocket0",
+        "Tube1",
+        "Rocket1",
+        "Tube2",
+        "Rocket2",
+        "Tube3",
+        "Rocket3",
+        "Tube4",
+        "Rocket4",
+        "Tube5",
+        "Rocket5"
+      ],
+      "animations": [],
+      "sourceBytes": 72352,
+      "parts": [
+        "chagatai_fireox_lv4"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3",
+        "Rocket4",
+        "Rocket5"
+      ],
+      "sourceGeometryBytes": 70104,
+      "geometryBytes": 172738,
+      "primitives": 2,
+      "releaseParent": "Tube1",
+      "releasePointLocal": [
+        -0.19429656863212585,
+        0.41337910294532776,
+        0.045003410428762436
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.282117,
+        0.95938,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_fireox_lv4.webp",
+      "name": "火牛火箭阵",
+      "bbox": [
+        0.9,
+        0.56405,
+        0.38439
+      ],
+      "muzzles": [
+        "Muzzle0",
+        "Muzzle1",
+        "Muzzle2",
+        "Muzzle3",
+        "Muzzle4",
+        "Muzzle5"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_fireox_lv4.glb",
+        "sha256": "22eef8b5f5c824f1599ea7e502bc5b4aa1b871817eb6dfb1645b9fbc811b0b60",
+        "bytes": 98784,
+        "tris": 817,
+        "bbox": [
+          0.9,
+          0.56405,
+          0.38439
+        ],
+        "geometryBytes": 92586,
+        "releasePointLocal": [
+          -0.19429656863212585,
+          0.41337910294532776,
+          0.045003410428762436
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-09",
+      "assetId": "chagatai_fireox",
+      "level": 5,
+      "phase": null,
+      "source": "towers/chagatai_fireox_lv5.glb",
+      "sourceSha256": "b85efb616426fb6f96bedc16fe6c514b5f7deae7dafe13c10ed800555e8865d7",
+      "file": "models/fidelity/chagatai_fireox_lv5.glb",
+      "sha256": "9fba14134f49e4e97f9b616fc45939da66f0703a403b24662fde7b84cd8a1f41",
+      "bytes": 188496,
+      "tris": 1695,
+      "oldTris": 1140,
+      "cap": 1850,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Cart",
+        "Axle",
+        "WheelR",
+        "WheelL",
+        "ShaftR",
+        "ShaftL",
+        "Ox",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "OxHead",
+        "Bell",
+        "Yoke",
+        "Launcher",
+        "Tube0",
+        "Rocket0",
+        "Tube1",
+        "Rocket1",
+        "Tube2",
+        "Rocket2",
+        "Tube3",
+        "Rocket3",
+        "Tube4",
+        "Rocket4",
+        "Tube5",
+        "Rocket5",
+        "Tube6",
+        "Rocket6"
+      ],
+      "animations": [],
+      "sourceBytes": 77632,
+      "parts": [
+        "chagatai_fireox_lv5"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3",
+        "Rocket4",
+        "Rocket5",
+        "Rocket6"
+      ],
+      "sourceGeometryBytes": 75384,
+      "geometryBytes": 182014,
+      "primitives": 2,
+      "releaseParent": "Tube2",
+      "releasePointLocal": [
+        -0.14353184401988983,
+        0.4200814962387085,
+        0.045003410428762436
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.354613,
+        0.935013,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_fireox_lv5.webp",
+      "name": "火牛火箭阵",
+      "bbox": [
+        0.9,
+        0.57746,
+        0.38439
+      ],
+      "muzzles": [
+        "Muzzle0",
+        "Muzzle1",
+        "Muzzle2",
+        "Muzzle3",
+        "Muzzle4",
+        "Muzzle5",
+        "Muzzle6"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_fireox_lv5.glb",
+        "sha256": "aa56a27d265cfd0ed2bf84fcb23c027d27b7ceb0e9002fba287243bee6c08b13",
+        "bytes": 102600,
+        "tris": 847,
+        "bbox": [
+          0.9,
+          0.57746,
+          0.38439
+        ],
+        "geometryBytes": 96118,
+        "releasePointLocal": [
+          -0.14353184401988983,
+          0.4200814962387085,
+          0.045003410428762436
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-09",
+      "assetId": "chagatai_fireox",
+      "level": 6,
+      "phase": null,
+      "source": "towers/chagatai_fireox_lv6.glb",
+      "sourceSha256": "7e53742595e0a3ee417444e24cdc6d674b9196e803e90d76c898e909e8c65614",
+      "file": "models/fidelity/chagatai_fireox_lv6.glb",
+      "sha256": "1106804cb2813379dfca94b19e29ad582a13d20cbaf5fc53c50467023209f440",
+      "bytes": 203068,
+      "tris": 1827,
+      "oldTris": 1220,
+      "cap": 1850,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Cart",
+        "Axle",
+        "WheelR",
+        "WheelL",
+        "ShaftR",
+        "ShaftL",
+        "Ox",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "OxHead",
+        "Bell",
+        "Yoke",
+        "Launcher",
+        "Tube0",
+        "Rocket0",
+        "Tube1",
+        "Rocket1",
+        "Tube2",
+        "Rocket2",
+        "Tube3",
+        "Rocket3",
+        "Tube4",
+        "Rocket4",
+        "Tube5",
+        "Rocket5",
+        "Tube6",
+        "Rocket6",
+        "Tube7",
+        "Rocket7"
+      ],
+      "animations": [],
+      "sourceBytes": 82916,
+      "parts": [
+        "chagatai_fireox_lv6"
+      ],
+      "rocketNames": [
+        "Rocket0",
+        "Rocket1",
+        "Rocket2",
+        "Rocket3",
+        "Rocket4",
+        "Rocket5",
+        "Rocket6",
+        "Rocket7"
+      ],
+      "sourceGeometryBytes": 80664,
+      "geometryBytes": 196246,
+      "primitives": 2,
+      "releaseParent": "Tube2",
+      "releasePointLocal": [
+        -0.18665973842144012,
+        0.43934929370880127,
+        0.045003410428762436
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0.282117,
+        0.95938,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/chagatai_fireox_lv6.webp",
+      "name": "火牛火箭阵",
+      "bbox": [
+        0.9,
+        0.59088,
+        0.38439
+      ],
+      "muzzles": [
+        "Muzzle0",
+        "Muzzle1",
+        "Muzzle2",
+        "Muzzle3",
+        "Muzzle4",
+        "Muzzle5",
+        "Muzzle6",
+        "Muzzle7"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/chagatai_fireox_lv6.glb",
+        "sha256": "a1461ff8f5ae82384a6626a60cc02b14d3a4948042858b735d6108d28f1f8678",
+        "bytes": 109880,
+        "tris": 907,
+        "bbox": [
+          0.9,
+          0.59088,
+          0.38439
+        ],
+        "geometryBytes": 103054,
+        "releasePointLocal": [
+          -0.18665973842144012,
+          0.43934929370880127,
+          0.045003410428762436
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "E-14",
+      "assetId": "enemy_syrian_cleric",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_syrian_cleric.glb",
+      "sourceSha256": "8444fa6ae0e02072f62cdf17b97c0ebb908511a3c399fba83c3147ba99d52b23",
+      "file": "models/fidelity/enemy_syrian_cleric.glb",
+      "sha256": "03ba70c6f0eb1bd0cf6d64891fd9e07a1084b7beac0c45db0c2f384e8db75b7f",
+      "bytes": 80176,
+      "tris": 716,
+      "oldTris": 678,
+      "cap": 1050,
+      "cardTarget": 500,
+      "fxNode": null,
+      "skeleton": [
+        "Body",
+        "Head",
+        "Halo",
+        "BlessArm",
+        "GripArm",
+        "Staff",
+        "Finial"
+      ],
+      "animations": [],
+      "sourceBytes": 48540,
+      "parts": [
+        "enemy_syrian_cleric"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 47268,
+      "geometryBytes": 76400,
+      "primitives": 2,
+      "releaseParent": "Finial",
+      "releasePointLocal": [
+        0.07788768783211708,
+        0.3872174918651581,
+        0.11891617625951767
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        0,
+        1,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_syrian_cleric_concept.webp",
+      "name": "阿拔斯祭司",
+      "bbox": [
+        0.24518,
+        0.5,
+        0.29025
+      ],
+      "muzzles": [],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_syrian_cleric.glb",
+        "sha256": "1c42dbd8e0425353e568dfa9dddb28ae7e981e36794f28456d7bcf587d755f7c",
+        "bytes": 57128,
+        "tris": 484,
+        "bbox": [
+          0.24288,
+          0.5,
+          0.30163
+        ],
+        "geometryBytes": 53376,
+        "releasePointLocal": [
+          0.07996553275734186,
+          0.38671788573265076,
+          0.12017259001731873
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "E-05",
+      "assetId": "enemy_khwarazm_heavy",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_khwarazm_heavy.glb",
+      "sourceSha256": "cf0ef59dbc397f6883397da26376f656be301cc5d2164acd0c7b271d9e7f1a33",
+      "file": "models/fidelity/enemy_khwarazm_heavy.glb",
+      "sha256": "74d7d731b4e7374a2bd7999f9779a5bfba982669f2898ad8691458c568a57de8",
+      "bytes": 131788,
+      "tris": 1197,
+      "oldTris": 794,
+      "cap": 1560,
+      "cardTarget": 900,
+      "fxNode": null,
+      "skeleton": [
+        "Mount",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "Bridle",
+        "Rider",
+        "ReinArm",
+        "Helm",
+        "SwordArm",
+        "Shield",
+        "Blade"
+      ],
+      "animations": [],
+      "sourceBytes": 54948,
+      "parts": [
+        "enemy_khwarazm_heavy"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 53660,
+      "geometryBytes": 127602,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_khwarazm_heavy_concept.webp",
+      "name": "花剌子模重骑",
+      "bbox": [
+        0.42,
+        0.40639,
+        0.19274
+      ],
+      "muzzles": [],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_khwarazm_heavy.glb",
+        "sha256": "64c8590fdc7306254721514b648ebd14223c903bc3bc1a79d946593a5e2abe58",
+        "bytes": 82344,
+        "tris": 716,
+        "bbox": [
+          0.42,
+          0.40435,
+          0.18914
+        ],
+        "geometryBytes": 78176,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "E-10",
+      "assetId": "enemy_rum_ghazi",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_rum_ghazi.glb",
+      "sourceSha256": "8a1709c0be1bd3e6034a0de9173e0f3bf3c62e43da5a13ac63592650d1fa68b8",
+      "file": "models/fidelity/enemy_rum_ghazi.glb",
+      "sha256": "527742535101bf63466ea274aa1786b6a583226d6b0b3049c18e3688a2d77774",
+      "bytes": 122888,
+      "tris": 1119,
+      "oldTris": 748,
+      "cap": 1460,
+      "cardTarget": 700,
+      "fxNode": null,
+      "skeleton": [
+        "Mount",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "Bridle",
+        "Rider",
+        "ReinArm",
+        "Helm",
+        "SwordArm",
+        "Blade",
+        "Pennant"
+      ],
+      "animations": [],
+      "sourceBytes": 52488,
+      "parts": [
+        "enemy_rum_ghazi"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 51208,
+      "geometryBytes": 118710,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_rum_ghazi_concept.webp",
+      "name": "塞尔柱轻骑",
+      "bbox": [
+        0.42,
+        0.37652,
+        0.17576
+      ],
+      "muzzles": [],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_rum_ghazi.glb",
+        "sha256": "c8196663a3b7b44efa122286b4e1cf255ea519590da9b7021a84b01b3d52c7f1",
+        "bytes": 78172,
+        "tris": 680,
+        "bbox": [
+          0.42,
+          0.37463,
+          0.17233
+        ],
+        "geometryBytes": 74008,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "B-04",
+      "assetId": "boss_bela",
+      "level": 1,
+      "phase": 1,
+      "source": "bosses/boss_bela_p1.glb",
+      "sourceSha256": "1eb1cb664667b74c969dbab333ab6539a6b2c71f8e7fa8295f7b5f3505bbd56d",
+      "file": "models/fidelity/boss_bela_p1.glb",
+      "sha256": "30e9f7f8f18d6a62668c347512f479786c3b37bcac059a36cab6719baaa428ca",
+      "bytes": 137548,
+      "tris": 1260,
+      "oldTris": 1048,
+      "cap": 1780,
+      "cardTarget": 1400,
+      "fxNode": null,
+      "skeleton": [
+        "Root",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1",
+        "Body",
+        "Cloak",
+        "Head",
+        "Arm1",
+        "Hand1",
+        "Horn",
+        "Arm-1",
+        "Hand-1",
+        "Weapon"
+      ],
+      "animations": [],
+      "sourceBytes": 74320,
+      "parts": [
+        "boss_bela_p1"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 72080,
+      "geometryBytes": 133204,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Gilt",
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_bela_piece_p1.webp",
+      "name": "霜冠君主·贝拉四世",
+      "bbox": [
+        0.96,
+        0.73882,
+        0.51198
+      ],
+      "sockets": [],
+      "lod1": {
+        "file": "models/fidelity/lod1/boss_bela_p1.glb",
+        "sha256": "a953e194fb453bb98aaae047198091a54cb0713f729868676c75e67ab6d2d02f",
+        "bytes": 84556,
+        "tris": 734,
+        "bbox": [
+          0.96,
+          0.73882,
+          0.51198
+        ],
+        "geometryBytes": 80232,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "B-04",
+      "assetId": "boss_bela",
+      "level": 2,
+      "phase": 2,
+      "source": "bosses/boss_bela_p2.glb",
+      "sourceSha256": "b2a39f6860254a681f8e9f93f4c82c914be51c7b268cf950199c12d67a471e88",
+      "file": "models/fidelity/boss_bela_p2.glb",
+      "sha256": "da71ea83275c2e0c5c2a6ed245be6765d02433fd1d4227fb743ed1084887c814",
+      "bytes": 173912,
+      "tris": 1612,
+      "oldTris": 1240,
+      "cap": 1780,
+      "cardTarget": 1400,
+      "fxNode": null,
+      "skeleton": [
+        "Root",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1",
+        "Body",
+        "Cloak",
+        "Head",
+        "Arm1",
+        "Hand1",
+        "Horn",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "IceWall"
+      ],
+      "animations": [],
+      "sourceBytes": 86996,
+      "parts": [
+        "boss_bela_p2"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 84752,
+      "geometryBytes": 169492,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Gilt",
+        "Dye"
+      ],
+      "vertexColor": true,
+      "reference": "bosses/boss_bela_piece_p2.webp",
+      "name": "霜冠君主·贝拉四世",
+      "bbox": [
+        0.96,
+        0.72923,
+        0.8319
+      ],
+      "sockets": [],
+      "lod1": {
+        "file": "models/fidelity/lod1/boss_bela_p2.glb",
+        "sha256": "bfa5d6c506fa32627ebbfd592899e55b2637a21689cca02e7768fe9ae6fe6a87",
+        "bytes": 108488,
+        "tris": 954,
+        "bbox": [
+          0.96,
+          0.72923,
+          0.8319
+        ],
+        "geometryBytes": 104080,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "H-10",
+      "assetId": "hero_jelme",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_jelme_piece.glb",
+      "sourceSha256": "e263c4ccb9660236f46480a18ee5cc96e94b930fd130c8e3ed97cba57e3504ba",
+      "file": "models/fidelity/hero_jelme_piece.glb",
+      "sha256": "10b3c4d7cb1f3ca9e78bc01ee0c16e4a3b9a90f3d35e7b813e403deed4e892fd",
+      "bytes": 120712,
+      "tris": 1084,
+      "oldTris": 742,
+      "cap": 1270,
+      "cardTarget": 700,
+      "fxNode": null,
+      "skeleton": [
+        "Root",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1",
+        "Body",
+        "Cloak",
+        "Head",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "StringHigh",
+        "StringLow",
+        "Arrow",
+        "Arm1",
+        "Hand1"
+      ],
+      "animations": [],
+      "sourceBytes": 86620,
+      "parts": [
+        "hero_jelme_piece"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 81828,
+      "geometryBytes": 115376,
+      "primitives": 2,
+      "releaseParent": "Weapon",
+      "releasePointLocal": [
+        0.0982339009642601,
+        0.2310262769460678,
+        0.06459997594356537
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_jelme_piece.webp",
+      "name": "者勒蔑",
+      "bbox": [
+        0.4,
+        0.33335,
+        0.21982
+      ],
+      "sockets": [
+        "TipHigh",
+        "TipLow",
+        "DrawGrip",
+        "Nock",
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/hero_jelme_piece.glb",
+        "sha256": "ee32ebd652ca43b61f40f5ec8d668812d52c59598ea96d87e6d14625b868ed13",
+        "bytes": 79116,
+        "tris": 661,
+        "bbox": [
+          0.4,
+          0.33382,
+          0.22205
+        ],
+        "geometryBytes": 73786,
+        "releasePointLocal": [
+          0.0982339009642601,
+          0.2310262769460678,
+          0.06348768807947636
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "H-13",
+      "assetId": "hero_rum_sultan",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_rum_sultan_piece.glb",
+      "sourceSha256": "0dcc8a2328f87cb0a2b5c331f9141a110ef425adda5f8057cf30c1744ef1e715",
+      "file": "models/fidelity/hero_rum_sultan_piece.glb",
+      "sha256": "2c2846c712d8ab6035b6d1c7342ef15e0f39589b0827d14fade168b76c51be9f",
+      "bytes": 142684,
+      "tris": 1312,
+      "oldTris": 786,
+      "cap": 1530,
+      "cardTarget": 720,
+      "fxNode": null,
+      "skeleton": [
+        "Root",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1",
+        "Body",
+        "Cloak",
+        "Head",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "Arm1",
+        "Hand1",
+        "Shield"
+      ],
+      "animations": [],
+      "sourceBytes": 89020,
+      "parts": [
+        "hero_rum_sultan_piece"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 84276,
+      "geometryBytes": 138092,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_rum_sultan_piece.webp",
+      "name": "凯霍斯鲁二世",
+      "bbox": [
+        0.4,
+        0.48013,
+        0.31356
+      ],
+      "sockets": [
+        "Lips",
+        "Mouthpiece"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/hero_rum_sultan_piece.glb",
+        "sha256": "a43c01acbcecd51afb6e4250dcf93a254223c265249bf5a22f9a35ea0c2140ba",
+        "bytes": 82384,
+        "tris": 720,
+        "bbox": [
+          0.4,
+          0.47672,
+          0.31282
+        ],
+        "geometryBytes": 77808,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "H-09",
+      "assetId": "hero_jebe",
+      "level": 1,
+      "phase": null,
+      "source": "heroes/hero_jebe_piece.glb",
+      "sourceSha256": "9fb5347602ec0a1b969596153537b93d5455ab362ce68ee6fe0677f6d753344e",
+      "file": "models/fidelity/hero_jebe_piece.glb",
+      "sha256": "ccc8d921890f91f9138dd2e42a792371b1b96daea05c6c8deb3b033721c9f156",
+      "bytes": 144240,
+      "tris": 1303,
+      "oldTris": 764,
+      "cap": 1460,
+      "cardTarget": 760,
+      "fxNode": null,
+      "skeleton": [
+        "Root",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1",
+        "Body",
+        "Case-1",
+        "Case1",
+        "Cloak",
+        "Head",
+        "Falcon",
+        "Arm-1",
+        "Hand-1",
+        "Weapon",
+        "StringHigh",
+        "StringLow",
+        "Arrow",
+        "Arm1",
+        "Hand1"
+      ],
+      "animations": [],
+      "sourceBytes": 90152,
+      "parts": [
+        "hero_jebe_piece"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 85288,
+      "geometryBytes": 138566,
+      "primitives": 2,
+      "releaseParent": "Weapon",
+      "releasePointLocal": [
+        0.110894575715065,
+        0.20228442549705505,
+        0.053537607192993164
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "heroes/hero_jebe_piece.webp",
+      "name": "哲别",
+      "bbox": [
+        0.4,
+        0.30641,
+        0.18642
+      ],
+      "sockets": [
+        "TipHigh",
+        "TipLow",
+        "DrawGrip",
+        "Nock",
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/hero_jebe_piece.glb",
+        "sha256": "9cb7d075544ac2ae636843da1b07bcdd07e98c907e53f1c8a1c18e007cf29255",
+        "bytes": 85904,
+        "tris": 717,
+        "bbox": [
+          0.4,
+          0.30694,
+          0.18873
+        ],
+        "geometryBytes": 80242,
+        "releasePointLocal": [
+          0.110894575715065,
+          0.20228442549705505,
+          0.0527438223361969
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "E-20",
+      "assetId": "enemy_teutonic_warden",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_teutonic_warden.glb",
+      "sourceSha256": "73f4ef9fd7aef138ee8627d6e5fbe4b5cb62c81e6365247b4b8de3081448520c",
+      "file": "models/fidelity/enemy_teutonic_warden.glb",
+      "sha256": "1a99367b7c41defd0213c33d0f8aba7d5a90133f262b1d041951a280a65d220a",
+      "bytes": 163300,
+      "tris": 1488,
+      "oldTris": 958,
+      "cap": 1810,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Mount",
+        "HindR",
+        "ForeR",
+        "HindL",
+        "ForeL",
+        "Bridle",
+        "Rider",
+        "ReinArm",
+        "Helm",
+        "Mantle",
+        "GuardArm",
+        "Gauntlet",
+        "Enarme",
+        "Shield"
+      ],
+      "animations": [],
+      "sourceBytes": 66112,
+      "parts": [
+        "enemy_teutonic_warden"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 64820,
+      "geometryBytes": 158752,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_teutonic_warden_concept.webp",
+      "name": "条顿骑士",
+      "bbox": [
+        0.68,
+        0.72975,
+        0.41775
+      ],
+      "sockets": [
+        "Palm",
+        "GripCenter"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_teutonic_warden.glb",
+        "sha256": "4d252f82ac17b9d6b05e72a61a04a822c2f762c2239e828ebd208fc5fb4c5520",
+        "bytes": 99644,
+        "tris": 878,
+        "bbox": [
+          0.68,
+          0.72627,
+          0.41775
+        ],
+        "geometryBytes": 95188,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "E-23",
+      "assetId": "enemy_viet_ambusher",
+      "level": 1,
+      "phase": null,
+      "source": "enemies/enemy_viet_ambusher.glb",
+      "sourceSha256": "3f9264bca3e05316ce9f160e50f8933b37dab04e91fd5af45780d81bfd61b3cd",
+      "file": "models/fidelity/enemy_viet_ambusher.glb",
+      "sha256": "8024b4d6f54479a7c55e1f3da18c30ba6755a53b2df7446978207ae2bfd2a484",
+      "bytes": 116936,
+      "tris": 1049,
+      "oldTris": 752,
+      "cap": 1120,
+      "cardTarget": 600,
+      "fxNode": null,
+      "skeleton": [
+        "Root",
+        "Leg-1",
+        "Boot-1",
+        "Leg1",
+        "Boot1",
+        "Body",
+        "BackStrap",
+        "Wicker",
+        "Head",
+        "Hat",
+        "KnifeArm",
+        "KnifeHand",
+        "Blade",
+        "BraceArm",
+        "BracePalm"
+      ],
+      "animations": [],
+      "sourceBytes": 50724,
+      "parts": [
+        "enemy_viet_ambusher"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 49440,
+      "geometryBytes": 112346,
+      "primitives": 2,
+      "releaseParent": null,
+      "releasePointLocal": null,
+      "releasePointNode": null,
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "enemies/enemy_viet_ambusher_concept.webp",
+      "name": "雨林藤甲伏击者",
+      "bbox": [
+        0.42,
+        0.22445,
+        0.22825
+      ],
+      "sockets": [
+        "Palm",
+        "KnifeGrip"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/enemy_viet_ambusher.glb",
+        "sha256": "6cffebc2d0d56a7e1bd504cd4536ec5db3d5e65889679b9f33d892a18cb1e970",
+        "bytes": 69172,
+        "tris": 579,
+        "bbox": [
+          0.42,
+          0.22237,
+          0.23085
+        ],
+        "geometryBytes": 64598,
+        "releasePointLocal": null,
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-03",
+      "assetId": "trebuchet_counterweight",
+      "level": 4,
+      "phase": null,
+      "source": "towers/trebuchet_counterweight_lv4.glb",
+      "sourceSha256": "4c830d3740c2919e5e52f7198dcfa1c352d6e2bac0ec264d48dcf22bccc2d029",
+      "file": "models/fidelity/trebuchet_counterweight_lv4.glb",
+      "sha256": "d6d21b1d3ec3b6e99482fabe364c4bbf44d7944a36946a6bf32f3073654e28f1",
+      "bytes": 189660,
+      "tris": 1822,
+      "oldTris": 888,
+      "cap": 2100,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Frame",
+        "RearR",
+        "RearL",
+        "ForeR",
+        "ForeL",
+        "Winch",
+        "Boom",
+        "BallastR",
+        "BallastL",
+        "Sling",
+        "Stone",
+        "CrewR",
+        "CrewL"
+      ],
+      "animations": [],
+      "sourceBytes": 62572,
+      "parts": [
+        "trebuchet_counterweight_lv4"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 60304,
+      "geometryBytes": 185340,
+      "primitives": 2,
+      "releaseParent": "Sling",
+      "releasePointLocal": [
+        0.3938448801636696,
+        0.5019814653576535,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/trebuchet_counterweight_lv4.webp",
+      "name": "回回炮",
+      "bbox": [
+        0.9,
+        0.68209,
+        0.70004
+      ],
+      "sockets": [
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/trebuchet_counterweight_lv4.glb",
+        "sha256": "1ada9fedc066be49e2f05968e9a458a821a9c322277c1f16716a735296af9a98",
+        "bytes": 119656,
+        "tris": 1058,
+        "bbox": [
+          0.9,
+          0.6774,
+          0.70004
+        ],
+        "geometryBytes": 115340,
+        "releasePointLocal": [
+          0.3938448801636696,
+          0.5019814653576535,
+          0
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-03",
+      "assetId": "trebuchet_counterweight",
+      "level": 5,
+      "phase": null,
+      "source": "towers/trebuchet_counterweight_lv5.glb",
+      "sourceSha256": "5014fa6e815211e7302e291cb7f9dc29ff518542509463240716462ccf9f1b99",
+      "file": "models/fidelity/trebuchet_counterweight_lv5.glb",
+      "sha256": "aee0c49e3e228768794245709fec5481ad29cd7a0e266f32507b47f0eed203ca",
+      "bytes": 201892,
+      "tris": 1936,
+      "oldTris": 954,
+      "cap": 2100,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Frame",
+        "RearR",
+        "RearL",
+        "ForeR",
+        "ForeL",
+        "Winch",
+        "Boom",
+        "BallastR",
+        "BallastL",
+        "Sling",
+        "Stone",
+        "CrewR",
+        "CrewL"
+      ],
+      "animations": [],
+      "sourceBytes": 66932,
+      "parts": [
+        "trebuchet_counterweight_lv5"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 64668,
+      "geometryBytes": 197568,
+      "primitives": 2,
+      "releaseParent": "Sling",
+      "releasePointLocal": [
+        0.3938448801636696,
+        0.5019814653576535,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/trebuchet_counterweight_lv5.webp",
+      "name": "回回炮",
+      "bbox": [
+        0.9,
+        0.68209,
+        0.70004
+      ],
+      "sockets": [
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/trebuchet_counterweight_lv5.glb",
+        "sha256": "883e8db836d1f02511fcb60b5f5dc077ecd5eda5cb31a175577e53eea0cbb363",
+        "bytes": 133132,
+        "tris": 1172,
+        "bbox": [
+          0.9,
+          0.6774,
+          0.70004
+        ],
+        "geometryBytes": 128816,
+        "releasePointLocal": [
+          0.3938448801636696,
+          0.5019814653576535,
+          0
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "F-03",
+      "assetId": "trebuchet_counterweight",
+      "level": 6,
+      "phase": null,
+      "source": "towers/trebuchet_counterweight_lv6.glb",
+      "sourceSha256": "9a22519e213ede4c891d21a23dcb96d11b6b1ac2acab9f7e83cb984e57cbac1a",
+      "file": "models/fidelity/trebuchet_counterweight_lv6.glb",
+      "sha256": "67441628e856cce1741ee7c31764b95082875bc4273674295ca3df168d128102",
+      "bytes": 213848,
+      "tris": 2056,
+      "oldTris": 1050,
+      "cap": 2100,
+      "cardTarget": 1500,
+      "fxNode": null,
+      "skeleton": [
+        "Frame",
+        "RearR",
+        "RearL",
+        "ForeR",
+        "ForeL",
+        "Winch",
+        "Boom",
+        "BallastR",
+        "BallastL",
+        "Sling",
+        "Stone",
+        "CrewR",
+        "CrewL"
+      ],
+      "animations": [],
+      "sourceBytes": 73336,
+      "parts": [
+        "trebuchet_counterweight_lv6"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 71068,
+      "geometryBytes": 209520,
+      "primitives": 2,
+      "releaseParent": "Sling",
+      "releasePointLocal": [
+        0.3938448801636696,
+        0.5019814653576535,
+        0
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/trebuchet_counterweight_lv6.webp",
+      "name": "回回炮",
+      "bbox": [
+        0.9,
+        0.68209,
+        0.70004
+      ],
+      "sockets": [
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/trebuchet_counterweight_lv6.glb",
+        "sha256": "129478df8692c774be0463ea47b107f7bf9b6f19ca711ed1db57bdba1c1540df",
+        "bytes": 140380,
+        "tris": 1236,
+        "bbox": [
+          0.9,
+          0.6774,
+          0.70004
+        ],
+        "geometryBytes": 136064,
+        "releasePointLocal": [
+          0.3938448801636696,
+          0.5019814653576535,
+          0
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "T-06",
+      "assetId": "ilkhan_alchemy",
+      "level": 1,
+      "phase": null,
+      "source": "towers/ilkhan_alchemy_lv1.glb",
+      "sourceSha256": "74598ea0d3a24395d1084a6f94c4d4d8bbd760633bf0a9b805794d99e6a93e21",
+      "file": "models/fidelity/ilkhan_alchemy_lv1.glb",
+      "sha256": "2db455ef1c7f806456e9e96b2283d31b777e9855b8e4945c4253c3d9668bb9d5",
+      "bytes": 118916,
+      "tris": 1093,
+      "oldTris": 620,
+      "cap": 1500,
+      "cardTarget": 800,
+      "fxNode": null,
+      "skeleton": [
+        "Hearth",
+        "Kettle",
+        "Vapour",
+        "Serpent",
+        "Rack",
+        "Flask",
+        "Awning"
+      ],
+      "animations": [],
+      "sourceBytes": 43220,
+      "parts": [
+        "ilkhan_alchemy_lv1"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 40904,
+      "geometryBytes": 115270,
+      "primitives": 2,
+      "releaseParent": "Vapour",
+      "releasePointLocal": [
+        0.03496907837688923,
+        0.3408217430114746,
+        0.048369924537837505
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ilkhan_alchemy_lv1.webp",
+      "name": "炼金工坊",
+      "bbox": [
+        0.78,
+        0.6124,
+        0.39561
+      ],
+      "sockets": [
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ilkhan_alchemy_lv1.glb",
+        "sha256": "db91db9536e854817e337cb4c56e3377abd57d87b4f531ee9f383e54d168514f",
+        "bytes": 70276,
+        "tris": 607,
+        "bbox": [
+          0.78,
+          0.61971,
+          0.39649
+        ],
+        "geometryBytes": 66646,
+        "releasePointLocal": [
+          0.02619170770049095,
+          0.3445892632007599,
+          0.047155498526990414
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "T-06",
+      "assetId": "ilkhan_alchemy",
+      "level": 2,
+      "phase": null,
+      "source": "towers/ilkhan_alchemy_lv2.glb",
+      "sourceSha256": "2e01e44ae4e27a70d063931160ea18eff613fb1f823dc10847ba3cd25a2b0620",
+      "file": "models/fidelity/ilkhan_alchemy_lv2.glb",
+      "sha256": "1097cb023d6b664e017ccce746107ff6eda4428216b7345d781411d5b720a096",
+      "bytes": 136044,
+      "tris": 1252,
+      "oldTris": 684,
+      "cap": 1500,
+      "cardTarget": 800,
+      "fxNode": null,
+      "skeleton": [
+        "Hearth",
+        "Kettle",
+        "Vapour",
+        "Serpent",
+        "Rack",
+        "Flask",
+        "Awning"
+      ],
+      "animations": [],
+      "sourceBytes": 47392,
+      "parts": [
+        "ilkhan_alchemy_lv2"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 45064,
+      "geometryBytes": 132396,
+      "primitives": 2,
+      "releaseParent": "Vapour",
+      "releasePointLocal": [
+        0.03496907837688923,
+        0.3408217430114746,
+        0.04537369217723608
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ilkhan_alchemy_lv2.webp",
+      "name": "炼金工坊",
+      "bbox": [
+        0.78,
+        0.61387,
+        0.40161
+      ],
+      "sockets": [
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ilkhan_alchemy_lv2.glb",
+        "sha256": "c32d719dcb03cc085d4135b9ef5e8d3bd45c34f27a96254f783ce574f9287e12",
+        "bytes": 78744,
+        "tris": 683,
+        "bbox": [
+          0.78,
+          0.62124,
+          0.40255
+        ],
+        "geometryBytes": 75110,
+        "releasePointLocal": [
+          0.02619170770049095,
+          0.3445892632007599,
+          0.044126142747700214
+        ],
+        "primitives": 2
+      }
+    },
+    {
+      "cardId": "T-06",
+      "assetId": "ilkhan_alchemy",
+      "level": 3,
+      "phase": null,
+      "source": "towers/ilkhan_alchemy_lv3.glb",
+      "sourceSha256": "a159bf5ff5b814c7cacf90c164ac4c56424de3a79f142eb932e2e8b902dc86a3",
+      "file": "models/fidelity/ilkhan_alchemy_lv3.glb",
+      "sha256": "567a234951539cde71044253ac418697d4f411d58348a0f907eab2ac6986e455",
+      "bytes": 157552,
+      "tris": 1452,
+      "oldTris": 748,
+      "cap": 1500,
+      "cardTarget": 800,
+      "fxNode": null,
+      "skeleton": [
+        "Hearth",
+        "Kettle",
+        "Vapour",
+        "Serpent",
+        "Rack",
+        "Flask",
+        "Awning"
+      ],
+      "animations": [],
+      "sourceBytes": 51552,
+      "parts": [
+        "ilkhan_alchemy_lv3"
+      ],
+      "rocketNames": [],
+      "sourceGeometryBytes": 49224,
+      "geometryBytes": 153876,
+      "primitives": 2,
+      "releaseParent": "Vapour",
+      "releasePointLocal": [
+        0.035429252311587334,
+        0.3403799757361412,
+        0.042869522236287594
+      ],
+      "releasePointNode": "ReleasePoint",
+      "aimLocal": [
+        1,
+        0,
+        0
+      ],
+      "materials": [
+        "Dye",
+        "Gilt"
+      ],
+      "vertexColor": true,
+      "reference": "towers/ilkhan_alchemy_lv3.webp",
+      "name": "炼金工坊",
+      "bbox": [
+        0.78,
+        0.61455,
+        0.40816
+      ],
+      "sockets": [
+        "ReleasePoint"
+      ],
+      "lod1": {
+        "file": "models/fidelity/lod1/ilkhan_alchemy_lv3.glb",
+        "sha256": "58cc49f585332d62325e5c4764ce3630dee51caf79b8cb4538a0896f73a93cea",
+        "bytes": 89928,
+        "tris": 784,
+        "bbox": [
+          0.78,
+          0.62203,
+          0.4092
+        ],
+        "geometryBytes": 86272,
+        "releasePointLocal": [
+          0.026619870215654373,
+          0.3441837355494499,
+          0.0415879818610847
+        ],
+        "primitives": 2
+      }
+    }
+  ]
+}

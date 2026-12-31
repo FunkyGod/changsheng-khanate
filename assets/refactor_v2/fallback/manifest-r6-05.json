@@ -1,0 +1,67 @@
+[
+  {
+    "assetId": "enemy_hungarian_xbow",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_hungarian_xbow.png",
+    "map": "r6_enemy_hungarian_xbow.json",
+    "sha256": "3dc735aee7d252274159129fa323a435aaed8d36efb2172d3ef4fa30ab43d63b",
+    "bytes": 519328,
+    "count": 224,
+    "mapSha256": "2751c28ad54934cf6fee7d9a680c26bb87d50b397543d0cde08444243d87e65a",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_rus_druzhina",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_rus_druzhina.png",
+    "map": "r6_enemy_rus_druzhina.json",
+    "sha256": "5c1747595313313ab499a20e5255135698241e96b744e5ed4d7bec24acf1edd3",
+    "bytes": 457320,
+    "count": 224,
+    "mapSha256": "816000eeb80d0f4fe74de83772c84e0a5038f2017d7ed987dad628cef939f3fa",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_lithuanian_wolf",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_lithuanian_wolf.png",
+    "map": "r6_enemy_lithuanian_wolf.json",
+    "sha256": "9f010964179195d7b1758d923ee11615d024daee2a5e3b4426ff4ada885bf4d6",
+    "bytes": 512572,
+    "count": 224,
+    "mapSha256": "d38091ad96f1594db0fe53f48b354158b300d2e0ccb373449093e8347f4bc8f9",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_teutonic_warden",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_teutonic_warden.png",
+    "map": "r6_enemy_teutonic_warden.json",
+    "sha256": "9498efda7e35203fdfcaec5ddc3933f25beda2794fe544f780e58161a80f7b8c",
+    "bytes": 649023,
+    "count": 224,
+    "mapSha256": "f110957981b2ec303d4a6aa5728a260e22a5e14a8d13416e06999113fd5f0565",
+    "releaseTime": 0.4
+  },
+  {
+    "assetId": "enemy_kamikaze_samurai",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_enemy_kamikaze_samurai.png",
+    "map": "r6_enemy_kamikaze_samurai.json",
+    "sha256": "96430e6b410647b8f693dc1598558dfed78350bb9e7eb35d529fa09ef63e7220",
+    "bytes": 439250,
+    "count": 224,
+    "mapSha256": "f864941fc0a334cf5a02f9b7600bc18e3dd28ffa77b24dd6927c519ae5feda94",
+    "releaseTime": 0.4
+  }
+]

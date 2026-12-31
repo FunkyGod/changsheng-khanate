@@ -1,0 +1,187 @@
+{
+  "r9_before": {
+    "9": [
+      [
+        "enemy_viet_ambusher",
+        11,
+        1.02
+      ],
+      [
+        "enemy_java_war_elephant",
+        4,
+        2.52
+      ],
+      [
+        "enemy_viet_ambusher",
+        5,
+        1.56
+      ]
+    ],
+    "10": [
+      [
+        "enemy_delhi_skirmisher",
+        13,
+        1.02
+      ],
+      [
+        "enemy_java_war_elephant",
+        4,
+        2.52
+      ],
+      [
+        "enemy_viet_ambusher",
+        7,
+        1.08
+      ]
+    ],
+    "11": [
+      [
+        "enemy_viet_ambusher",
+        14,
+        1.02
+      ],
+      [
+        "enemy_java_war_elephant",
+        4,
+        2.52
+      ],
+      [
+        "enemy_viet_ambusher",
+        5,
+        1.56
+      ]
+    ],
+    "12": [
+      [
+        "enemy_delhi_skirmisher",
+        16,
+        1.02
+      ],
+      [
+        "enemy_java_war_elephant",
+        4,
+        2.52
+      ],
+      [
+        "enemy_viet_ambusher",
+        8,
+        1.08
+      ]
+    ],
+    "13": [
+      [
+        "enemy_java_war_elephant",
+        4,
+        2.16
+      ],
+      [
+        "enemy_viet_ambusher",
+        5,
+        1.44
+      ],
+      [
+        "enemy_java_war_elephant",
+        1,
+        7.2
+      ]
+    ]
+  },
+  "r10_after": {
+    "9": [
+      [
+        "enemy_viet_ambusher",
+        10,
+        1.17
+      ],
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.9
+      ],
+      [
+        "enemy_viet_ambusher",
+        4,
+        1.79
+      ]
+    ],
+    "10": [
+      [
+        "enemy_delhi_skirmisher",
+        12,
+        1.17
+      ],
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.9
+      ],
+      [
+        "enemy_viet_ambusher",
+        6,
+        1.24
+      ]
+    ],
+    "11": [
+      [
+        "enemy_viet_ambusher",
+        13,
+        1.17
+      ],
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.9
+      ],
+      [
+        "enemy_viet_ambusher",
+        4,
+        1.79
+      ]
+    ],
+    "12": [
+      [
+        "enemy_delhi_skirmisher",
+        14,
+        1.17
+      ],
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.9
+      ],
+      [
+        "enemy_viet_ambusher",
+        7,
+        1.24
+      ]
+    ],
+    "13": [
+      [
+        "enemy_java_war_elephant",
+        3,
+        2.48
+      ],
+      [
+        "enemy_viet_ambusher",
+        4,
+        1.66
+      ],
+      [
+        "enemy_java_war_elephant",
+        1,
+        8.28
+      ]
+    ]
+  },
+  "budget": {
+    "killGoldTotal": {
+      "r9": 7233,
+      "r10": 6583
+    },
+    "normalBudget": {
+      "r9": 12048,
+      "r10": 11398
+    },
+    "theoreticalMax": 11558
+  }
+}

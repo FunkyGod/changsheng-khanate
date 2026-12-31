@@ -1,0 +1,27 @@
+{
+  "addedPads": [
+    {
+      "id": "P11",
+      "x": 70,
+      "y": 69,
+      "distToWater": 10.4,
+      "distToLand": 16.6,
+      "minPadGap": 16.0,
+      "coverageGainWater": "中段 +23u"
+    },
+    {
+      "id": "P12",
+      "x": 77,
+      "y": 123,
+      "distToWater": 10.1,
+      "distToLand": 14.5,
+      "minPadGap": 16.0,
+      "coverageGainWater": "下段 +23u"
+    }
+  ],
+  "baseWaterCoverage": "31.5u/170.6u (18.5%)",
+  "r8WaterCoverage": "77.5u/170.6u (45.4%)",
+  "budget": "不变 7950/1995/12765",
+  "routes": "land/water 与 R7 完全一致",
+  "frozenPads": "P01–P10 坐标零改动"
+}

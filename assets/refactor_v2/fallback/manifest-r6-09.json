@@ -1,0 +1,80 @@
+[
+  {
+    "assetId": "chagatai_rider",
+    "level": 1,
+    "modelLevel": 1,
+    "phase": null,
+    "file": "r6_chagatai_rider_lv1.png",
+    "map": "r6_chagatai_rider_lv1.json",
+    "sha256": "3848c9eec8cf3669040c49899ef464124bb877dbb0da27d1a30f404ecc6d133f",
+    "bytes": 450587,
+    "count": 224,
+    "mapSha256": "03b30c157ddf037d603ac55568df45710cd3f8cfaa26bdb4aadbdda200fe7158",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "chagatai_rider",
+    "level": 2,
+    "modelLevel": 2,
+    "phase": null,
+    "file": "r6_chagatai_rider_lv2.png",
+    "map": "r6_chagatai_rider_lv2.json",
+    "sha256": "4a78875f72e45fc43b6814151aa89e1f70b4da231e134553213e50115e87b945",
+    "bytes": 455755,
+    "count": 224,
+    "mapSha256": "963eee4efdcb75bc27be81308c9600c1faf5b2369d8a175110b921718410b831",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "chagatai_rider",
+    "level": 3,
+    "modelLevel": 3,
+    "phase": null,
+    "file": "r6_chagatai_rider_lv3.png",
+    "map": "r6_chagatai_rider_lv3.json",
+    "sha256": "3a9c638f64d80f42696db2a7054d88b48088864facf4f90e1ae112374dbe755e",
+    "bytes": 464406,
+    "count": 224,
+    "mapSha256": "21d2b65cd1b94abfd19f27a14f481ab7c2f38e3c880951b397950acf69677d95",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "gh_rus_infantry",
+    "level": 1,
+    "modelLevel": 4,
+    "phase": null,
+    "file": "r6_gh_rus_infantry_lv4.png",
+    "map": "r6_gh_rus_infantry_lv4.json",
+    "sha256": "459970c0bbf08c2b4b914283770a8b28c9416fef3c7a26865a77125878c5b3e7",
+    "bytes": 469612,
+    "count": 224,
+    "mapSha256": "d6e40b2f2689465ca8994134c5513c520bfe28b793f4fd990c917c7cae421c2d",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "gh_rus_infantry",
+    "level": 2,
+    "modelLevel": 5,
+    "phase": null,
+    "file": "r6_gh_rus_infantry_lv5.png",
+    "map": "r6_gh_rus_infantry_lv5.json",
+    "sha256": "3d2c7b41936cb243fbc140ed209b83785d70c2cde08587ec36fa1eaec5ae23c4",
+    "bytes": 471206,
+    "count": 224,
+    "mapSha256": "3bf89edce5d60bcacf479688cc03c6f3bc3b48aca734164e40e973557171be60",
+    "releaseTime": 0.32
+  },
+  {
+    "assetId": "gh_rus_infantry",
+    "level": 3,
+    "modelLevel": 6,
+    "phase": null,
+    "file": "r6_gh_rus_infantry_lv6.png",
+    "map": "r6_gh_rus_infantry_lv6.json",
+    "sha256": "534261ec0bd95b2083bdcfd06d9fe5a8559363532af771cf486b6aba8f5979b6",
+    "bytes": 482682,
+    "count": 224,
+    "mapSha256": "e064dced4d5957c40ce4a552466e2102d96cae0516ae2fee36f8f926e337fb46",
+    "releaseTime": 0.32
+  }
+]

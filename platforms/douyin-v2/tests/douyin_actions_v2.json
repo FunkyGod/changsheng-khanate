@@ -1,0 +1,181 @@
+{
+ "steps": [
+  {
+   "id": "enter",
+   "name": "Feed 点自绘入口进入详情",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.7
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "lv1",
+   "name": "舆图点第 1 关",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.25,
+    "y": 0.235
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.05,
+     "y": 0.2,
+     "width": 0.9,
+     "height": 0.5,
+     "min_fraction": 0.25
+    }
+   }
+  },
+  {
+   "id": "pick",
+   "name": "选择连弩手",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.23,
+    "y": 0.918
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.1,
+     "y": 0.86,
+     "width": 0.28,
+     "height": 0.11,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "build",
+   "name": "点 P01 塔位建造",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.312,
+    "y": 0.237
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.22,
+     "y": 0.17,
+     "width": 0.2,
+     "height": 0.14,
+     "min_fraction": 0.04
+    }
+   }
+  },
+  {
+   "id": "wave",
+   "name": "提前出兵开波",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.797,
+    "y": 0.871
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.1,
+     "y": 0.2,
+     "width": 0.8,
+     "height": 0.5,
+     "min_fraction": 0.02
+    }
+   }
+  },
+  {
+   "id": "speed",
+   "name": "切 3 倍速",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.787,
+    "y": 0.158
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.74,
+     "y": 0.12,
+     "width": 0.1,
+     "height": 0.08,
+     "min_fraction": 0.004
+    }
+   }
+  },
+  {
+   "id": "speed2",
+   "name": "再切 3 倍速确认",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.787,
+    "y": 0.158
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.74,
+     "y": 0.12,
+     "width": 0.1,
+     "height": 0.08,
+     "min_fraction": 0.004
+    }
+   }
+  },
+  {
+   "id": "combat",
+   "name": "交战中在舞台空白处取消选中",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.62
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.15,
+     "y": 0.25,
+     "width": 0.7,
+     "height": 0.4,
+     "min_fraction": 0.01
+    }
+   }
+  },
+  {
+   "id": "reenter",
+   "name": "返回 Feed 后再次点击自绘入口",
+   "scene": "feed-return",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.7
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  }
+ ]
+}

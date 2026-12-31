@@ -1,0 +1,998 @@
+{
+  "$schema": "refactor_v2/content_manifest@2.0",
+  "purpose": "全面重构内容保留清单（机读）：兵种槽位/旧分支/特殊设施/英雄排期/解锁校验；防止无声缩水",
+  "unitsRegistry": [
+    {
+      "v2Id": "v2_crossbow",
+      "displayNameKey": "display_names.zhCN.json#entities.towers.kesig_archer",
+      "legacyTowerId": "kesig_archer",
+      "legacyBranchId": null,
+      "behavior": "direct_single",
+      "modelFamily": "kesig_archer",
+      "unlockLevel": 1,
+      "status": "verified-baseline",
+      "values": "combat_schema_v2.json#verifiedBaseline.units.v2_crossbow",
+      "upgrade": {
+        "lv2Cost": 55,
+        "lv3Cost": 80,
+        "branchAtLv4": [
+          "kesig_sharpshooter",
+          "kesig_mangudai"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_sapper",
+      "displayNameKey": "display_names.zhCN.json#entities.towers.siege_trebuchet",
+      "legacyTowerId": "siege_trebuchet",
+      "legacyBranchId": null,
+      "behavior": "parabolic_aoe",
+      "modelFamily": "siege_trebuchet",
+      "unlockLevel": 1,
+      "status": "verified-baseline",
+      "values": "combat_schema_v2.json#verifiedBaseline.units.v2_sapper",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "trebuchet_counterweight",
+          "trebuchet_thunderbomb"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_drum",
+      "displayNameKey": "display_names.zhCN.json#entities.towers.ordu_pavilion",
+      "legacyTowerId": "ordu_pavilion",
+      "legacyBranchId": null,
+      "behavior": "aura_atk_speed",
+      "modelFamily": "ordu_pavilion",
+      "unlockLevel": 1,
+      "status": "verified-baseline",
+      "values": "combat_schema_v2.json#verifiedBaseline.units.v2_drum",
+      "upgrade": {
+        "lv2Cost": 90
+      }
+    },
+    {
+      "v2Id": "v2_fire",
+      "displayNameKey": "display_names.zhCN.json#entities.branches.ilkhan_naphtha",
+      "legacyTowerId": "ilkhan_alchemy",
+      "legacyBranchId": "ilkhan_naphtha",
+      "behavior": "ground_dot",
+      "modelFamily": "ilkhan_alchemy",
+      "unlockLevel": 2,
+      "status": "proposal",
+      "values": "game_balance_config.json#towers.ilkhan_alchemy.branches.A（猛火油柜 数值源）",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "ilkhan_naphtha",
+          "ilkhan_poison_mist"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_bolt",
+      "displayNameKey": "display_names.zhCN.json#entities.branches.kesig_sharpshooter",
+      "legacyTowerId": "kesig_archer",
+      "legacyBranchId": "kesig_sharpshooter",
+      "behavior": "direct_pierce",
+      "modelFamily": "kesig_sharpshooter",
+      "unlockLevel": 4,
+      "status": "proposal",
+      "values": "game_balance_config.json#towers.kesig_archer.branches.A（神射手·重弓 数值源）",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125
+      }
+    },
+    {
+      "v2Id": "v2_rider",
+      "displayNameKey": "display_names.zhCN.json#entities.towers.chagatai_rider",
+      "legacyTowerId": "chagatai_rider",
+      "legacyBranchId": null,
+      "behavior": "direct_single_mobile",
+      "mobile": {
+        "packSec": 0.3,
+        "stunSec": 1.5,
+        "unpackSec": 0.3,
+        "cooldownSec": 12.0,
+        "source": "game_balance_config.json#meta.baseConstants(mobileRelocateStunSec 等)"
+      },
+      "modelFamily": "chagatai_rider",
+      "unlockLevel": 6,
+      "status": "pendingActualEngineValidation",
+      "values": "game_balance_config.json#towers.chagatai_rider",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "chagatai_composite_cav",
+          "chagatai_javelin"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_guard",
+      "displayNameKey": "display_names.zhCN.json#entities.branches.gh_rus_infantry",
+      "legacyTowerId": "goldenhorde_barracks",
+      "legacyBranchId": "gh_rus_infantry",
+      "behavior": "summon_block",
+      "modelFamily": "gh_rus_infantry",
+      "unlockLevel": 8,
+      "status": "pendingActualEngineValidation",
+      "values": "game_balance_config.json#towers.goldenhorde_barracks.branches.B（罗斯雇佣步兵 数值源）",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "gh_heavy_lancer",
+          "gh_rus_infantry"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_beast",
+      "displayNameKey": "display_names.zhCN.json#entities.branches.chagatai_fireox",
+      "legacyTowerId": "chagatai_antibeast",
+      "legacyBranchId": "chagatai_fireox",
+      "behavior": "percent_anti_giant",
+      "modelFamily": "chagatai_fireox",
+      "unlockLevel": 11,
+      "status": "pendingActualEngineValidation",
+      "values": "game_balance_config.json#towers.chagatai_antibeast.branches.A（火牛火箭阵 数值源）",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "chagatai_fireox",
+          "chagatai_mahout"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_siege",
+      "displayNameKey": "display_names.zhCN.json#entities.branches.ilkhan_battering_ram",
+      "legacyTowerId": "ilkhan_abbasid",
+      "legacyBranchId": "ilkhan_battering_ram",
+      "behavior": "siege_shieldbreak",
+      "modelFamily": "ilkhan_battering_ram",
+      "unlockLevel": 13,
+      "status": "pendingActualEngineValidation",
+      "values": "game_balance_config.json#towers.ilkhan_abbasid.branches.B（攻城槌营地 数值源）",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "ilkhan_observatory",
+          "ilkhan_battering_ram"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_court",
+      "displayNameKey": "display_names.zhCN.json#entities.branches.gh_darughachi",
+      "legacyTowerId": "goldenhorde_court",
+      "legacyBranchId": "gh_darughachi",
+      "behavior": "econ_aura",
+      "modelFamily": "gh_darughachi",
+      "unlockLevel": 16,
+      "status": "pendingActualEngineValidation",
+      "values": "game_balance_config.json#towers.goldenhorde_court.branches.A（王庭税官 数值源）",
+      "upgrade": {
+        "lv2Cost": 85,
+        "lv3Cost": 125,
+        "branchAtLv4": [
+          "gh_darughachi",
+          "gh_shaman_altar"
+        ]
+      }
+    },
+    {
+      "v2Id": "v2_vassal",
+      "displayNameKey": "display_names.zhCN.json#entities.special_structures.rum_vassal_camp",
+      "legacyTowerId": null,
+      "legacyBranchId": null,
+      "legacySpecialId": "rum_vassal_camp",
+      "behavior": "summon_volley",
+      "modelFamily": "rum_vassal_camp",
+      "unlockLevel": 11,
+      "status": "pendingActualEngineValidation",
+      "values": "game_balance_config.json#specialStructures.rum_vassal_camp.levels（召唤/齐射/复活 数值源）",
+      "westAsiaDiscount": 0.25,
+      "upgrade": {
+        "lv2Cost": 120,
+        "lv3Cost": 180
+      }
+    }
+  ],
+  "specialStructures": {
+    "beacon_tower": {
+      "destination": "v2 环境公用设施槽位（不占军令：occupiesCommandCap=false）",
+      "behavior": "stealth_reveal_aura",
+      "modelFamily": "beacon_tower",
+      "configKeys": {
+        "costLv1": 90,
+        "upgradeCostLv2": 110,
+        "range": [
+          3.2,
+          4.2
+        ],
+        "critAura": [
+          0.06,
+          0.1
+        ],
+        "revealsStealth": true,
+        "countersSandstorm": true,
+        "occupiesCommandCap": false
+      },
+      "servesEnvs": [
+        "sandstorm",
+        "typhoon",
+        "jungle_mud"
+      ],
+      "status": "pendingActualEngineValidation",
+      "note": "烽火显隐功能保留：revealsStealth=true 为显形唯一对策，不得丢失"
+    },
+    "rum_vassal_camp": {
+      "destination": "v2_vassal 兵种槽位（见 unitsRegistry）",
+      "behavior": "summon_volley",
+      "modelFamily": "rum_vassal_camp",
+      "configKeys": {
+        "unlockNode": 11,
+        "westAsiaDiscount": 0.25,
+        "westAsiaDmgBonus": 0.2,
+        "levels": [
+          {
+            "lv": 1,
+            "summonCount": 2,
+            "summonHp": 240,
+            "summonArmor": 35,
+            "meleeDmg": 18,
+            "meleeInterval": 1.1,
+            "volleyCount": 2,
+            "volleyDmg": 32,
+            "volleyInterval": 4.0,
+            "respawnSec": 10.0
+          },
+          {
+            "lv": 2,
+            "summonCount": 3,
+            "summonHp": 350,
+            "summonArmor": 50,
+            "meleeDmg": 26,
+            "meleeInterval": 1.05,
+            "volleyCount": 3,
+            "volleyDmg": 44,
+            "volleyInterval": 3.6,
+            "respawnSec": 9.0
+          },
+          {
+            "lv": 3,
+            "summonCount": 3,
+            "summonHp": 500,
+            "summonArmor": 68,
+            "meleeDmg": 38,
+            "meleeInterval": 1.0,
+            "volleyCount": 3,
+            "volleyDmg": 62,
+            "volleyInterval": 3.2,
+            "burnDps": 14,
+            "respawnSec": 8.0
+          }
+        ]
+      },
+      "status": "pendingActualEngineValidation",
+      "note": "协防召唤（summonCount/summonHp/齐射）+ 西亚折扣/加成均保留，按真实配置键读取"
+    }
+  },
+  "branchRegistry": [
+    {
+      "branchId": "kesig_sharpshooter",
+      "sourceTower": "kesig_archer",
+      "attackType": "pierce_line",
+      "mapsTo": "v2_bolt",
+      "modelFamily": "kesig_sharpshooter",
+      "valueSource": "game_balance_config.json#towers.kesig_archer.branches.A"
+    },
+    {
+      "branchId": "kesig_mangudai",
+      "sourceTower": "kesig_archer",
+      "attackType": "displacement_shot",
+      "mapsTo": "future",
+      "modelFamily": "kesig_mangudai",
+      "valueSource": "game_balance_config.json#towers.kesig_archer.branches.B"
+    },
+    {
+      "branchId": "trebuchet_counterweight",
+      "sourceTower": "siege_trebuchet",
+      "attackType": "parabolic_aoe",
+      "mapsTo": "future",
+      "modelFamily": "trebuchet_counterweight",
+      "valueSource": "game_balance_config.json#towers.siege_trebuchet.branches.A"
+    },
+    {
+      "branchId": "trebuchet_thunderbomb",
+      "sourceTower": "siege_trebuchet",
+      "attackType": "parabolic_aoe",
+      "mapsTo": "future",
+      "modelFamily": "trebuchet_thunderbomb",
+      "valueSource": "game_balance_config.json#towers.siege_trebuchet.branches.B"
+    },
+    {
+      "branchId": "ordu_yam_station",
+      "sourceTower": "ordu_pavilion",
+      "attackType": "aura_econ",
+      "mapsTo": "future",
+      "modelFamily": "ordu_yam_station",
+      "valueSource": "game_balance_config.json#towers.ordu_pavilion.branches.A"
+    },
+    {
+      "branchId": "ordu_pasture",
+      "sourceTower": "ordu_pavilion",
+      "attackType": "aura_econ",
+      "mapsTo": "future",
+      "modelFamily": "ordu_pasture",
+      "valueSource": "game_balance_config.json#towers.ordu_pavilion.branches.B"
+    },
+    {
+      "branchId": "chagatai_composite_cav",
+      "sourceTower": "chagatai_rider",
+      "attackType": "direct_single",
+      "mapsTo": "future",
+      "modelFamily": "chagatai_composite_cav",
+      "valueSource": "game_balance_config.json#towers.chagatai_rider.branches.A"
+    },
+    {
+      "branchId": "chagatai_javelin",
+      "sourceTower": "chagatai_rider",
+      "attackType": "direct_single",
+      "mapsTo": "future",
+      "modelFamily": "chagatai_javelin",
+      "valueSource": "game_balance_config.json#towers.chagatai_rider.branches.B"
+    },
+    {
+      "branchId": "chagatai_fireox",
+      "sourceTower": "chagatai_antibeast",
+      "attackType": "percent_execute",
+      "mapsTo": "v2_beast",
+      "modelFamily": "chagatai_fireox",
+      "valueSource": "game_balance_config.json#towers.chagatai_antibeast.branches.A"
+    },
+    {
+      "branchId": "chagatai_mahout",
+      "sourceTower": "chagatai_antibeast",
+      "attackType": "summon_block",
+      "mapsTo": "future",
+      "modelFamily": "chagatai_mahout",
+      "valueSource": "game_balance_config.json#towers.chagatai_antibeast.branches.B"
+    },
+    {
+      "branchId": "ilkhan_naphtha",
+      "sourceTower": "ilkhan_alchemy",
+      "attackType": "ground_dot",
+      "mapsTo": "v2_fire",
+      "modelFamily": "ilkhan_naphtha",
+      "valueSource": "game_balance_config.json#towers.ilkhan_alchemy.branches.A"
+    },
+    {
+      "branchId": "ilkhan_poison_mist",
+      "sourceTower": "ilkhan_alchemy",
+      "attackType": "ground_dot",
+      "mapsTo": "future",
+      "modelFamily": "ilkhan_poison_mist",
+      "valueSource": "game_balance_config.json#towers.ilkhan_alchemy.branches.B"
+    },
+    {
+      "branchId": "ilkhan_observatory",
+      "sourceTower": "ilkhan_abbasid",
+      "attackType": "chain_arc",
+      "mapsTo": "future",
+      "modelFamily": "ilkhan_observatory",
+      "valueSource": "game_balance_config.json#towers.ilkhan_abbasid.branches.A"
+    },
+    {
+      "branchId": "ilkhan_battering_ram",
+      "sourceTower": "ilkhan_abbasid",
+      "attackType": "summon_block",
+      "mapsTo": "v2_siege",
+      "modelFamily": "ilkhan_battering_ram",
+      "valueSource": "game_balance_config.json#towers.ilkhan_abbasid.branches.B"
+    },
+    {
+      "branchId": "gh_heavy_lancer",
+      "sourceTower": "goldenhorde_barracks",
+      "attackType": "summon_block",
+      "mapsTo": "future",
+      "modelFamily": "gh_heavy_lancer",
+      "valueSource": "game_balance_config.json#towers.goldenhorde_barracks.branches.A"
+    },
+    {
+      "branchId": "gh_rus_infantry",
+      "sourceTower": "goldenhorde_barracks",
+      "attackType": "summon_block",
+      "mapsTo": "v2_guard",
+      "modelFamily": "gh_rus_infantry",
+      "valueSource": "game_balance_config.json#towers.goldenhorde_barracks.branches.B"
+    },
+    {
+      "branchId": "gh_darughachi",
+      "sourceTower": "goldenhorde_court",
+      "attackType": "aura_econ",
+      "mapsTo": "v2_court",
+      "modelFamily": "gh_darughachi",
+      "valueSource": "game_balance_config.json#towers.goldenhorde_court.branches.A"
+    },
+    {
+      "branchId": "gh_shaman_altar",
+      "sourceTower": "goldenhorde_court",
+      "attackType": "chain_arc",
+      "mapsTo": "future",
+      "modelFamily": "gh_shaman_altar",
+      "valueSource": "game_balance_config.json#towers.goldenhorde_court.branches.B"
+    }
+  ],
+  "heroes": {
+    "schedule": [
+      {
+        "hero": "hero_jelme",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_jelme",
+        "unlockLevel": 1,
+        "status": "verified-baseline"
+      },
+      {
+        "hero": "hero_muqali",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_muqali",
+        "unlockLevel": 2,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_uriyangkhadai",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_uriyangkhadai",
+        "unlockLevel": 6,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_guokan",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_guokan",
+        "unlockLevel": 8,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_jebe",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_jebe",
+        "unlockLevel": 12,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_batu",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_batu",
+        "unlockLevel": 14,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_tolui",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_tolui",
+        "unlockLevel": 15,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_subutai",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_subutai",
+        "unlockLevel": 17,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_chagatai",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_chagatai",
+        "unlockLevel": 17,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_genghis",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_genghis",
+        "unlockLevel": 18,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_kublai",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_kublai",
+        "unlockLevel": 19,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_hulagu",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_hulagu",
+        "unlockLevel": 19,
+        "status": "pending"
+      },
+      {
+        "hero": "hero_rum_sultan",
+        "displayNameKey": "display_names.zhCN.json#entities.heroes.hero_rum_sultan",
+        "unlockLevel": 20,
+        "status": "pending"
+      }
+    ],
+    "star5Destiny": "docs/02 13 条随升星迁移",
+    "slotsByLevel": {
+      "<4": 1,
+      "4-9": 2,
+      ">=10": 3
+    }
+  },
+  "levelUnlocks": [
+    {
+      "file": "level_01_苍狼原.json",
+      "id": "v2_lv01",
+      "unlockLevel": 1,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme"
+      ],
+      "heroSlots": 1
+    },
+    {
+      "file": "level_02_金帐王庭.json",
+      "id": "v2_lv02",
+      "unlockLevel": 2,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 1
+    },
+    {
+      "file": "level_03_碎叶七川.json",
+      "id": "v2_lv03",
+      "unlockLevel": 3,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 1
+    },
+    {
+      "file": "level_04_黄金谷·撒兰.json",
+      "id": "v2_lv04",
+      "unlockLevel": 4,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 2
+    },
+    {
+      "file": "level_05_赤沙荒漠.json",
+      "id": "v2_lv05",
+      "unlockLevel": 5,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali"
+      ],
+      "heroSlots": 2
+    },
+    {
+      "file": "level_06_雪脊山口.json",
+      "id": "v2_lv06",
+      "unlockLevel": 6,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai"
+      ],
+      "heroSlots": 2
+    },
+    {
+      "file": "level_07_五河边境.json",
+      "id": "v2_lv07",
+      "unlockLevel": 7,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai"
+      ],
+      "heroSlots": 2
+    },
+    {
+      "file": "level_08_星焰高原.json",
+      "id": "v2_lv08",
+      "unlockLevel": 8,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 2
+    },
+    {
+      "file": "level_09_孔雀绿洲.json",
+      "id": "v2_lv09",
+      "unlockLevel": 9,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 2
+    },
+    {
+      "file": "level_10_千塔之城·围城.json",
+      "id": "v2_lv10",
+      "unlockLevel": 10,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_11_双鹰原.json",
+      "id": "v2_lv11",
+      "unlockLevel": 11,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_12_玫瑰绿洲·双城.json",
+      "id": "v2_lv12",
+      "unlockLevel": 12,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_13_长河草原.json",
+      "id": "v2_lv13",
+      "unlockLevel": 13,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_14_黑土平原.json",
+      "id": "v2_lv14",
+      "unlockLevel": 14,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_15_黑鹰原野.json",
+      "id": "v2_lv15",
+      "unlockLevel": 15,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_16_冰河渡口.json",
+      "id": "v2_lv16",
+      "unlockLevel": 16,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_17_碧海归帆.json",
+      "id": "v2_lv17",
+      "unlockLevel": 17,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_18_东溟风暴湾.json",
+      "id": "v2_lv18",
+      "unlockLevel": 18,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai",
+        "hero_genghis"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_19_藤江迷雾泽.json",
+      "id": "v2_lv19",
+      "unlockLevel": 19,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai",
+        "hero_genghis",
+        "hero_kublai",
+        "hero_hulagu"
+      ],
+      "heroSlots": 3
+    },
+    {
+      "file": "level_20_狮王之谷·决战.json",
+      "id": "v2_lv20",
+      "unlockLevel": 20,
+      "unitsAvailable": [
+        "v2_crossbow",
+        "v2_sapper",
+        "v2_drum",
+        "v2_fire",
+        "v2_bolt",
+        "v2_rider",
+        "v2_guard",
+        "v2_beast",
+        "v2_siege",
+        "v2_court",
+        "v2_vassal"
+      ],
+      "heroesUnlocked": [
+        "hero_jelme",
+        "hero_muqali",
+        "hero_uriyangkhadai",
+        "hero_guokan",
+        "hero_jebe",
+        "hero_batu",
+        "hero_tolui",
+        "hero_subutai",
+        "hero_chagatai",
+        "hero_genghis",
+        "hero_kublai",
+        "hero_hulagu",
+        "hero_rum_sultan"
+      ],
+      "heroSlots": 3
+    }
+  ],
+  "bosses": "docs/23 §4 清单（7 Boss 多阶段必须实现）",
+  "environments": "docs/23 §5（7 种全保留，参数化排期）",
+  "progression": "docs/23 §6（离线纳贡/科技/招募/转生/羁绊 必须接入）",
+  "displayNameConvention": "所有 displayNameKey 指向 display_names.zhCN.json（docs/08 §2.4 管线），禁止临时截名",
+  "validation": {
+    "errors": [],
+    "modelsCheckedAgainst": "assets/models/towers/",
+    "configKeysCheckedAgainst": "data/game_balance_config.json"
+  }
+}

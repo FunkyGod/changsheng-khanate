@@ -1,0 +1,544 @@
+[
+ {
+  "file": "level_01_苍狼原.json",
+  "id": "v2_lv01",
+  "name": "苍狼原·河源营地",
+  "zone": "序幕·草原",
+  "waves": 8,
+  "castleHp": 20,
+  "startGold": 240,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme"
+  ],
+  "heroSlots": 1
+ },
+ {
+  "file": "level_02_金帐王庭.json",
+  "id": "v2_lv02",
+  "name": "金帐王庭",
+  "zone": "",
+  "waves": 10,
+  "castleHp": 20,
+  "startGold": 310,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali"
+  ],
+  "heroSlots": 1
+ },
+ {
+  "file": "level_03_碎叶七川.json",
+  "id": "v2_lv03",
+  "name": "碎叶七川",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 400,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali"
+  ],
+  "heroSlots": 1
+ },
+ {
+  "file": "level_04_黄金谷·撒兰.json",
+  "id": "v2_lv04",
+  "name": "黄金谷·撒兰",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 500,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali"
+  ],
+  "heroSlots": 2
+ },
+ {
+  "file": "level_05_赤沙荒漠.json",
+  "id": "v2_lv05",
+  "name": "赤沙荒漠",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 570,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali"
+  ],
+  "heroSlots": 2
+ },
+ {
+  "file": "level_06_雪脊山口.json",
+  "id": "v2_lv06",
+  "name": "雪脊山口",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 660,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai"
+  ],
+  "heroSlots": 2
+ },
+ {
+  "file": "level_07_五河边境.json",
+  "id": "v2_lv07",
+  "name": "五河边境",
+  "zone": "",
+  "waves": 14,
+  "castleHp": 20,
+  "startGold": 760,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai"
+  ],
+  "heroSlots": 2
+ },
+ {
+  "file": "level_08_星焰高原.json",
+  "id": "v2_lv08",
+  "name": "星焰高原",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 870,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan"
+  ],
+  "heroSlots": 2
+ },
+ {
+  "file": "level_09_孔雀绿洲.json",
+  "id": "v2_lv09",
+  "name": "孔雀绿洲",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 980,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan"
+  ],
+  "heroSlots": 2
+ },
+ {
+  "file": "level_10_千塔之城·围城.json",
+  "id": "v2_lv10",
+  "name": "千塔之城·围城",
+  "zone": "",
+  "waves": 14,
+  "castleHp": 20,
+  "startGold": 1140,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_11_双鹰原.json",
+  "id": "v2_lv11",
+  "name": "双鹰原",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 1240,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_12_玫瑰绿洲·双城.json",
+  "id": "v2_lv12",
+  "name": "玫瑰绿洲·双城",
+  "zone": "",
+  "waves": 14,
+  "castleHp": 20,
+  "startGold": 1350,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_13_长河草原.json",
+  "id": "v2_lv13",
+  "name": "长河草原",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 1480,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_14_黑土平原.json",
+  "id": "v2_lv14",
+  "name": "黑土平原",
+  "zone": "",
+  "waves": 12,
+  "castleHp": 20,
+  "startGold": 1620,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_15_黑鹰原野.json",
+  "id": "v2_lv15",
+  "name": "黑鹰原野",
+  "zone": "",
+  "waves": 14,
+  "castleHp": 20,
+  "startGold": 1790,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu",
+   "hero_tolui"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_16_冰河渡口.json",
+  "id": "v2_lv16",
+  "name": "冰河渡口",
+  "zone": "",
+  "waves": 15,
+  "castleHp": 20,
+  "startGold": 2000,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_court",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu",
+   "hero_tolui"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_17_碧海归帆.json",
+  "id": "v2_lv17",
+  "name": "碧海归帆",
+  "zone": "",
+  "waves": 15,
+  "castleHp": 20,
+  "startGold": 2230,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_court",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu",
+   "hero_tolui",
+   "hero_subutai",
+   "hero_chagatai"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_18_东溟风暴湾.json",
+  "id": "v2_lv18",
+  "name": "东溟风暴湾",
+  "zone": "",
+  "waves": 15,
+  "castleHp": 20,
+  "startGold": 2530,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_court",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu",
+   "hero_tolui",
+   "hero_subutai",
+   "hero_chagatai",
+   "hero_genghis"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_19_藤江迷雾泽.json",
+  "id": "v2_lv19",
+  "name": "藤江迷雾泽",
+  "zone": "",
+  "waves": 15,
+  "castleHp": 20,
+  "startGold": 2820,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_court",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu",
+   "hero_tolui",
+   "hero_subutai",
+   "hero_chagatai",
+   "hero_genghis",
+   "hero_kublai",
+   "hero_hulagu"
+  ],
+  "heroSlots": 3
+ },
+ {
+  "file": "level_20_狮王之谷·决战.json",
+  "id": "v2_lv20",
+  "name": "狮王之谷·决战",
+  "zone": "",
+  "waves": 18,
+  "castleHp": 20,
+  "startGold": 3330,
+  "unitsAvailable": [
+   "v2_crossbow",
+   "v2_sapper",
+   "v2_drum",
+   "v2_fire",
+   "v2_bolt",
+   "v2_rider",
+   "v2_guard",
+   "v2_beast",
+   "v2_siege",
+   "v2_court",
+   "v2_vassal"
+  ],
+  "heroesUnlocked": [
+   "hero_jelme",
+   "hero_muqali",
+   "hero_uriyangkhadai",
+   "hero_guokan",
+   "hero_jebe",
+   "hero_batu",
+   "hero_tolui",
+   "hero_subutai",
+   "hero_chagatai",
+   "hero_genghis",
+   "hero_kublai",
+   "hero_hulagu",
+   "hero_rum_sultan"
+  ],
+  "heroSlots": 3
+ }
+]

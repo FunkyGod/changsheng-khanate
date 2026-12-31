@@ -1,0 +1,33 @@
+{
+  "dir": "zip 解包目录（本地临时目录，未记录绝对路径）",
+  "firstScreen": {
+    "booted": true,
+    "homeVisible": true,
+    "titleVisible": true,
+    "startVisible": true,
+    "levelCount": 1,
+    "levelNames": [
+      "苍狼原·河源营地"
+    ]
+  },
+  "runtime": {
+    "ok": true,
+    "built": true,
+    "wave": 1,
+    "towers": null,
+    "phase": "combat"
+  },
+  "staticChecks": {
+    "rootIndex": true,
+    "inlineScripts": 0,
+    "inlineEventHandlers": 0,
+    "fetchInBundle": false,
+    "dynamicImportInBundle": false,
+    "xhsDataLoadedFirst": true,
+    "embeddedLevelFiles": 1,
+    "externalUrlInHtml": 0
+  },
+  "pageerrors": [],
+  "externalRequests": [],
+  "httpErrors": []
+}

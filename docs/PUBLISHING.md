@@ -14,7 +14,7 @@
 | --- | --- | --- | --- | --- |
 | TapTap Play（社区版） | ✅ 已更新上线 v2.1 | https://play.taptap.com/p/j9s4wn-changsheng-khanate （`u-ztqyr5w8zu` / `j9s4wn`，线上快照 `da361fafed19ae6d1325`） | `publish/taptap-play-v2/` 420 文件 31,283,102 B；`check_game` ok、`status=live`、`check=passed`；`devModel=deepseek-v4.1-flash` | 社区版包由 `--target=play` 构建（广告适配器存根、移除补给/赞赏 UI、入口脚本改名 `v2r20.js` 规避平台旧扫描缓存）；Play 开放作品要求全程免费无广告，已通过内容检查。4 条非阻断 warning：无自动演示、无 `modelCredits`、`localStorage` 走宿主桥、首屏预估 2.3 MiB（推荐评审阈值 1.5 MiB）。旧 v1 快照 `15599dd01cbe6ed9862a` 保留在历史。 |
 | TapTap 开发者平台 H5 | ✅ 已发布上线 v2.1 | app_id `1230622`，版本 `V-20261231`，version/audit `1663452`，H5 包 `1089547` | `dist/refactor-v2-candidate-r20/taptap-upload.zip` 16,225,577 B / 405 文件 / sha256 `3e5ec8c076fc34c1a6b2ef619eaccdca8460b4e894eff2f7185c4ec06e60adab`（根 `changsheng-khanate/`，全 ASCII 路径，竖屏）；审计包 `taptap.zip` 16,210,187 B / sha256 `addd652cce1ed70f05bb06078ab866729f07645c51bf10b01d3ca83f66b3d7be` | `precheck-review` passed、`blockers=[]`；2026-12-31 15:45 左右 `submit-review` 成功，随后审核通过并上线：`list-versions` 回读 `V-20261231` `status=online` / `last_event=published`；main 已绑定 `1089547`；v1 包 `1055521` 保留为回滚候选。广告开关回读 `miniapp_ad_enabled=true`，广告位 `1065042`，H5 包内含激励视频适配代码，线上版本已生效（非强制、可在玩家不观看时正常游玩）。 |
-| 小红书小工具 | ⛔ 本轮未更新（如实上报限制） | 现应用 `6b33af798eb436001658c9c1`「布阵小英雄」，`status=3` 未通过，`rejectReason=名称、简介或图标审核不通过` | `dist/refactor-v2-candidate-r20/xhs.zip` 3,020,092 B / 34 文件 / sha256 `decab1b8dadc881eec521668c9956acbf469df648b7b138624dc77cb039416d8` | 该包按小红书 200 文件/10 MiB 容器裁剪，只内嵌 N01；20 关全量精灵图集优化后约 9.75 MiB，加 JS/美术会超过 10 MiB 硬限，无法在当前限制下给出完整 v2.1。未把 N01 单关包当成 v2.1 提交。 |
+| 小红书小工具 | 🚧 已重新提审·审核中（换名/图标/封面，精简单关包） | 新 appId `6b361acd8eb4360015c6a201`「苍狼原守营」，简介「第一关·单关精简版」，v1.0.0，`status=1`「审核中」，`rejectReason=""`；上一被驳回记录 `6b33af798eb436001658c9c1`「布阵小英雄」（status 3）保留不删 | `dist/refactor-v2-candidate-r20/xhs.zip` 3,020,092 B / 34 文件 / sha256 `decab1b8dadc881eec521668c9956acbf469df648b7b138624dc77cb039416d8`；图标 `publish/materials/xhs-r21/icon-512.png`，封面 `publish/materials/xhs-r21/cover-900x1200.jpg`；zip fileId `red_app/GPiGXJbOe-kjon2T2ktXHYqnpKXNiGvtrHyLdPdKZttzlRM.zip`，md5 `9624eafcf7b940bd3c114c025b228df8` | 名称、简介、图标全部更换；图标为无文字纯净营地原画 + 金边（无人物/武器），封面与简介均如实标注「第一关·单关精简版」，不冒充 20 关。`payAbility.payMode=0` 免费，非强制自愿赞赏 `rewardEnabled=true` 已回读。审核通过前不等于发布。 |
 | 抖音小站 | ⛔ 本轮未投稿（适配缺口） | 既有 v1 作品 task `7724538277298080546`（v1） | `dist/refactor-v2-candidate-r20/douyin.zip` 16,217,125 B / 408 文件 / sha256 `8bc004823f787e07fb4819037d038397e708e4eff64ed36d2c89952f89475e78` | v2 为多画布/Web 架构，未移植进抖音 CLI 单画布模板，未通过 `douyin-interact-bridge-cli check/preview/pack`；按约定不伪造通过、不带病投稿。 |
 | Cloudflare Pages | ✅ 已部署 v2.1 | https://changsheng.funkygod.vip / https://changsheng-khanate.pages.dev | v2 生产部署已多次成功（`26f454fe`、`3c72b35d`、`a0db6ad4` 等；后续 main 文档提交会自动重建）；v1 回滚部署 `3090e6c9-7ba5-4c3d-af62-e5f7d2b3e7b3` / `de31185a` 保留，可在 Pages 部署历史一键回滚 | 构建命令改为 `cd game && npm ci && node ../tools/publish/build-pages-v2.mjs`（输出 `dist/web`）；线上实测 HTTP 200、标题正确、20 关、真实进入战斗、0 pageerror；`ads.txt` 与 `sitemap.xml` 正常，AdSense 脚本已注入。 |
 | GitHub | ✅ 已开源 v2.1 | https://github.com/FunkyGod/changsheng-khanate | `main`：`b5e94c8`（v2 源码/20 关数据/发布工具）、`77ec3f3`（Pages v2 构建）、`834d528`（补齐发布工具并脱敏）、`96176b7`/`f49bb1b`/`bff0217`（发布记录与校验摘要） | 已脱敏本机路径/Chrome 路径/插件目录；`.gitignore` 排除 `deliverables/`、`game/v2/evidence/`、`tests/refactor_v2/runs|baseline|dev_shots|dev_recordings`、`assets/refactor_v2/review|studio` 等大体积过程证据。 |
@@ -78,6 +78,17 @@
 5. **线上是否生效 / 收益**：**未生效，无广告收益**。版本处于 `reviewing`（审核中），尚未上线发布；广告位、开关与代码已就绪，待审核通过并上线后才会产生真实广告请求/收益。若审核驳回需按平台原因补正后再提交。
 
 ### 3. 小红书小工具
+
+#### R21 重提（2026-12-31）
+
+- 背景：上一记录 `6b33af798eb436001658c9c1`「布阵小英雄」被驳回，`rejectReason=名称、简介或图标审核不通过`；旧记录保留，不删除。
+- 本次名称「苍狼原守营」、简介「第一关·单关精简版」，均按 14 字限制核对；图标改为无文字纯净营地原画 + 暖金细边（无人物、无武器），封面 900×1200 同样使用营地原画并明确标注「单关精简版 · 免费畅玩」；素材由 `tools/publish/make_xhs_r21_assets.py` 从 `assets/concept_art/source/ordu_main_camp.png` 生成。
+- 包体未改动：`dist/refactor-v2-candidate-r20/xhs.zip` 3,020,092 B / 34 文件 / sha256 `decab1b8dadc881eec521668c9956acbf469df648b7b138624dc77cb039416d8`（根 `index.html`，经典脚本、零 fetch、内嵌 N01、自愿赞赏入口）。上传后 zip fileId `red_app/GPiGXJbOe-kjon2T2ktXHYqnpKXNiGvtrHyLdPdKZttzlRM.zip`、md5 `9624eafcf7b940bd3c114c025b228df8`。
+- 审计：`audit_artifact.py` 对 zip PASS（1 条建议 warning「2.88 MiB > 建议 2 MiB」，低于 10 MiB 硬限）；`node tests/platform/audit_xhs.mjs --zip …` PASS=28 / FAIL=0 / WARN=3；新增 `tests/refactor_v2/r21_xhs_publish_audit.mjs` 对 zip 解包目录复核：首屏标题/开始按钮可见、关卡列表仅 1 关、建塔与开波成功、0 pageerror、0 外链、0 HTTP 错误；包内无内联脚本/行内事件/动态 import/fetch。
+- 预览与送审：已生成预览二维码 `publish/xiaohongshu-r21/preview-qr.png`，`previewUrl=xhsdiscover://miniTool/6b361ac279f4a900153aab42_develop?xhsMpScreenMode=full`；按用户「我都同意，你自行处理」授权直接 `submit --confirm`，未等待扫码反馈。提交回执 `status=submitted`，新 appId `6b361acd8eb4360015c6a201`，v1.0.0，回读 `status=1`「审核中」、`rejectReason=""`、`payAbility.payMode=0`、`rewardAbility.rewardEnabled=true`。
+- 类目 `casual_game`，无额外权限申请；全部内容免费，无付费内购/付费门槛。
+
+#### v1.0（历史）
 
 - 适配构建：`cd game && node build.mjs --target=xhs --skip-assets`（不含 GLB，`game/dist/xhs-build`），再 `python tools/publish/pack_xhs.py`。为满足平台 **200 文件上限**并保持功能：
   - 内联 `game.css` 与 favicon（data URI）到 `index.html`，删除独立文件；移除运行期不需要且已内嵌进 `game.js` 的 `data/*.json`；移除未引用占位图 `boss_jalal_piece_phase_transition.webp` → 共 200 文件（2.61 MiB）。
@@ -144,7 +155,7 @@
 1. **TapTap 开发者平台审核**：已成功提审（version_id `1630259`，audit_id `1630259`，status `reviewing`「审核中」），等待平台审核/发布结果；此前发布额度 422 已不再阻塞。当前无需用户操作；审核通过后按平台流程上线，若驳回按原因补正。
 2. **TapTap 广告变现**：激励计划已签约（现金 100% · 激励点数 0%）、广告变现服务 `active`、竖屏广告位 `1065042` 已确认、版本开关 `miniapp_ad_enabled=true`、H5 激励视频代码已接入并构建进新包（h5VersionId `1055521` 已绑定 main）。**线上是否生效/收益：未生效、无收益**（版本审核中未上线）；待审核通过并上线后生效。
 3. **TapTap 开发者资质审核**：隐私声明（audit `52844`）、AI 接入声明与适龄 8+（audit `549021`）均审核中，若被驳回需按平台原因补正后再提交（与版本审核独立）。
-4. **小红书小工具**：当前 v1.0.0 审核中（appId `6b332f19261c1b0015446427`），审核通过前不等于已发布；未做平台模拟器/真机扫码实测；zip 2.61 MiB 高于 2 MiB 建议值（低于 10 MiB 硬限）；若审核再次驳回，按 rejectReason 调整名称/图标/简介后重提。
+4. **小红书小工具**：最新重提 appId `6b361acd8eb4360015c6a201`「苍狼原守营」v1.0.0，`status=1`「审核中」，审核通过前不等于已发布；本次按用户授权直接送审，已生成预览二维码但未取得真人扫码反馈；zip 2.88 MiB 高于 2 MiB 建议值（低于 10 MiB 硬限）；若再次驳回，按新的 rejectReason 调整名称/简介/图标后再重提。旧记录 `6b33af798eb436001658c9c1` 等保留。
 5. **抖音小站**：已投稿（`publish_status=2`），审核结果需在创作者中心「内容管理」查看；模拟器通过不等于真机通过，真机安全区/手势/性能仍需真机验证；抖音版为轻量单画布版，不含网页版完整养成 UI。
 6. **TapTap Play**：已上线；推荐评审需额外申请，本次未申请；无自动演示（`ai:false`）导致 `config.no_demo` 建议项保留，不影响发布。
 7. **Cloudflare / GitHub**：已上线/已开源；站点由源码重建，若后续修改源码并 push 会自动触发新部署。

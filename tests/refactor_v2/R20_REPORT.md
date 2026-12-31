@@ -9,8 +9,8 @@
   - `assets/v2.css` SHA256 `198fb05152e38d99220368befd335d702cee34ea588944359655ba394a1ac987`
   - `index.html` SHA256 `f13c1c980e6e4779925335e67198f457063fc04c52dcb8bb3a27cd03b9ccdc59`
 - 平台包：
-  - `taptap.zip` 15.46 MB / 406 文件，SHA256 `597cf599c7a4ab8eed5869fdd0f31976cd73e560c8c6bb1b10c09637db09fb07`
-  - `taptap-upload.zip` 15.48 MB / 406 文件，SHA256 `b2aa544c953891abedf81d21f2caeb1bcce02601a008645c8840ff60fbf51f72`
+  - `taptap.zip` 15.46 MB / 405 文件，SHA256 `addd652cce1ed70f05bb06078ab866729f07645c51bf10b01d3ca83f66b3d7be`
+  - `taptap-upload.zip` 15.48 MB / 405 文件，SHA256 `3e5ec8c076fc34c1a6b2ef619eaccdca8460b4e894eff2f7185c4ec06e60adab`
   - `xhs.zip` 2.88 MB / 34 文件，SHA256 `1259346e0a2bccbeff7ad3d60a95f43cd8c74698cfcb24d35ad0b1ba74ddda54`
   - `douyin.zip` 15.47 MB / 408 文件，SHA256 `7de24515009fc6161fad06213aa2c5de72e11412f4de0ca523510f031ee6fa65`
 
@@ -46,4 +46,4 @@
 - 抖音官方 CLI 单画布适配未完成，抖音包仅为降级候选；
 - 真机/平台容器安全区/WebGL 性能未验证；
 - N16/N19/N20 平衡沿用 R12 校准，未改数值；
-- 未替换任何线上 v1 发布包。
+- 2026-12-31 发布 v2.1：TapTap Play 上线（`da361fafed19ae6d1325`）、TapTap H5 提审（`1663452`）、Cloudflare Pages v2.1 上线、GitHub 已提交；v1 线上包/部署保留。
